@@ -1,0 +1,14 @@
+/* Marca de projeto: malha 3x3 + PROJETO (Synapse) + nome (Archivo). Ver marca.js. */
+.nd-marca{--nd-marca-h:44px;display:inline-flex;align-items:center;gap:calc(var(--nd-marca-h) * .3);color:inherit;line-height:1}
+.nd-marca-ic{width:var(--nd-marca-h);height:var(--nd-marca-h);flex:none;overflow:visible}
+.nd-marca-tx{display:grid;gap:calc(var(--nd-marca-h) * .1)}
+.nd-marca-rot{font-family:'Archivo',var(--fd),sans-serif;font-weight:600;font-size:calc(var(--nd-marca-h) * .2);
+  letter-spacing:.16em;text-transform:uppercase;color:var(--nd-marca-rotulo, #CEDC00)}
+.nd-marca-nome{font-family:'Archivo',var(--fd),sans-serif;font-weight:600;font-size:calc(var(--nd-marca-h) * .56);
+  letter-spacing:-.02em;white-space:nowrap}
+.nd-marca-p{--nd-marca-h:28px}
+.nd-marca-m{--nd-marca-h:44px}
+.nd-marca-g{--nd-marca-h:72px}
+.nd-marca-xg{--nd-marca-h:clamp(72px,9vw,120px)}
+/* tema claro: Synapse não tem contraste em fundo claro; o rótulo e o acento vão para Axon */
+[data-tema="claro"] .nd-marca,.nd-marca.claro{--nd-marca-rotulo:#00594F;--nd-marca-acento:#00594F}
