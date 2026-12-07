@@ -1,4 +1,4 @@
-/* NRO DS 3.0.0, gerado de brand/design-system/casca.js. Não edite aqui: edite no brand e rode scripts/distribuir.mjs. */
+/* NRO DS 3.0.1, gerado de brand/design-system/casca.js. Não edite aqui: edite no brand e rode scripts/distribuir.mjs. */
 /* ============================================================
    NeuroDynamics · Casca dos sites
    Cabeçalho flutuante, menu do celular e rodapé, iguais nos sites
@@ -161,28 +161,27 @@
     }).join('') + '</ul>';
   }
 
+  /* o rodapé enxuto: a frase, os links do site, os outros endereços e uma linha de base */
   function rodape(c) {
     var lang = c.lang || 'pt', tx = t(lang), email = c.email || EMAIL;
     var links = (c.links || []).map(function (l) {
       return '<li><a href="' + esc(l.href) + '"' + alvo(l.href) + atual(l) + ' data-nd-link="' + esc(l.chave || l.href) + '">' +
         esc(l.rotulo) + (externo(l.href) ? ' ↗' : '') + '</a></li>';
     }).join('');
+    var eco = ECOSSISTEMA.filter(function (e) { return e.k !== c.site; }).map(function (e) {
+      return '<li><a href="' + e.href + '" target="_blank" rel="noopener">' + esc(e.nome[lang]) + ' <span aria-hidden="true">↗</span></a></li>';
+    }).join('');
     var ano = c.ano || new Date().getFullYear();
-    return '<footer class="nd-rod" data-nd-rod>' +
+    return '<footer class="nd-rod nd-rod-leve" data-nd-rod>' +
       '<div class="nd-rod-in"><div class="nd-rod-topo">' +
-        '<div class="nd-rod-marca"><p class="nd-rod-frase">' + esc(c.frase || tx.frase) + '</p>' +
-          '<p class="nd-rod-desc">' + esc(c.desc || tx.desc) + '</p></div>' +
-        '<nav class="nd-rod-col" aria-label="' + esc(tx.navegacao) + '"><h2 class="nd-rod-rot">' + esc(tx.navegacao) + '</h2><ul>' + links + '</ul></nav>' +
-        '<nav class="nd-rod-col" aria-label="' + esc(tx.eco) + '"><h2 class="nd-rod-rot">' + esc(tx.eco) + '</h2>' + ecossistema(c.site, lang) + '</nav>' +
-        '<div class="nd-rod-col"><h2 class="nd-rod-rot">' + esc(tx.contato) + '</h2>' +
-          '<div class="nd-mail"><a href="mailto:' + esc(email) + '">' + esc(email) + '</a>' +
-            '<button class="nd-copiar" type="button" data-nd-copiar="' + esc(email) + '" aria-label="' + esc(tx.copiar) + '" title="' + esc(tx.copiar) + '">' + ICONE.copiar + '</button></div>' +
-          '<address>' + esc(tx.local[0]) + '<br>' + esc(tx.local[1]) + '</address>' +
-          '<p class="nd-hora"><span class="pt" aria-hidden="true"></span><time data-nd-hora>--:--</time> ' + esc(tx.hora) + '</p>' +
-        '</div>' +
+        '<p class="nd-rod-frase">' + esc(c.frase || tx.frase) + '</p>' +
+        '<nav class="nd-rod-col" aria-label="' + esc(tx.navegacao) + '"><ul>' + links + '</ul></nav>' +
+        '<nav class="nd-rod-col" aria-label="' + esc(tx.eco) + '"><ul>' + eco + '</ul></nav>' +
       '</div>' +
-      '<div class="nd-rod-base"><span>' + esc(tx.direitos.replace('{a}', ano)) + '</span><span>' + esc(tx.org) + '</span>' +
-        '<span>' + GEO + '</span><div class="dir">' + idiomaHTML(c, 'no-rod') +
+      '<div class="nd-rod-base"><span>' + esc(tx.direitos.replace('{a}', ano)) + '</span>' +
+        '<span class="nd-mail"><a href="mailto:' + esc(email) + '">' + esc(email) + '</a>' +
+          '<button class="nd-copiar" type="button" data-nd-copiar="' + esc(email) + '" aria-label="' + esc(tx.copiar) + '" title="' + esc(tx.copiar) + '">' + ICONE.copiar + '</button></span>' +
+        '<div class="dir">' + idiomaHTML(c, 'no-rod') +
         '<button class="nd-topo-bt" type="button" data-nd-topo>' + esc(tx.topo) + ' <span aria-hidden="true">↑</span></button></div></div>' +
       '<p class="nd-aviso" role="status" aria-live="polite"></p>' +
       '</div></footer>';
