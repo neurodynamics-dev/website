@@ -100,6 +100,22 @@
       }).join('') + '</div>';
   }
 
+  /* item com lista suspensa: o link continua levando ao índice; a seta abre a lista.
+     Cada entrada aceita { href, rotulo, icone (svg/html confiável), nota }. */
+  function suspenso(l, a, tx) {
+    var id = 'nd-sub-' + esc(l.chave || 'x');
+    return '<div class="nd-cab-drop" data-nd-drop>' + a +
+      '<button class="nd-cab-seta" type="button" aria-expanded="false" aria-controls="' + id + '" aria-label="' + esc(l.rotuloSub || l.rotulo) + '">' +
+        '<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.8 5 6.8 8 3.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+      '<div class="nd-cab-painel" id="' + id + '" role="region" aria-label="' + esc(l.rotuloSub || l.rotulo) + '"><ul>' +
+        l.sub.map(function (s) {
+          return '<li><a href="' + esc(s.href) + '"' + alvo(s.href) + '>' + (s.icone || '') +
+            '<span class="t"><span class="r">' + esc(s.rotulo) + '</span>' + (s.nota ? '<span class="d">' + esc(s.nota) + '</span>' : '') + '</span></a></li>';
+        }).join('') + '</ul>' +
+        (l.todos ? '<a class="nd-cab-todos" href="' + esc(l.href) + '">' + esc(l.todos) + ' →</a>' : '') +
+      '</div></div>';
+  }
+
   function cabecalho(c) {
     var lang = c.lang || 'pt', tx = t(lang), links = c.links || [];
     var logo = c.logo || BASE + 'marca/imagotipo-branco.webp';
@@ -108,15 +124,19 @@
     var lista = links.map(function (l, i) {
       var n = (i + 1 < 10 ? '0' : '') + (i + 1);
       return '<li><a href="' + esc(l.href) + '"' + alvo(l.href) + atual(l) + ' data-nd-link="' + esc(l.chave || l.href) + '">' +
-        '<span class="n">' + n + '</span><span class="r">' + esc(l.rotulo) + (externo(l.href) ? ' ↗' : '') + '</span></a></li>';
+        '<span class="n">' + n + '</span><span class="r">' + esc(l.rotulo) + (externo(l.href) ? ' ↗' : '') + '</span></a>' +
+        (l.sub && l.sub.length ? '<ul class="nd-menu-sub">' + l.sub.map(function (s) {
+          return '<li><a href="' + esc(s.href) + '"' + alvo(s.href) + '>' + (s.icone || '') + '<span>' + esc(s.rotulo) + '</span></a></li>';
+        }).join('') + '</ul>' : '') + '</li>';
     }).join('');
     return '<header class="nd-cab" data-nd-cab>' +
       '<a class="nd-cab-marca" href="' + esc(c.inicio || '/') + '" aria-label="NeuroDynamics, ' + esc(tx.inicio) + '">' +
         '<img src="' + esc(logo) + '" alt="NeuroDynamics" width="105" height="18">' + tag + '</a>' +
       '<nav class="nd-cab-nav" aria-label="' + esc(tx.navegacao) + '">' +
         links.map(function (l) {
-          return '<a href="' + esc(l.href) + '"' + alvo(l.href) + atual(l) + ' data-nd-link="' + esc(l.chave || l.href) + '">' +
+          var a = '<a href="' + esc(l.href) + '"' + alvo(l.href) + atual(l) + ' data-nd-link="' + esc(l.chave || l.href) + '">' +
             esc(l.rotulo) + (externo(l.href) ? ' ↗' : '') + '</a>';
+          return l.sub && l.sub.length ? suspenso(l, a, tx) : a;
         }).join('') + '</nav>' +
       '<div class="nd-cab-dir">' + idiomaHTML(c, 'no-cab') + cta +
         '<button class="nd-menu-bt" type="button" aria-expanded="false" aria-controls="nd-menu" aria-label="' + esc(tx.menu) + '"' +
@@ -209,6 +229,11 @@
       doc.addEventListener('click', function (e) {
         var bt = e.target.closest('.nd-menu-bt');
         if (bt) return menu();
+        var seta = e.target.closest('.nd-cab-seta');
+        doc.querySelectorAll('[data-nd-drop].aberto').forEach(function (d) {
+          if (!seta || d !== seta.parentNode) { d.classList.remove('aberto'); d.querySelector('.nd-cab-seta').setAttribute('aria-expanded', 'false'); }
+        });
+        if (seta) { var dr = seta.parentNode, ab = !dr.classList.contains('aberto'); dr.classList.toggle('aberto', ab); seta.setAttribute('aria-expanded', String(ab)); return; }
         if (e.target.closest('[data-nd-menu] a')) return menu(false);
         var cp = e.target.closest('[data-nd-copiar]');
         if (cp) return copiar(cp);
@@ -222,6 +247,8 @@
         if (id && NDCasca.aoIdioma) NDCasca.aoIdioma(id.dataset.ndIdioma);
       });
       doc.addEventListener('keydown', function (e) {
+        var dAb = e.key === 'Escape' && doc.querySelector('[data-nd-drop].aberto');
+        if (dAb) { dAb.classList.remove('aberto'); var sb = dAb.querySelector('.nd-cab-seta'); sb.setAttribute('aria-expanded', 'false'); sb.focus(); return; }
         if (e.key === 'Escape' && doc.documentElement.classList.contains('nd-menu-aberto')) {
           menu(false); var bt = doc.querySelector('.nd-menu-bt'); if (bt) bt.focus();
         }

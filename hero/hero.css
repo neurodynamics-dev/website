@@ -1,0 +1,63 @@
+/* NeuroDynamics · Hero em glifos (ver hero.js) */
+@font-face{
+  font-family:"Obel Mono";font-style:normal;font-weight:100 900;font-display:swap;
+  src:url("obel/ObelMono-VF.woff2") format("woff2");
+}
+
+/* o hero ocupa a tela; o efeito sai do contêiner e vai de borda a borda */
+#hero.hx{min-height:max(640px,100svh);padding-top:clamp(130px,19vh,190px);isolation:isolate}
+.hx-fx{position:absolute;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;z-index:-1;
+  pointer-events:none;background:var(--void);
+  -webkit-mask-image:linear-gradient(180deg,#000 78%,transparent);
+          mask-image:linear-gradient(180deg,#000 78%,transparent)}
+.hx-fx canvas{position:absolute;inset:0;width:100%;height:100%;display:block;
+  opacity:0;transition:opacity 1.2s var(--ease)}
+.hx-fx.on canvas{opacity:1}
+/* sem WebGL2: o fundo antigo do site aparece e o hud some */
+.hx-estatico .hx-fx{background:none}
+.hx-estatico .hx-hud{display:none}
+
+/* tipografia do hero: Archivo em tudo */
+#hero.hx h1{max-width:min(760px,62vw);text-wrap:balance}
+#hero.hx .hero-sub{font-family:var(--fd);font-weight:400;max-width:540px;letter-spacing:-.003em}
+#hero.hx .hero-meta{position:relative}
+.hx-scr{font-family:"Obel Mono",ui-monospace,monospace;font-weight:500;color:var(--syn);letter-spacing:.06em}
+
+/* entrada do título, palavra por palavra */
+.hx-w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em;margin-bottom:-.08em}
+.hx-w>span{display:inline-block;transform:translateY(105%);
+  animation:hx-sobe 1s var(--ease) forwards;animation-delay:calc(260ms + var(--i) * 70ms)}
+@keyframes hx-sobe{to{transform:none}}
+#hero.hx .hero-sub,#hero.hx .hero-acts{opacity:0;animation:hx-surge .9s var(--ease) forwards}
+#hero.hx .hero-sub{animation-delay:.75s}
+#hero.hx .hero-acts{animation-delay:.9s}
+@keyframes hx-surge{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* hud: posição na volta, rótulo do clipe e pausa */
+.hx-hud{position:absolute;right:0;bottom:calc(34px + 56px + 26px);display:flex;align-items:center;gap:14px;
+  font-family:var(--fd);font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+  --hx-cor:var(--cortex-accent)}
+.hx-n{font-family:"Obel Mono",ui-monospace,monospace;font-weight:500;letter-spacing:.04em;color:var(--ink);
+  font-variant-numeric:tabular-nums}
+.hx-barras{display:flex;gap:4px}
+.hx-barras i{display:block;width:26px;height:2px;background:rgba(var(--tom),.16);overflow:hidden;border-radius:1px}
+.hx-barras b{display:block;height:100%;background:var(--hx-cor);transform-origin:left;transform:scaleX(0)}
+.hx-rot{min-width:12ch;color:var(--hx-cor);transition:color .6s}
+.hx-pausa{width:34px;height:34px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;
+  background:rgba(var(--fundo-rgb,5,8,7),.35);color:var(--ink);transition:border-color .15s,background .15s}
+.hx-pausa:hover{border-color:var(--dim);background:rgba(255,255,255,.06)}
+.hx-pausa:focus-visible{outline:2px solid var(--syn);outline-offset:3px}
+.hx-pausa svg{width:12px;height:12px}
+.hx-pausa .i-play{display:none}
+.hx-pausado .hx-pausa .i-play{display:block}
+.hx-pausado .hx-pausa .i-pausa{display:none}
+@media (max-width:720px){
+  .hx-hud{position:static;margin:-18px 0 22px;flex-wrap:wrap;gap:10px}
+  .hx-rot{min-width:0;flex:1}
+  #hero.hx h1{max-width:none}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .hx-w>span{transform:none;animation:none}
+  #hero.hx .hero-sub,#hero.hx .hero-acts{opacity:1;animation:none}
+}

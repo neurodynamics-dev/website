@@ -13,6 +13,7 @@ vidro, fundo animado) em versão mais sóbria.
 | Arquivo        | O que é |
 |----------------|---------|
 | `index.html`   | O site (rotas por hash: `#/`, `#/about`, `#/projects`, `#/projects/<slug>`, `#/news`, `#/contact`) |
+| `hero/`        | O hero da home: efeito de glifos em WebGL2, a fonte Obel Mono e os pôsteres dos clipes (ver [Hero](#hero)) |
 | `anim/`        | As animações das páginas de projeto, uma por arquivo, e os pôsteres (ver [Animações](#animações)) |
 | `admin.html`   | Aviso de que a edição mudou para o portal; redireciona para `#/admin/site` do SOMA |
 | `assets/`      | Logos locais usadas no letreiro de parceiros |
@@ -139,6 +140,53 @@ Regra para números: **nenhum sem fonte verificável.** Da literatura, o link
 para o artigo; do projeto, só o que a equipe mede ou especifica. Na dúvida,
 o projeto fica sem número, como Gaia, Zéfiro e Aurora hoje.
 
+## Hero
+
+A home abre com uma sequência de clipes (gerados por IA, sem pacientes reais)
+que passam por um shader: o vídeo desfocado vira fundo, mapeado na família de
+cor do clipe, e por cima corre uma grade de glifos em **Obel Mono** (`N R O`,
+`U F M G`, `1 3 6` e sinais). Cada visita mostra três clipes, os que a pessoa
+ainda não viu primeiro, e fecha com o símbolo da marca desenhado pelo mesmo
+efeito. A tomografia (9A, 9B) e as células (13) passam sempre juntas.
+
+| Arquivo | O que é |
+|---|---|
+| `hero/hero.js` | O efeito, a sequência, o painel de olhar do clipe 06, o hud e a pausa |
+| `hero/hero.css` | Layout do hero, a fonte e o hud |
+| `hero/obel/` | Obel Mono (SIL OFL 1.1, licença junto) |
+| `hero/posters/` | Primeiro quadro de cada clipe, 480×270. O primeiro desenho já sai com o efeito |
+| `scripts/hero-midia.sh` | Gera vídeos e pôsteres a partir dos masters |
+
+**Os vídeos ficam fora do git.** Vão para o R2, em
+`https://media.neurodynamics.dev/hero/v1/<id>.mp4` e `<id>.webm` (H.264 para
+Safari, Chrome e Edge; VP9 para os navegadores sem H.264). O bucket precisa
+responder com `Access-Control-Allow-Origin: https://neurodynamics.dev`, porque o
+WebGL só lê vídeo de outra origem com CORS. Enquanto o R2 não tiver os
+arquivos, o hero usa os pôsteres com um zoom lento, sem quebrar.
+
+Testar local: rode `scripts/hero-midia.sh <pasta-dos-masters>`, sirva a raiz
+(`python3 -m http.server`) e abra `http://localhost:8000/`. Em localhost os
+vídeos saem de `media/hero/` (ignorada pelo git); em outro endereço, use
+`?midia=local`. `?hero=06,09b` força uma sequência para revisar clipes.
+
+Desempenho: o efeito roda em três passadas (o fundo difuso numa textura de um terço
+da resolução, uma conta por célula da grade, e por pixel só a montagem), com teto de
+4,2 milhões de pixels. Se os quadros ficarem lentos por 2 s, a densidade de pixels
+desce sozinha. Perder o contexto do WebGL leva ao fundo estático, sem erro.
+
+Acessibilidade: com `prefers-reduced-motion` o hero abre parado, só com o
+pôster, e nenhum vídeo é baixado até a pessoa apertar play. O botão de pausa
+para tudo; o hero também para quando sai da tela ou a aba fica oculta. Sem
+WebGL2, o fundo antigo do site aparece no lugar.
+
+## Marca de projeto
+
+`marca-projeto/marca.js` e `marca.css` desenham a marca de cada projeto: uma malha
+3x3 de figuras, PROJETO em Synapse e o nome em Archivo. O desenho de cada projeto
+fica em `DESENHOS`; projeto sem desenho ganha um estável, tirado do slug.
+`NDMarca.icone(slug)` devolve só a malha; `NDMarca.assinatura(p, { tamanho })`, a
+assinatura inteira (`p`, `m`, `g`, `xg`, `pg`).
+
 ## Animações
 
 Cada animação é uma página em `anim/<nome>.html` que o site embute num
@@ -169,7 +217,7 @@ acrescentar o nome em `ANIMACOES` (`index.html`), em `SITE_ANIMACOES`
 
 ## Imprensa
 
-A seção **In the press**, na aba *Who we are*, tem duas partes: o carrossel
+A seção **In the press**, em destaque na página inicial (logo depois do propósito), tem duas partes: o carrossel
 de vídeos (`PRESS_VIDEOS`) e, embaixo dele, as matérias escritas em cartões
 menores (`PRESS_ARTICLES`). Cada lista funciona sozinha — se uma estiver
 vazia, só a outra aparece; vazias as duas, a seção inteira some da página.
