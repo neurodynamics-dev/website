@@ -1,4 +1,4 @@
-/* NRO DS 3.0.0, gerado de brand/design-system/casca.css. Não edite aqui: edite no brand e rode scripts/distribuir.mjs. */
+/* NRO DS 3.0.1, gerado de brand/design-system/casca.css. Não edite aqui: edite no brand e rode scripts/distribuir.mjs. */
 /* ============================================================
    NeuroDynamics · Casca dos sites
    Cabeçalho flutuante (SiteHeader), menu do celular
@@ -121,6 +121,19 @@
 @media (min-width:961px){.nd-menu{display:none}}
 
 /* ---------- rodapé ---------------------------------------- */
+/* o rodapé enxuto dos sites (rodape()): sem grade nem blob, três blocos e a base */
+.nd-rod-leve::before,.nd-rod-leve::after{display:none}
+.nd-rod-leve .nd-rod-topo{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:28px 36px;padding:48px 0 40px}
+.nd-rod-leve .nd-rod-frase{font-size:clamp(20px,2vw,26px);color:var(--muted)}
+.nd-rod-leve .nd-rod-col a{display:inline-flex;align-items:center;gap:6px;min-height:30px;color:var(--muted);transition:color var(--t-fast)}
+.nd-rod-leve .nd-rod-col a:hover,.nd-rod-leve .nd-rod-col a[aria-current]{color:var(--ink)}
+.nd-rod-leve .nd-rod-col span{color:var(--dim)}
+.nd-rod-leve .nd-rod-base{text-transform:none;letter-spacing:0;font-family:var(--f);font-weight:400;font-size:var(--fs-xs)}
+.nd-rod-leve .nd-mail a{border:0;color:var(--muted)}
+.nd-rod-leve .nd-mail a:hover{color:var(--ink)}
+@media (max-width:720px){.nd-rod-leve .nd-rod-topo{grid-template-columns:1fr 1fr}.nd-rod-leve .nd-rod-frase{grid-column:1/-1}
+  .nd-rod-leve .nd-rod-col a{min-height:44px}}
+
 .nd-rod{position:relative;isolation:isolate;overflow:hidden;margin-top:var(--sec);border-top:1px solid var(--line);
   font-family:var(--f);font-size:var(--fs-sm);line-height:1.6;color:var(--ink)}
 .nd-rod a{color:inherit;text-decoration:none}

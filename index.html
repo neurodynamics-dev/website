@@ -23,7 +23,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip} /* a luz atrás do vidro (.luz) passa da borda; nunca vira rolagem lateral */
 body{font-family:var(--f);background:var(--bg);color:var(--ink);font-size:15px;line-height:1.65;
-  -webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh}
+  -webkit-font-smoothing:antialiased;overflow-x:clip;min-height:100vh}
 h1,h2,h3,h4{font-family:var(--fd);letter-spacing:-.015em}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer;color:inherit;border:none;background:none}
@@ -587,6 +587,53 @@ a.reacao:hover{border-color:var(--dim);color:var(--ink)}
 .press-sec.destaque .press{max-width:none}
 .press-sec.destaque .sec-head h2{font-size:clamp(34px,5.4vw,72px);letter-spacing:-.035em;line-height:1}
 .parc-sec{padding-top:0}
+
+/* ============ HOME ENXUTA (dez. 2026): hero de fundo, ND-01 que abre, pouco texto ============ */
+#hero.hx{justify-content:flex-end;padding-bottom:clamp(64px,11vh,120px)}
+.hero-txt{max-width:880px}
+#hero h1{margin:0 0 20px}
+#hero .hero-sub{margin-bottom:30px;max-width:480px}
+#hero .hero-acts{margin-bottom:0}
+
+.nd01{position:relative;height:420vh;margin:0 0 clamp(70px,10vh,120px)}
+.nd01-palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;
+  width:100vw;margin-left:calc(50% - 50vw)}
+.nd01-palco::before{content:'';position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(60% 55% at 50% 56%,color-mix(in srgb,var(--cortex) 55%,transparent),transparent 70%)}
+.nd01-cab{position:absolute;left:0;right:0;top:clamp(84px,13vh,128px);text-align:center;z-index:30;padding:0 20px}
+.nd01-cab h2{font-size:clamp(28px,3.6vw,48px);font-weight:600;letter-spacing:-.025em;margin-top:12px}
+.nd01-cab .eyebrow{display:inline-flex}
+.nd01-cena{position:absolute;left:0;top:0;width:1280px;height:2480px;transform-origin:0 0;will-change:transform}
+.nd01-cam{position:absolute;left:0;top:0;width:1280px;height:2480px;will-change:transform,opacity;pointer-events:none}
+.nd01-cam img{position:absolute;display:block}
+.nd01-cam.luz img{mix-blend-mode:screen}
+.nd01-led{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#EEF58A;
+  box-shadow:0 0 6px 2px rgba(206,220,0,.9),0 0 22px 6px rgba(206,220,0,.45)}
+.nd01-rot{position:absolute;left:0;top:0;z-index:31;display:flex;align-items:center;gap:12px;font-size:13px;color:var(--ink);
+  white-space:nowrap;opacity:0;will-change:transform,opacity;pointer-events:none}
+.nd01-rot::before{content:'';width:36px;height:1px;background:rgba(232,237,235,.3)}
+.nd01-rot b{font-family:var(--fd);font-weight:600;font-size:11px;letter-spacing:.12em;color:var(--syn)}
+.nd01-fase{position:absolute;left:0;right:0;bottom:clamp(28px,6vh,60px);text-align:center;z-index:30;padding:0 20px}
+.nd01-fase .t{font-family:var(--fd);font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--syn)}
+.nd01-fase .p{margin-top:6px;color:var(--ink);font-size:15px}
+.nd01-fase .nota{margin-top:10px;font-size:12px;color:var(--dim)}
+@media (max-width:760px){.nd01{height:340vh}.nd01-rot{display:none}}
+
+.manifesto{max-width:860px;margin-left:auto;margin-right:auto;text-align:center}
+.manifesto .big{font-family:var(--fd);font-size:clamp(26px,3.6vw,46px);font-weight:500;line-height:1.16;letter-spacing:-.022em;text-wrap:balance}
+.manifesto .after{margin-top:22px;color:var(--muted);font-size:16px}
+
+.sec-tit{font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.02em;margin-bottom:34px}
+.capas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line)}
+.capa{padding:26px 22px 8px 0}
+.capa+.capa{padding-left:22px;border-left:1px solid var(--line)}
+.capa h3{font-size:17px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
+.capa p{font-size:14px;color:var(--muted)}
+@media (max-width:980px){.capas{grid-template-columns:1fr 1fr}.capa,.capa+.capa{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}}
+@media (max-width:560px){.capas{grid-template-columns:1fr}}
+
+.fecho{text-align:center;padding:clamp(40px,8vh,90px) 0}
+.fecho h2{font-size:clamp(30px,4.2vw,56px);font-weight:600;letter-spacing:-.03em;margin-bottom:28px;text-wrap:balance}
 </style>
 </head>
 <body>
@@ -743,7 +790,7 @@ en:{ label:'EN', htmlLang:'en',
   home:{
     eyebrow:'Nonprofit health-tech R&D initiative',
     h1:'Intelligent systems for human health.',
-    sub:'NeuroDynamics is a <b>nonprofit initiative</b> building the software, firmware and intelligent devices that help care reach people, born at the <b>School of Engineering</b> of the Federal University of Minas Gerais.',
+    sub:'A nonprofit R&D initiative at the School of Engineering of UFMG, building software, firmware and devices for health.',
     b1:'Explore the work', b2:'Who we are',
     reel:{ label:'Hero reel', pause:'Pause motion', play:'Play motion', end:'NeuroDynamics',
       gaze:['TV','Lights','Air','Fan'], gazeVal:['On','70%','22°','Speed 2'], gazeSent:'Sent by gaze',
@@ -753,17 +800,20 @@ en:{ label:'EN', htmlLang:'en',
         fill:'Lab automation', cells:'Cell imaging' } },
     meta:[['Based at','LABBIO, UFMG'],['Belo Horizonte','19°52′S 43°58′W'],
           ['Field','Health technology'],['Structure','Nonprofit initiative']],
+    dev:{ lb:'ND-01 concept', h2:'Every layer, designed.', nota:'A design concept, not a product.',
+      fases:[['Closed','A single line of light marks the seam.'],['Opening','Every part moves on its own.'],['Ten layers','From the shell to the electrodes.'],['The board','Where the firmware runs.']],
+      partes:['Top shell, button and LEDs','Synapse light guide','Circuit board','Pouch battery','Inner chassis','Wireless charging coil','Bottom housing','Conductive layer','Hydrogel electrodes','Peel-off films'] },
     s1:{ lb:'Purpose',
-      big:'We exist to shorten the distance between engineering research and the people it serves. <span class="soft">Every project starts with a question that matters clinically, and ends as technology someone can actually use.</span>',
-      after:'We are a nonprofit: there are no shareholders and no profit to distribute. What we raise goes back into research, equipment and the training of the people who build it. Artificial intelligence runs through much of our work in health, held to the standard medicine demands.' },
+      big:'We shorten the distance between engineering research and the people it serves.',
+      after:'Nonprofit. What we raise goes back into the work.' },
     s2:{ lb:'What we build', h2:'Engineering, end to end.',
       sub:'From first sketch to tested prototype, one team carries the idea through every layer of the stack.',
       rows:[
-        ['Software engineering','Clinical platforms, data pipelines and the tools that hold an ecosystem together, designed for environments where failure is not an option.'],
-        ['Firmware & embedded systems','Code that lives close to the metal: real-time firmware, low-power design and embedded intelligence for medical-grade devices.'],
-        ['AI for health','Intelligence applied across our portfolio, from signal to decision. We are deliberate about where it belongs, and where it does not.'],
-        ['Signals & data','From raw physiological signal to defensible insight: acquisition, processing, interpretation and the discipline in between.'],
-        ['Integrated hardware','Electronics, mechanics and industrial design engineered together, so the device and its intelligence are never an afterthought to each other.']] },
+        ['Software engineering','Clinical platforms and data tools.'],
+        ['Firmware & embedded systems','Real-time, low-power, medical-grade.'],
+        ['AI for health','From signal to decision.'],
+        ['Signals & data','EEG, EMG, ECG and motion.'],
+        ['Integrated hardware','Electronics, mechanics and design, together.']] },
     s3:{ lb:'Selected work', h2:'{n} fronts, one direction.',
       sub:'Internal codenames for work that ranges from early research to field-ready systems.' },
     s4:{ lb:'In collaboration with', h2:'Grounded in the university.' },
@@ -870,7 +920,7 @@ pt:{ label:'PT', htmlLang:'pt-BR',
   home:{
     eyebrow:'Iniciativa de P&D em saúde, sem fins lucrativos',
     h1:'Sistemas inteligentes para a saúde humana.',
-    sub:'A NeuroDynamics é uma <b>iniciativa sem fins lucrativos</b> que desenvolve o software, o firmware e os dispositivos inteligentes que ajudam o cuidado a chegar às pessoas, nascida na <b>Escola de Engenharia</b> da Universidade Federal de Minas Gerais.',
+    sub:'Iniciativa sem fins lucrativos de P&D na Escola de Engenharia da UFMG. Software, firmware e dispositivos para a saúde.',
     b1:'Conheça o trabalho', b2:'Quem somos',
     reel:{ label:'Vídeos do hero', pause:'Pausar movimento', play:'Retomar movimento', end:'NeuroDynamics',
       gaze:['TV','Luz','Ar','Ventilador'], gazeVal:['Ligada','70%','22°','Vel. 2'], gazeSent:'Enviado pelo olhar',
@@ -880,17 +930,20 @@ pt:{ label:'PT', htmlLang:'pt-BR',
         fill:'Automação de laboratório', cells:'Imagem celular' } },
     meta:[['Sediada no','LABBIO, UFMG'],['Belo Horizonte','19°52′S 43°58′W'],
           ['Área','Tecnologia em saúde'],['Estrutura','Sem fins lucrativos']],
+    dev:{ lb:'Conceito ND-01', h2:'Cada camada, desenhada.', nota:'Um conceito de design, não um produto.',
+      fases:[['Fechado','Um fio de luz marca a junta.'],['Abrindo','Cada peça se move sozinha.'],['Dez camadas','Da tampa aos eletrodos.'],['A placa','Onde o firmware roda.']],
+      partes:['Tampa, botão e LEDs','Guia de luz Synapse','Placa de circuito','Bateria pouch','Chassi interno','Bobina de carga sem fio','Invólucro inferior','Camada condutora','Eletrodos de hidrogel','Películas individuais'] },
     s1:{ lb:'Propósito',
-      big:'Existimos para encurtar a distância entre a pesquisa em engenharia e as pessoas a quem ela serve. <span class="soft">Todo projeto começa com uma pergunta que importa clinicamente e termina como tecnologia que alguém consegue usar de verdade.</span>',
-      after:'Somos uma organização sem fins lucrativos: não há acionistas nem lucro a distribuir. O que captamos volta para a pesquisa, os equipamentos e a formação de quem constrói. A inteligência artificial atravessa boa parte do que fazemos em saúde, no padrão que a medicina exige.' },
+      big:'Encurtamos a distância entre a pesquisa em engenharia e as pessoas a quem ela serve.',
+      after:'Sem fins lucrativos. O que captamos volta para o trabalho.' },
     s2:{ lb:'O que construímos', h2:'Engenharia de ponta a ponta.',
       sub:'Do primeiro esboço ao protótipo testado, uma equipe leva a ideia por todas as camadas do projeto.',
       rows:[
-        ['Engenharia de software','Plataformas clínicas, pipelines de dados e as ferramentas que sustentam um ecossistema, projetadas para ambientes em que falhar não é uma opção.'],
-        ['Firmware e sistemas embarcados','Código que vive perto do metal: firmware de tempo real, projeto de baixo consumo e inteligência embarcada para dispositivos de grau médico.'],
-        ['IA para a saúde','Inteligência aplicada em todo o portfólio, do sinal à decisão. Somos criteriosos sobre onde ela cabe e onde não cabe.'],
-        ['Sinais e dados','Do sinal fisiológico bruto à conclusão defensável: aquisição, processamento, interpretação e o rigor entre uma etapa e outra.'],
-        ['Hardware integrado','Eletrônica, mecânica e design industrial projetados juntos, para que o dispositivo e sua inteligência nunca sejam um acessório um do outro.']] },
+        ['Engenharia de software','Plataformas clínicas e ferramentas de dados.'],
+        ['Firmware e sistemas embarcados','Tempo real, baixo consumo, grau médico.'],
+        ['IA para a saúde','Do sinal à decisão.'],
+        ['Sinais e dados','EEG, EMG, ECG e movimento.'],
+        ['Hardware integrado','Eletrônica, mecânica e design, juntos.']] },
     s3:{ lb:'Trabalhos selecionados', h2:'{n} frentes, uma direção.',
       sub:'Nomes internos para trabalhos que vão da pesquisa inicial a sistemas prontos para o campo.' },
     s4:{ lb:'Em colaboração com', h2:'Enraizados na universidade.' },
@@ -1008,7 +1061,7 @@ fr:{ label:'FR', htmlLang:'fr',
   home:{
     eyebrow:'Initiative de R&D en santé, à but non lucratif',
     h1:'Des systèmes intelligents au service de la santé.',
-    sub:'NeuroDynamics est une <b>initiative à but non lucratif</b> qui conçoit les logiciels, les firmwares et les dispositifs intelligents qui aident le soin à atteindre les personnes, née à l\'<b>École d\'Ingénierie</b> de l\'Université Fédérale du Minas Gerais.',
+    sub:'Initiative de R&D à but non lucratif à l\'École d\'Ingénierie de l\'UFMG. Logiciels, firmwares et dispositifs pour la santé.',
     b1:'Découvrir nos travaux', b2:'Qui sommes-nous',
     reel:{ label:'Vidéos du hero', pause:'Mettre en pause', play:'Relancer', end:'NeuroDynamics',
       gaze:['Télé','Lumière','Clim','Ventilateur'], gazeVal:['Allumée','70 %','22°','Vit. 2'], gazeSent:'Envoyé par le regard',
@@ -1018,17 +1071,20 @@ fr:{ label:'FR', htmlLang:'fr',
         fill:'Automatisation de laboratoire', cells:'Imagerie cellulaire' } },
     meta:[['Hébergée au','LABBIO, UFMG'],['Belo Horizonte','19°52′S 43°58′W'],
           ['Domaine','Technologies de la santé'],['Structure','À but non lucratif']],
+    dev:{ lb:'Concept ND-01', h2:'Chaque couche, dessinée.', nota:'Un concept de design, pas un produit.',
+      fases:[['Fermé','Un fil de lumière marque la jointure.'],['Ouverture','Chaque pièce bouge seule.'],['Dix couches','De la coque aux électrodes.'],['La carte','Là où tourne le firmware.']],
+      partes:['Coque supérieure, bouton et LED','Guide de lumière Synapse','Carte électronique','Batterie pouch','Châssis interne','Bobine de recharge sans fil','Boîtier inférieur','Couche conductrice','Électrodes en hydrogel','Films de protection'] },
     s1:{ lb:'Raison d\'être',
-      big:'Nous existons pour réduire la distance entre la recherche en ingénierie et celles et ceux qu\'elle sert. <span class="soft">Chaque projet part d\'une question qui compte cliniquement et aboutit à une technologie réellement utilisable.</span>',
-      after:'Nous sommes une organisation à but non lucratif : ni actionnaires, ni bénéfices à distribuer. Ce que nous obtenons retourne à la recherche, aux équipements et à la formation de celles et ceux qui construisent. L\'intelligence artificielle traverse une grande partie de notre travail en santé, à la hauteur des exigences de la médecine.' },
+      big:'Nous rapprochons la recherche en ingénierie de celles et ceux qu\'elle sert.',
+      after:'À but non lucratif. Ce que nous recevons retourne au travail.' },
     s2:{ lb:'Ce que nous construisons', h2:'De l\'ingénierie, de bout en bout.',
       sub:'De la première esquisse au prototype testé, une même équipe porte l\'idée à travers toutes les couches.',
       rows:[
-        ['Génie logiciel','Plateformes cliniques, pipelines de données et outils qui tiennent un écosystème ensemble, conçus pour des environnements où l\'échec n\'est pas une option.'],
-        ['Firmware et systèmes embarqués','Du code au plus près du matériel : firmware temps réel, conception basse consommation et intelligence embarquée pour des dispositifs de qualité médicale.'],
-        ['IA pour la santé','L\'intelligence appliquée à l\'ensemble du portefeuille, du signal à la décision. Nous choisissons avec soin où elle a sa place, et où elle ne l\'a pas.'],
-        ['Signaux et données','Du signal physiologique brut à la conclusion défendable : acquisition, traitement, interprétation et la rigueur entre les deux.'],
-        ['Matériel intégré','Électronique, mécanique et design industriel conçus ensemble, pour que le dispositif et son intelligence ne soient jamais l\'accessoire l\'un de l\'autre.']] },
+        ['Génie logiciel','Plateformes cliniques et outils de données.'],
+        ['Firmware et systèmes embarqués','Temps réel, basse consommation, qualité médicale.'],
+        ['IA pour la santé','Du signal à la décision.'],
+        ['Signaux et données','EEG, EMG, ECG et mouvement.'],
+        ['Matériel intégré','Électronique, mécanique et design, ensemble.']] },
     s3:{ lb:'Travaux choisis', h2:'{n} fronts, une direction.',
       sub:'Des noms de code internes pour des travaux allant de la recherche initiale aux systèmes prêts pour le terrain.' },
     s4:{ lb:'En collaboration avec', h2:'Ancrés dans l\'université.' },
@@ -2019,7 +2075,7 @@ async function loadPress(){
     PRESS_VIDEOS = videos; PRESS_ARTICLES = articles;
     PRESS_ON = videos.length > 0 || articles.length > 0;
     /* só a seção da imprensa se refaz: o hero da página inicial continua rodando */
-    const slot = !same && route() === 'home' && document.getElementById('press-slot');
+    const slot = !same && route() === 'home' && document.getElementById('press-slot');   /* a home não mostra mais a imprensa; o slot fica para quem quiser trazê-la de volta */
     if (slot){ pressDestroy(); slot.innerHTML = pressSection('home'); observe(); pressInit(); }
   }catch(_){ /* fallback content stays */ }
 }
@@ -2045,15 +2101,15 @@ function parceirosFaixa(){
 
 /* galeria de conceitos: fotos de design (geradas, sem pacientes reais); as telas mudam com o idioma */
 const GALERIA_L = {
-  pt:{ lb:'Conceitos', h2:'Como imaginamos os dispositivos.', sub:'Estudos de design para a família de dispositivos: forma, material, luz e as telas que os acompanham. São conceitos, não produtos à venda.',
+  pt:{ lb:'Conceitos', h2:'Como imaginamos os dispositivos.', sub:'Estudos de design. Conceitos, não produtos à venda.',
        cap:{ ns4:'Módulo de estimulação, carcaça translúcida', ortese:'Órtese impressa com o módulo de EMG', eeg:'Touca de EEG com o módulo no ombro',
              tablet:'Painel da sessão no tablet', celular:'Acompanhamento no celular', emg:'Sinais de EMG e força de preensão', tdcs:'Estimulação transcraniana em casa',
              gvs:'Estimulação vestibular no equilíbrio', dock:'Base de carga', grafite:'Acabamento grafite' } },
-  en:{ lb:'Concepts', h2:'How we picture the devices.', sub:'Design studies for the device family: form, material, light and the screens that come with them. These are concepts, not products for sale.',
+  en:{ lb:'Concepts', h2:'How we picture the devices.', sub:'Design studies. Concepts, not products for sale.',
        cap:{ ns4:'Stimulation module, translucent shell', ortese:'Printed orthosis with the EMG module', eeg:'EEG cap with the module on the shoulder',
              tablet:'Session dashboard on a tablet', celular:'Follow-up on the phone', emg:'EMG signals and grip force', tdcs:'Transcranial stimulation at home',
              gvs:'Vestibular stimulation for balance', dock:'Charging dock', grafite:'Graphite finish' } },
-  fr:{ lb:'Concepts', h2:'Comment nous imaginons les dispositifs.', sub:'Études de design pour la famille de dispositifs : forme, matière, lumière et les écrans qui les accompagnent. Ce sont des concepts, pas des produits en vente.',
+  fr:{ lb:'Concepts', h2:'Comment nous imaginons les dispositifs.', sub:'Études de design. Des concepts, pas des produits en vente.',
        cap:{ ns4:'Module de stimulation, coque translucide', ortese:'Orthèse imprimée avec le module EMG', eeg:'Bonnet EEG avec le module sur l\'épaule',
              tablet:'Tableau de bord de la séance', celular:'Suivi sur le téléphone', emg:'Signaux EMG et force de préhension', tdcs:'Stimulation transcrânienne à domicile',
              gvs:'Stimulation vestibulaire pour l\'équilibre', dock:'Socle de charge', grafite:'Finition graphite' } }
@@ -2062,9 +2118,7 @@ function galeriaConceitos(){
   const g = GALERIA_L[state.lang] || GALERIA_L.en, l = state.lang === 'pt' ? 'pt' : 'en';
   const F = [
     ['25-ns4-clear', 'ns4', 'gw8'], ['42-modelo-escuro', 'ortese', 'gw4'],
-    [`35-tablet-ui-${l}`, 'tablet', 'gw6'], ['53-eeg', 'eeg', 'gw3'], [`36-celular-ui-${l}`, 'celular', 'gw3'],
-    [`52-emg-ui-${l}`, 'emg', 'gw6'], ['54-tdcs', 'tdcs', 'gw3'], ['55-gvs', 'gvs', 'gw3'],
-    ['22-cr200-dock', 'dock', 'gw4'], ['31-gravacao-grafite', 'grafite', 'gw8']
+    ['53-eeg', 'eeg', 'gw4'], [`36-celular-ui-${l}`, 'celular', 'gw4'], ['55-gvs', 'gvs', 'gw4']
   ];
   return `
   <section class="galeria-sec">
@@ -2084,12 +2138,12 @@ function pageHome(){
   return `
   <section id="hero">
     <div class="hx-fx" aria-hidden="true"><canvas></canvas></div>
-    <span class="eyebrow">${t.eyebrow}</span>
-    <h1>${heroTitulo(t.h1)}</h1>
-    <p class="hero-sub">${t.sub}</p>
-    <div class="hero-acts">
-      <a class="btn solid" href="#/projects">${t.b1} <span class="ar">${IC.arrow}</span></a>
-      <a class="btn ghost" href="#/about">${t.b2}</a>
+    <div class="hero-txt">
+      <h1>${heroTitulo(t.h1)}</h1>
+      <p class="hero-sub">${t.sub}</p>
+      <div class="hero-acts">
+        <a class="btn solid" href="#/projects">${t.b1} <span class="ar">${IC.arrow}</span></a>
+      </div>
     </div>
     <div class="hx-hud" role="group" aria-label="${t.reel.label}">
       <span class="hx-n" aria-hidden="true"></span>
@@ -2100,39 +2154,19 @@ function pageHome(){
         <svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8a.6.6 0 0 0 .9.5l7-4.4a.6.6 0 0 0 0-1L3.9 1.1a.6.6 0 0 0-.9.5z" fill="currentColor"/></svg>
       </button>
     </div>
-    <div class="hero-meta reveal">
-      ${t.meta.map(m=>`<span>${m[0]}: <em>${m[1]}</em></span>`).join('')}
-    </div>
+  </section>
+
+  ${nd01Secao(t.dev)}
+
+  <section class="manifesto reveal">
+    <p class="big">${t.s1.big}</p>
+    <p class="after">${t.s1.after}</p>
   </section>
 
   <section>
-    <div class="statement reveal">
-      <span class="eyebrow">${eyebrow(t.s1.lb)}</span>
-      <div>
-        <p class="big">${t.s1.big}</p>
-        <p class="after">${t.s1.after}</p>
-      </div>
-    </div>
-  </section>
-
-  <div id="press-slot">${pressSection('home')}</div>
-
-  <section>
-    <div class="sec-head reveal">
-      <span class="eyebrow">${eyebrow(t.s2.lb)}</span>
-      <div>
-        <h2>${t.s2.h2}</h2>
-        <p class="sub">${t.s2.sub}</p>
-      </div>
-    </div>
-    <div class="xlist">
-      ${t.s2.rows.map((x,i)=>`
-      <div class="xrow reveal">
-        <span class="no">0${i+1}</span>
-        <h3>${x[0]}</h3>
-        <p>${x[1]}</p>
-        <span class="tick">${IC.ne}</span>
-      </div>`).join('')}
+    <h2 class="sec-tit reveal">${t.s2.h2}</h2>
+    <div class="capas">${t.s2.rows.map(x=>`
+      <div class="capa reveal"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('')}
     </div>
   </section>
 
@@ -2140,14 +2174,90 @@ function pageHome(){
 
   <section id="home-news" hidden></section>
 
-  <section>
-    <div class="band reveal">
-      <span class="eyebrow">${t.band.eyebrow}</span>
-      <h2>${t.band.h2}</h2>
-      <p>${t.band.p}</p>
-      <a class="btn solid" href="#/contact">${t.band.btn} <span class="ar">${IC.arrow}</span></a>
+  <section class="fecho reveal">
+    <h2>${t.band.h2}</h2>
+    <a class="btn solid" href="#/contact">${t.band.btn} <span class="ar">${IC.arrow}</span></a>
+  </section>`;
+}
+
+/* ---------------- ND-01: o dispositivo que abre com a rolagem ----------------
+   Dez camadas, cada uma uma imagem na mesma câmera (cena de 1280 x 2480).
+   [arquivo, caixa no quadro aberto (x, y, w, h), deslocamento até fechado] */
+const ND01 = [
+  ['tampa',[257,126.1,766,470.9],1704.4], ['luz-guia',[228,313,824,505],1515.0], ['placa',[372,604.3,536,316.4],1325.6],
+  ['bateria',[420,825.0,449,275.9],1136.3], ['chassi',[280,939.1,720,442.9],946.9], ['bobina',[504,1278.0,272,189.0],757.5],
+  ['base',[257,1293.5,766,482.9],568.1], ['filme',[272,1533.7,736,424.6],378.8], ['eletrodos',[316,1749.8,648,381.4],189.4],
+  ['peliculas',[248,1909.4,784,452.2],0]];
+function nd01Secao(d){
+  return `
+  <section class="nd01" id="nd01" aria-label="${esc(d.lb)}">
+    <div class="nd01-palco">
+      <div class="nd01-cab"><span class="eyebrow">${esc(d.lb)}</span><h2>${esc(d.h2)}</h2></div>
+      <div class="nd01-cena" aria-hidden="true">${ND01.map((c,i)=>{ const [x,y,w,h]=c[1];
+        return `<div class="nd01-cam${c[0]==='luz-guia'?' luz':''}" style="z-index:${20-i}"><img src="assets/nd01/${c[0]}.webp" alt="" decoding="async" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${c[0]==='tampa'?[[503.8,392.6],[531,408.2],[558.3,423.9]].map(([a,b])=>`<span class="nd01-led" style="left:${a}px;top:${b}px"></span>`).join(''):''}</div>`; }).join('')}
+        <div class="nd01-cam luz nd01-junta" style="z-index:19"><img src="assets/nd01/luz-junta.webp" alt="" decoding="async" style="left:219px;top:1822px;width:842px;height:526px"></div>
+      </div>
+      ${d.partes.map((n,i)=>`<div class="nd01-rot" aria-hidden="true"><b>${String(i+1).padStart(2,'0')}</b>${esc(n)}</div>`).join('')}
+      <div class="nd01-fase"><p class="t"></p><p class="p"></p><p class="nota">${esc(d.nota)}</p></div>
     </div>
   </section>`;
+}
+let nd01Parar = null;
+function nd01Init(){
+  nd01Parar?.(); nd01Parar = null;
+  const sec = document.getElementById('nd01'); if (!sec) return;
+  const fases = T().home.dev.fases;
+  const palco = sec.querySelector('.nd01-palco'), cena = sec.querySelector('.nd01-cena');
+  const cams = [...cena.querySelectorAll('.nd01-cam:not(.nd01-junta)')], junta = cena.querySelector('.nd01-junta');
+  const rots = [...sec.querySelectorAll('.nd01-rot')], leds = [...cena.querySelectorAll('.nd01-led')];
+  const ft = sec.querySelector('.nd01-fase .t'), fp = sec.querySelector('.nd01-fase .p');
+  const cab = sec.querySelector('.nd01-cab'), fase = sec.querySelector('.nd01-fase');
+  const K = 1.4, EXT = ['tampa','luz-guia','base'];
+  const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cl = (x,a,b)=>Math.min(b,Math.max(a,x)), ss = (a,b,x)=>{ x=cl((x-a)/(b-a),0,1); return x*x*(3-2*x); }, mix = (a,b,t)=>a+(b-a)*t;
+  let p = -1, vis = false, raf = 0, faseAt = -1;
+  function quadro(t){
+    const W = palco.clientWidth, H = palco.clientHeight, estreito = W < 760;
+    const e = ss(0.08,0.5,p), z = ss(0.72,0.94,p);
+    let top = 1e9, bot = -1e9;
+    ND01.forEach(c=>{ const off = c[2]*(1-e*K); if (e<0.02 && !EXT.includes(c[0])) return;
+      top = Math.min(top, c[1][1]+off); bot = Math.max(bot, c[1][1]+c[1][3]+off); });
+    /* a câmera enquadra entre o título e a legenda */
+    const y0 = cab.offsetTop + cab.offsetHeight + 24, y1 = fase.offsetTop - 24, Hu = Math.max(120, y1 - y0);
+    const fit = Math.min(Hu/(bot-top), W*(estreito?0.86:0.42)/824);
+    const pl = ND01[2][1], plOff = ND01[2][2]*(1-e*K);
+    const sz = Math.min(W*(estreito?0.92:0.56)/pl[2], Hu*0.9/pl[3]);
+    const s = mix(fit, sz, z);
+    const cx = mix(640, pl[0]+pl[2]/2, z), cy = mix((top+bot)/2, pl[1]+pl[3]/2+plOff, z);
+    const ox = W*0.5, oy = (y0 + y1)/2;
+    cena.style.transform = `translate(${ox-cx*s}px,${oy-cy*s}px) scale(${s})`;
+    const respira = rm ? 1 : 0.82+0.18*Math.sin(t/900);
+    const rotA = estreito ? 0 : ss(0.46,0.56,p)*(1-ss(0.7,0.76,p));
+    cams.forEach((d,i)=>{
+      const c = ND01[i], off = c[2]*(1-e*K);
+      d.style.transform = `translateY(${off}px)`;
+      let o = EXT.includes(c[0]) ? 1 : ss(0.02,0.25,e);
+      if (z>0 && c[0]!=='placa') o *= 1 - z;
+      if (c[0]==='luz-guia') o *= respira;
+      d.style.opacity = o;
+      const [x,y,w,h] = c[1];
+      rots[i].style.transform = `translate(${(ox-cx*s)+(x+w)*s+18}px,${(oy-cy*s)+(y+h/2+off)*s-9}px)`;
+      rots[i].style.opacity = rotA;
+    });
+    cab.style.opacity = 1 - Math.sin(z*Math.PI)*0.92;   /* o título sai do caminho enquanto a câmera aproxima */
+    junta.style.opacity = (1-ss(0,0.14,e))*(rm ? 1 : 0.88+0.12*Math.sin(t/900));
+    leds.forEach((l,i)=> l.style.opacity = rm ? 1 : 0.6+0.4*Math.max(0, Math.sin(t/500-i*0.9)));
+    const f = p<0.08 ? 0 : p<0.46 ? 1 : p<0.72 ? 2 : 3;
+    if (f !== faseAt){ faseAt = f; ft.textContent = fases[f][0]; fp.textContent = fases[f][1]; }
+  }
+  function ler(){ const r = sec.getBoundingClientRect(); p = cl(-r.top/Math.max(1, r.height-innerHeight), 0, 1); }
+  function laco(t){ raf = 0; if (!vis) return; ler(); quadro(t); raf = requestAnimationFrame(laco); }
+  const io = new IntersectionObserver(([en])=>{ vis = en.isIntersecting; if (vis && !raf) raf = requestAnimationFrame(laco); }, { rootMargin:'200px 0px' });
+  io.observe(sec);
+  const rs = ()=>{ ler(); quadro(performance.now()); };
+  addEventListener('resize', rs);
+  ler(); quadro(0);
+  nd01Parar = ()=>{ io.disconnect(); removeEventListener('resize', rs); if (raf) cancelAnimationFrame(raf); raf = 0; vis = false; };
 }
 
 /* the three cards under "Beyond our own projects" */
@@ -2814,7 +2924,8 @@ function render(r){
   NDCasca.marcar(r);
   NDCasca.menu(false);
   observe();
-  if (r === 'home') pressInit();
+  nd01Parar?.(); nd01Parar = null;
+  if (r === 'home') nd01Init();
   if (r === 'projects') rotaProjeto() ? projetoInit() : indiceInit();
   if (r === 'news') newsInit();
   if (r === 'newsletter') confirmarInit();

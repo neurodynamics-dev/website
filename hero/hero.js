@@ -422,7 +422,7 @@ void main(){
       seq: [], i: 0, item: 0, trans: -1, varredura: -1, proxVarredura: 2.2,
       mouse: [-9999, -9999], mouseAlvo: [-9999, -9999], mouseAmt: 0, mouseDentro: false,
       ondas: [[0, 0, -9, 0], [0, 0, -9, 0], [0, 0, -9, 0], [0, 0, -9, 0]], onda: 0,
-      slots: [null, null], ouvintes: [], raf: 0
+      slots: [null, null], ouvintes: [], raf: 0, dprMax: 1.25   /* é fundo, a 1/3 de opacidade: não precisa da nitidez toda */
     };
 
     /* programa */

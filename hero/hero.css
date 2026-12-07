@@ -12,7 +12,15 @@
           mask-image:linear-gradient(180deg,#000 78%,transparent)}
 .hx-fx canvas{position:absolute;inset:0;width:100%;height:100%;display:block;
   opacity:0;transition:opacity 1.2s var(--ease)}
-.hx-fx.on canvas{opacity:1}
+.hx-fx.on canvas{opacity:.34}
+/* só um fundo: o efeito fica baixo, frio e escurece para o texto */
+.hx-fx canvas{filter:saturate(.75)}
+.hx-fx::after{content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(0deg,var(--void) 0%,rgba(0,0,0,.55) 38%,transparent 75%),
+             linear-gradient(90deg,rgba(0,0,0,.55),transparent 60%)}
+/* do hud, só a pausa */
+.hx-n,.hx-barras,.hx-rot{display:none!important}
+#hero.hx .hx-hud{bottom:clamp(64px,11vh,120px)}
 /* sem WebGL2: o fundo antigo do site aparece e o hud some */
 .hx-estatico .hx-fx{background:none}
 .hx-estatico .hx-hud{display:none}
