@@ -598,20 +598,18 @@ main:has(>.home){max-width:none;padding:0}
   transition:opacity 1.2s var(--ease)}
 .hv-v.on{opacity:1}
 .hv-fundo::after{content:'';position:absolute;inset:0;pointer-events:none}
-/* quatro camadas de filtro para testar (?fundo=a, b, c ou d) */
-[data-fundo="a"] .hv-v{filter:brightness(.5) saturate(.7) contrast(1.05)}
+/* quatro camadas para testar (?fundo=a, b, c ou d); nenhuma mexe na cor dos clipes, só na luz */
+[data-fundo="a"] .hv-v{filter:brightness(.55)}
 [data-fundo="a"] .hv-fundo::after{background:
   linear-gradient(0deg,var(--void) 2%,var(--veu-3) 45%,var(--veu-1)),
   linear-gradient(90deg,var(--veu-6),var(--veu-2) 62%,transparent)}
-[data-fundo="b"] .hv-v{filter:grayscale(1) brightness(.62) contrast(1.1)}
-[data-fundo="b"] .hv-fundo::before{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:var(--cortex);mix-blend-mode:color;opacity:.9}
-[data-fundo="b"] .hv-fundo::after{z-index:2;background:
+[data-fundo="b"] .hv-v{filter:brightness(.72)}
+[data-fundo="b"] .hv-fundo::after{background:radial-gradient(120% 100% at 75% 45%,transparent 35%,var(--void) 90%),
   linear-gradient(0deg,var(--void) 2%,transparent 55%),linear-gradient(90deg,var(--veu-6),transparent 65%)}
-[data-fundo="c"] .hv-v{filter:blur(14px) brightness(.62) saturate(1.1);transform:scale(1.08)}
+[data-fundo="c"] .hv-v{filter:blur(14px) brightness(.62);transform:scale(1.08)}
 [data-fundo="c"] .hv-fundo::after{background:
   linear-gradient(0deg,var(--void) 2%,transparent 50%),linear-gradient(90deg,var(--veu-4),transparent 60%)}
-[data-fundo="d"] .hv-v{filter:brightness(.55) saturate(.55)}
+[data-fundo="d"] .hv-v{filter:brightness(.6)}
 [data-fundo="d"] .hv-fundo::after{background:
   repeating-linear-gradient(0deg,var(--veu-3) 0 1px,transparent 1px 3px),
   radial-gradient(120% 90% at 70% 45%,transparent 30%,var(--void) 88%),
