@@ -13,9 +13,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="ds/tokens.css">
 <link rel="stylesheet" href="ds/casca.css">
-<link rel="stylesheet" href="hero/hero.css">
 <link rel="stylesheet" href="marca-projeto/marca.css">
 <style>
+/* Hallmark · v2.0.0 · redesign: full (home) · genre: atmospheric · theme: brand (NeuroDynamics DS: Void, Cortex, Synapse; Archivo, Instrument Sans) · shape: pinned chapter · hero: Poster, looping footage as background · signature: the ND-01 opening on the diagonal while the team's work is told · imagery: product concepts (ND-01 layers, EEG, orthosis, device details), no interface mockups */
+/* critique: the hero was a WebGL effect fighting the headline; now the footage sits behind a filter and the device carries the page */
+/* waive 62: the whole site is rendered by script (a hash-routed SPA); the first step of the ND-01 is on in the markup */
+/* waive 9: the eyebrows on the inner pages (about, projects, news, contact) stay until those pages get their own pass */
 :root{
   /* papéis, tipo e forma vêm de ds/tokens.css; aqui só o que é do site */
   --abertura:rgba(var(--tom),.028);
@@ -32,29 +35,10 @@ img{max-width:100%}
 ::selection{background:rgba(var(--tom),.16);color:var(--ink)}
 
 /* ============ BACKGROUND ============ */
-#bg{position:fixed;inset:0;z-index:-2;overflow:hidden;background:
-  radial-gradient(120% 90% at 72% -12%, var(--painel) 0%, var(--bg) 58%)}
-#bg::after{content:'';position:absolute;inset:0;
-  background-image:linear-gradient(var(--abertura) 1px,transparent 1px),
-                   linear-gradient(90deg,var(--abertura) 1px,transparent 1px);
-  background-size:130px 130px;
-  -webkit-mask-image:radial-gradient(85% 62% at 50% 26%, var(--void) 0%, transparent 100%);
-          mask-image:radial-gradient(85% 62% at 50% 26%, var(--void) 0%, transparent 100%)}
-.blob{position:absolute;border-radius:50%;filter:blur(120px);will-change:transform;opacity:.32}
-.b1{width:56vmax;height:56vmax;left:-18vmax;top:-24vmax;
-  background:radial-gradient(circle,var(--axon) 0%,transparent 70%);
-  animation:fl1 38s ease-in-out infinite alternate}
-.b2{width:42vmax;height:42vmax;right:-16vmax;top:8vmax;opacity:.2;
-  background:radial-gradient(circle,var(--axon) 0%,transparent 70%);
-  animation:fl2 32s ease-in-out infinite alternate}
-.b3{width:30vmax;height:30vmax;left:36vw;bottom:-18vmax;opacity:.06;
-  background:radial-gradient(circle,var(--synapse) 0%,transparent 70%);
-  animation:fl3 44s ease-in-out infinite alternate}
-@keyframes fl1{from{transform:translate(0,0) scale(1)}to{transform:translate(8vw,6vh) scale(1.14)}}
-@keyframes fl2{from{transform:translate(0,0) scale(1.08)}to{transform:translate(-10vw,10vh) scale(.94)}}
-@keyframes fl3{from{transform:translate(0,0) scale(1)}to{transform:translate(-7vw,-12vh) scale(1.2)}}
+/* fundo liso: o preto do Void, sem grade nem manchas (dez. 2026) */
+#bg{position:fixed;inset:0;z-index:-2;background:var(--bg)}
 @media (prefers-reduced-motion:reduce){
-  .blob,.mq-track{animation:none!important}
+  .mq-track{animation:none!important}
   *{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
 
@@ -588,57 +572,155 @@ a.reacao:hover{border-color:var(--dim);color:var(--ink)}
 .press-sec.destaque .sec-head h2{font-size:clamp(34px,5.4vw,72px);letter-spacing:-.035em;line-height:1}
 .parc-sec{padding-top:0}
 
-/* ============ HOME ENXUTA (dez. 2026): hero de fundo, ND-01 que abre, pouco texto ============ */
-#hero.hx{justify-content:flex-end;padding-bottom:clamp(64px,11vh,120px)}
-.hero-txt{max-width:880px}
-#hero h1{margin:0 0 20px}
-#hero .hero-sub{margin-bottom:30px;max-width:480px}
-#hero .hero-acts{margin-bottom:0}
+/* ============ HOME (dez. 2026, Hallmark redesign): vídeo só de fundo, ND-01 na diagonal, fotos esparsas ============ */
+:root{
+  --veu-1:rgba(5,8,7,.15); --veu-2:rgba(5,8,7,.25); --veu-3:rgba(5,8,7,.4); --veu-4:rgba(5,8,7,.55);
+  --veu-5:rgba(5,8,7,.75); --veu-6:rgba(5,8,7,.85);
+  --claro-linha:rgba(29,29,31,.1); --claro-linha2:rgba(29,29,31,.2); --claro-veu:rgba(232,237,235,.92);
+  --led:#EEF58A; --led-brilho:rgba(206,220,0,.9); --led-halo:rgba(206,220,0,.45);
+  --gut:max(26px,calc((100% - var(--max))/2 + 26px));
+}
+/* a home vai de borda a borda; cada faixa recolhe o próprio conteúdo na largura do site */
+main:has(>.home){max-width:none;padding:0}
+.home>section:not(.sangria):not(#hero):not(.nd01){max-width:var(--max);margin-inline:auto;padding-inline:26px}
+/* um bloco claro só para a faixa da missão: os mesmos papéis do tema claro do DS */
+.claro{
+  --bg:var(--pia-light); --ink:var(--sulco-medium); --muted:var(--pia-dark); --dim:var(--sulco-light);
+  --tom:29,29,31; --ink-rgb:29,29,31; --line:var(--claro-linha); --line2:var(--claro-linha2); --foco:var(--axon);
+  background:var(--bg); color:var(--ink)}
+.home :focus-visible{outline:2px solid var(--foco,var(--syn));outline-offset:3px;transition:none}
 
-.nd01{position:relative;height:420vh;margin:0 0 clamp(70px,10vh,120px)}
-.nd01-palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;
-  width:100vw;margin-left:calc(50% - 50vw)}
-.nd01-palco::before{content:'';position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(60% 55% at 50% 56%,color-mix(in srgb,var(--cortex) 55%,transparent),transparent 70%)}
-.nd01-cab{position:absolute;left:0;right:0;top:clamp(84px,13vh,128px);text-align:center;z-index:30;padding:0 20px}
-.nd01-cab h2{font-size:clamp(28px,3.6vw,48px);font-weight:600;letter-spacing:-.025em;margin-top:12px}
-.nd01-cab .eyebrow{display:inline-flex}
-.nd01-cena{position:absolute;left:0;top:0;width:1280px;height:2480px;transform-origin:0 0;will-change:transform}
+/* ---- hero: o vídeo em laço, sem efeito, só fundo ---- */
+#hero.hv{min-height:max(620px,100svh);display:flex;flex-direction:column;justify-content:flex-end;
+  padding:140px var(--gut) clamp(56px,10vh,110px);position:relative;isolation:isolate}
+.hv-fundo{position:absolute;inset:0;z-index:-1;overflow:hidden;background:var(--void)}
+.hv-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 45%;opacity:0;
+  transition:opacity 1.2s var(--ease)}
+.hv-v.on{opacity:1}
+.hv-fundo::after{content:'';position:absolute;inset:0;pointer-events:none}
+/* quatro camadas de filtro para testar (?fundo=a, b, c ou d) */
+[data-fundo="a"] .hv-v{filter:brightness(.5) saturate(.7) contrast(1.05)}
+[data-fundo="a"] .hv-fundo::after{background:
+  linear-gradient(0deg,var(--void) 2%,var(--veu-3) 45%,var(--veu-1)),
+  linear-gradient(90deg,var(--veu-6),var(--veu-2) 62%,transparent)}
+[data-fundo="b"] .hv-v{filter:grayscale(1) brightness(.62) contrast(1.1)}
+[data-fundo="b"] .hv-fundo::before{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:var(--cortex);mix-blend-mode:color;opacity:.9}
+[data-fundo="b"] .hv-fundo::after{z-index:2;background:
+  linear-gradient(0deg,var(--void) 2%,transparent 55%),linear-gradient(90deg,var(--veu-6),transparent 65%)}
+[data-fundo="c"] .hv-v{filter:blur(14px) brightness(.62) saturate(1.1);transform:scale(1.08)}
+[data-fundo="c"] .hv-fundo::after{background:
+  linear-gradient(0deg,var(--void) 2%,transparent 50%),linear-gradient(90deg,var(--veu-4),transparent 60%)}
+[data-fundo="d"] .hv-v{filter:brightness(.55) saturate(.55)}
+[data-fundo="d"] .hv-fundo::after{background:
+  repeating-linear-gradient(0deg,var(--veu-3) 0 1px,transparent 1px 3px),
+  radial-gradient(120% 90% at 70% 45%,transparent 30%,var(--void) 88%),
+  linear-gradient(90deg,var(--veu-5),transparent 60%)}
+.hero-txt{max-width:760px;position:relative}
+@media (max-width:720px){.hv-v{object-position:80% 35%}
+  #hero.hv .hv-fundo::after{background:linear-gradient(0deg,var(--void) 8%,var(--veu-4) 55%,var(--veu-1))}}
+#hero.hv h1{font-size:clamp(42px,6.4vw,88px);font-weight:600;letter-spacing:-.03em;line-height:.98;margin:0 0 22px;
+  text-wrap:balance;overflow-wrap:break-word;min-width:0}
+#hero.hv .hero-sub{font-family:var(--fd);font-size:clamp(16px,1.6vw,19px);color:var(--muted);max-width:500px;margin:0 0 30px}
+.hv-pausa{position:absolute;right:var(--gut);bottom:clamp(56px,10vh,110px);width:40px;height:40px;border-radius:50%;
+  border:1px solid var(--line2);display:grid;place-items:center;color:var(--ink);background:var(--veu-3);
+  transition:border-color .15s,background .15s}
+.hv-pausa:hover{border-color:var(--dim);background:rgba(var(--tom),.08)}
+.hv-pausa svg{width:12px;height:12px}
+.hv-pausa .i-play,.hv.parado .hv-pausa .i-pausa{display:none}
+.hv.parado .hv-pausa .i-play{display:block}
+.hero-txt>*{animation:hv-surge .9s var(--ease) both}
+.hero-txt>:nth-child(2){animation-delay:.12s}.hero-txt>:nth-child(3){animation-delay:.24s}
+@keyframes hv-surge{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* ---- ND-01: abre na diagonal, ao fundo, à direita; o texto conta o que a equipe faz ---- */
+.nd01{position:relative;height:520vh;margin:0 0 clamp(90px,12vh,150px)}
+.nd01-palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.nd01-cena{position:absolute;left:0;top:0;width:1280px;height:2480px;transform-origin:0 0;will-change:transform;
+  opacity:.8;filter:brightness(.85) saturate(.85)}
 .nd01-cam{position:absolute;left:0;top:0;width:1280px;height:2480px;will-change:transform,opacity;pointer-events:none}
 .nd01-cam img{position:absolute;display:block}
 .nd01-cam.luz img{mix-blend-mode:screen}
-.nd01-led{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#EEF58A;
-  box-shadow:0 0 6px 2px rgba(206,220,0,.9),0 0 22px 6px rgba(206,220,0,.45)}
-.nd01-rot{position:absolute;left:0;top:0;z-index:31;display:flex;align-items:center;gap:12px;font-size:13px;color:var(--ink);
-  white-space:nowrap;opacity:0;will-change:transform,opacity;pointer-events:none}
-.nd01-rot::before{content:'';width:36px;height:1px;background:rgba(232,237,235,.3)}
-.nd01-rot b{font-family:var(--fd);font-weight:600;font-size:11px;letter-spacing:.12em;color:var(--syn)}
-.nd01-fase{position:absolute;left:0;right:0;bottom:clamp(28px,6vh,60px);text-align:center;z-index:30;padding:0 20px}
-.nd01-fase .t{font-family:var(--fd);font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--syn)}
-.nd01-fase .p{margin-top:6px;color:var(--ink);font-size:15px}
-.nd01-fase .nota{margin-top:10px;font-size:12px;color:var(--dim)}
-@media (max-width:760px){.nd01{height:340vh}.nd01-rot{display:none}}
+.nd01-led{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--led);
+  box-shadow:0 0 6px 2px var(--led-brilho),0 0 22px 6px var(--led-halo)}
+.nd01-palco::after{content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,var(--void) 18%,var(--veu-4) 46%,transparent 70%)}
+.nd01-txt{position:absolute;z-index:2;left:var(--gut);top:0;bottom:0;width:min(440px,40vw);
+  display:flex;flex-direction:column;justify-content:center;gap:40px}
+.nd01-txt h2{font-size:clamp(17px,1.4vw,20px);font-weight:500;color:var(--muted);letter-spacing:0}
+.nd01-passos{position:relative;min-height:220px;border-left:1px solid var(--line2);padding-left:26px}
+.nd01-passo{position:absolute;left:26px;right:0;top:0;opacity:0;transform:translateY(10px);
+  transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.nd01-passo.on{opacity:1;transform:none}
+.nd01-passo h3{font-size:clamp(30px,3.4vw,48px);font-weight:600;letter-spacing:-.025em;line-height:1.04;margin-bottom:16px}
+.nd01-passo p{font-size:17px;color:var(--muted);max-width:32ch}
+.nd01-trilho{position:absolute;left:-1px;top:0;width:1px;height:20%;background:var(--syn);transition:transform .5s var(--ease)}
+.nd01-nota{font-size:13px;color:var(--dim)}
+@media (max-width:860px){
+  .nd01{height:440vh}
+  .nd01-cena{opacity:.4}
+  .nd01-palco::after{background:linear-gradient(0deg,var(--void) 30%,var(--veu-3) 60%,transparent)}
+  .nd01-txt{left:18px;right:18px;width:auto;top:auto;bottom:8vh;justify-content:flex-end;gap:22px}
+}
 
-.manifesto{max-width:860px;margin-left:auto;margin-right:auto;text-align:center}
-.manifesto .big{font-family:var(--fd);font-size:clamp(26px,3.6vw,46px);font-weight:500;line-height:1.16;letter-spacing:-.022em;text-wrap:balance}
-.manifesto .after{margin-top:22px;color:var(--muted);font-size:16px}
+/* ---- missão: a faixa clara, com a foto do EEG ---- */
+.missao{padding:clamp(80px,12vh,140px) 0;margin-bottom:0}
+.missao-in{max-width:var(--max);margin:0 auto;padding:0 26px;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);
+  gap:56px;align-items:center}
+.missao .big{font-family:var(--fd);font-size:clamp(28px,3.6vw,50px);font-weight:500;line-height:1.1;letter-spacing:-.025em;
+  text-wrap:balance;overflow-wrap:break-word;min-width:0}
+.missao .after{margin-top:24px;font-size:17px;color:var(--muted)}
+.missao figure{margin:0;aspect-ratio:4/5;overflow:hidden;border-radius:var(--r)}
+.missao img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+@media (max-width:860px){.missao-in{grid-template-columns:minmax(0,1fr);gap:36px}}
 
-.sec-tit{font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.02em;margin-bottom:34px}
-.capas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line)}
-.capa{padding:26px 22px 8px 0}
-.capa+.capa{padding-left:22px;border-left:1px solid var(--line)}
-.capa h3{font-size:17px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
-.capa p{font-size:14px;color:var(--muted)}
-@media (max-width:980px){.capas{grid-template-columns:1fr 1fr}.capa,.capa+.capa{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}}
-@media (max-width:560px){.capas{grid-template-columns:1fr}}
+/* ---- projetos: um índice em tipo ---- */
+.home-proj{padding-top:clamp(90px,12vh,150px)}
+.home-proj h2{font-size:clamp(30px,3.6vw,48px);font-weight:600;letter-spacing:-.025em;margin-bottom:36px;overflow-wrap:break-word;min-width:0}
+.hp-lista{list-style:none;border-top:1px solid var(--line)}
+.hp-lista a{display:grid;grid-template-columns:56px minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:24px;align-items:center;
+  padding:22px 4px;border-bottom:1px solid var(--line);transition:background .2s}
+.hp-lista a:hover{background:rgba(var(--tom),.025)}
+.hp-lista .ic{width:44px;height:44px}
+.hp-lista .ic svg{width:100%;height:100%}
+.hp-lista b{font-family:var(--fd);font-size:clamp(19px,1.8vw,24px);font-weight:600;letter-spacing:-.01em}
+.hp-lista span{color:var(--muted);font-size:15px}
+.hp-lista small{font-size:13px;color:var(--dim)}
+.hp-todos{margin-top:28px}
+@media (max-width:760px){.hp-lista a{grid-template-columns:40px minmax(0,1fr);gap:4px 16px}.hp-lista span{grid-column:2}.hp-lista small{display:none}}
 
-.fecho{text-align:center;padding:clamp(40px,8vh,90px) 0}
-.fecho h2{font-size:clamp(30px,4.2vw,56px);font-weight:600;letter-spacing:-.03em;margin-bottom:28px;text-wrap:balance}
+/* ---- placa: dois recortes do dispositivo, grandes ---- */
+.placa{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px;align-items:end}
+.placa figure{margin:0;overflow:hidden;border-radius:var(--r);background:var(--painel)}
+.placa figure:first-child{aspect-ratio:4/3}
+.placa figure:last-child{aspect-ratio:3/4}
+.placa img{width:100%;height:100%;object-fit:cover;display:block}
+.placa-txt{grid-column:1/-1;display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-top:20px}
+.placa-txt h2{font-size:clamp(26px,3vw,40px);font-weight:600;letter-spacing:-.02em}
+.placa-txt p{font-size:13px;color:var(--dim)}
+@media (max-width:760px){.placa{grid-template-columns:minmax(0,1fr)}.placa figure:last-child{aspect-ratio:4/3}.placa-txt{flex-direction:column}}
+
+/* ---- fecho sobre a foto da órtese ---- */
+.fecho{position:relative;min-height:min(86vh,760px);display:flex;align-items:center;margin-bottom:0;isolation:isolate}
+.fecho-foto{position:absolute;inset:0;z-index:-1;overflow:hidden;background:var(--pia-light)}
+.fecho-foto img{width:100%;height:100%;object-fit:cover;object-position:20% 40%;display:block;transform:scaleX(-1)}   /* espelhada: o braço fica à direita do texto */
+.fecho-in{max-width:var(--max);margin:0 auto;padding:0 26px;width:100%;display:flex;justify-content:flex-start;align-self:flex-start;padding-top:clamp(70px,12vh,120px)}
+.fecho-box{max-width:min(400px,30vw);color:var(--sulco-medium)}
+.hn-tit{font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.02em;margin-bottom:28px}
+.fecho-box h2{font-size:clamp(32px,4vw,54px);font-weight:600;letter-spacing:-.03em;line-height:1.04;margin-bottom:26px;text-wrap:balance}
+.fecho-box .btn.solid{background:var(--sulco-medium);color:var(--pia-light)}
+@media (max-width:760px){.fecho{align-items:flex-end;padding-bottom:40px}.fecho-in{align-self:auto;padding-top:0}.fecho-box{max-width:none}.fecho-foto img{object-position:10% 30%}
+  .fecho-foto::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,var(--claro-veu) 30%,transparent 70%)}}
+
+@media (prefers-reduced-motion:reduce){
+  .hv-v,.nd01-passo,.nd01-trilho{transition:none}
+  .hero-txt>*{animation:none}
+}
 </style>
 </head>
 <body>
 
-<div id="bg"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div id="bg"></div>
 
 <div id="nd-cab"></div>
 
@@ -649,7 +731,6 @@ a.reacao:hover{border-color:var(--dim);color:var(--ink)}
 <div id="toast"></div>
 
 <script src="ds/casca.js"></script>
-<script src="hero/hero.js"></script>
 <script src="marca-projeto/marca.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script>
@@ -800,6 +881,7 @@ en:{ label:'EN', htmlLang:'en',
         fill:'Lab automation', cells:'Cell imaging' } },
     meta:[['Based at','LABBIO, UFMG'],['Belo Horizonte','19°52′S 43°58′W'],
           ['Field','Health technology'],['Structure','Nonprofit initiative']],
+    plate:{ h:'Designed down to the seam.', p:'ND-01 design concept.', a1:'Corner of the ND-01 with its light ring', a2:'Magnetic connector of the ND-01' },
     dev:{ lb:'ND-01 concept', h2:'Every layer, designed.', nota:'A design concept, not a product.',
       fases:[['Closed','A single line of light marks the seam.'],['Opening','Every part moves on its own.'],['Ten layers','From the shell to the electrodes.'],['The board','Where the firmware runs.']],
       partes:['Top shell, button and LEDs','Synapse light guide','Circuit board','Pouch battery','Inner chassis','Wireless charging coil','Bottom housing','Conductive layer','Hydrogel electrodes','Peel-off films'] },
@@ -930,6 +1012,7 @@ pt:{ label:'PT', htmlLang:'pt-BR',
         fill:'Automação de laboratório', cells:'Imagem celular' } },
     meta:[['Sediada no','LABBIO, UFMG'],['Belo Horizonte','19°52′S 43°58′W'],
           ['Área','Tecnologia em saúde'],['Estrutura','Sem fins lucrativos']],
+    plate:{ h:'Desenhado até a junta.', p:'Conceito de design ND-01.', a1:'Canto do ND-01 com o anel de luz', a2:'Conector magnético do ND-01' },
     dev:{ lb:'Conceito ND-01', h2:'Cada camada, desenhada.', nota:'Um conceito de design, não um produto.',
       fases:[['Fechado','Um fio de luz marca a junta.'],['Abrindo','Cada peça se move sozinha.'],['Dez camadas','Da tampa aos eletrodos.'],['A placa','Onde o firmware roda.']],
       partes:['Tampa, botão e LEDs','Guia de luz Synapse','Placa de circuito','Bateria pouch','Chassi interno','Bobina de carga sem fio','Invólucro inferior','Camada condutora','Eletrodos de hidrogel','Películas individuais'] },
@@ -1071,6 +1154,7 @@ fr:{ label:'FR', htmlLang:'fr',
         fill:'Automatisation de laboratoire', cells:'Imagerie cellulaire' } },
     meta:[['Hébergée au','LABBIO, UFMG'],['Belo Horizonte','19°52′S 43°58′W'],
           ['Domaine','Technologies de la santé'],['Structure','À but non lucratif']],
+    plate:{ h:'Dessiné jusqu\'à la jointure.', p:'Concept de design ND-01.', a1:'Angle du ND-01 avec son anneau de lumière', a2:'Connecteur magnétique du ND-01' },
     dev:{ lb:'Concept ND-01', h2:'Chaque couche, dessinée.', nota:'Un concept de design, pas un produit.',
       fases:[['Fermé','Un fil de lumière marque la jointure.'],['Ouverture','Chaque pièce bouge seule.'],['Dix couches','De la coque aux électrodes.'],['La carte','Là où tourne le firmware.']],
       partes:['Coque supérieure, bouton et LED','Guide de lumière Synapse','Carte électronique','Batterie pouch','Châssis interne','Bobine de recharge sans fil','Boîtier inférieur','Couche conductrice','Électrodes en hydrogel','Films de protection'] },
@@ -2051,7 +2135,8 @@ async function loadProjects(){
       // a project page only repaints its text, never the animation
       const r = route();
       if (r === 'projects' && rotaProjeto()){ if (projeto.dados) projetoPintar(); }
-      else if (r === 'home' || r === 'projects') render(r);
+      else if (r === 'home') homeProj();      // só a lista, sem reiniciar o vídeo nem o ND-01
+      else if (r === 'projects') render(r);
     }
   }catch(_){ /* fallback content stays */ }
 }
@@ -2081,11 +2166,6 @@ async function loadPress(){
 }
 
 /* ---------------- pages ---------------- */
-/* o título do hero sobe palavra por palavra (só quando é texto puro) */
-function heroTitulo(h){
-  if (/[<&]/.test(h)) return h;
-  return h.split(' ').map((w,i)=>`<span class="hx-w"><span style="--i:${i}">${w}</span></span>`).join(' ');
-}
 /* os parceiros: a faixa que corre, usada no topo da página de projetos */
 function parceirosFaixa(){
   const partners = PARTNERS.map(pt => `
@@ -2134,71 +2214,143 @@ function galeriaConceitos(){
 }
 
 function pageHome(){
-  const t = T().home;
+  const t = T().home, g = GALERIA_L[state.lang] || GALERIA_L.en;
+  const fundo = ['a','b','c','d'].includes(new URLSearchParams(location.search).get('fundo')) ? new URLSearchParams(location.search).get('fundo') : 'a';
   return `
-  <section id="hero">
-    <div class="hx-fx" aria-hidden="true"><canvas></canvas></div>
+  <div class="home">
+  <section id="hero" class="hv" data-fundo="${fundo}">
+    <div class="hv-fundo" aria-hidden="true">
+      <video class="hv-v" muted playsinline preload="none" disablepictureinpicture></video>
+      <video class="hv-v" muted playsinline preload="none" disablepictureinpicture></video>
+    </div>
     <div class="hero-txt">
-      <h1>${heroTitulo(t.h1)}</h1>
+      <h1>${t.h1}</h1>
       <p class="hero-sub">${t.sub}</p>
-      <div class="hero-acts">
-        <a class="btn solid" href="#/projects">${t.b1} <span class="ar">${IC.arrow}</span></a>
-      </div>
+      <div class="hero-acts"><a class="btn solid" href="#/projects">${t.b1} <span class="ar">${IC.arrow}</span></a></div>
     </div>
-    <div class="hx-hud" role="group" aria-label="${t.reel.label}">
-      <span class="hx-n" aria-hidden="true"></span>
-      <span class="hx-barras" aria-hidden="true"></span>
-      <span class="hx-rot" aria-live="off"></span>
-      <button class="hx-pausa" type="button" aria-pressed="false" aria-label="${t.reel.pause}">
-        <svg class="i-pausa" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx=".6" fill="currentColor"/><rect x="7.4" y="1.5" width="2.6" height="9" rx=".6" fill="currentColor"/></svg>
-        <svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8a.6.6 0 0 0 .9.5l7-4.4a.6.6 0 0 0 0-1L3.9 1.1a.6.6 0 0 0-.9.5z" fill="currentColor"/></svg>
-      </button>
-    </div>
+    <button class="hv-pausa" type="button" aria-pressed="false" aria-label="${t.reel.pause}">
+      <svg class="i-pausa" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx=".6" fill="currentColor"/><rect x="7.4" y="1.5" width="2.6" height="9" rx=".6" fill="currentColor"/></svg>
+      <svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8a.6.6 0 0 0 .9.5l7-4.4a.6.6 0 0 0 0-1L3.9 1.1a.6.6 0 0 0-.9.5z" fill="currentColor"/></svg>
+    </button>
   </section>
 
-  ${nd01Secao(t.dev)}
+  ${nd01Secao(t)}
 
-  <section class="manifesto reveal">
-    <p class="big">${t.s1.big}</p>
-    <p class="after">${t.s1.after}</p>
-  </section>
-
-  <section>
-    <h2 class="sec-tit reveal">${t.s2.h2}</h2>
-    <div class="capas">${t.s2.rows.map(x=>`
-      <div class="capa reveal"><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('')}
+  <section class="missao claro sangria">
+    <div class="missao-in">
+      <div><p class="big">${t.s1.big}</p><p class="after">${t.s1.after}</p></div>
+      <figure><img src="assets/conceitos/53-eeg.webp" alt="${esc(g.cap.eeg)}" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
-  ${galeriaConceitos()}
+  <section class="home-proj" id="home-proj">${homeProjHTML()}</section>
+
+  <section class="placa">
+    <figure><img src="assets/conceitos/detalhe-1.webp" alt="${esc(t.plate.a1)}" loading="lazy" decoding="async" style="object-position:50% 60%"></figure>
+    <figure><img src="assets/conceitos/detalhe-5.webp" alt="${esc(t.plate.a2)}" loading="lazy" decoding="async"></figure>
+    <div class="placa-txt"><h2>${esc(t.plate.h)}</h2><p>${esc(t.plate.p)}</p></div>
+  </section>
 
   <section id="home-news" hidden></section>
 
-  <section class="fecho reveal">
-    <h2>${t.band.h2}</h2>
-    <a class="btn solid" href="#/contact">${t.band.btn} <span class="ar">${IC.arrow}</span></a>
-  </section>`;
+  <section class="fecho sangria">
+    <div class="fecho-foto"><img src="assets/conceitos/41-modelo-claro.webp" alt="${esc(g.cap.ortese)}" loading="lazy" decoding="async"></div>
+    <div class="fecho-in"><div class="fecho-box">
+      <h2>${t.band.h2}</h2>
+      <a class="btn solid" href="#/contact">${t.band.btn} <span class="ar">${IC.arrow}</span></a>
+    </div></div>
+  </section>
+  </div>`;
 }
 
-/* ---------------- ND-01: o dispositivo que abre com a rolagem ----------------
+/* os projetos da home: um índice em tipo, a marca de cada um, a frase e a fase */
+function homeProjHTML(){
+  const t = T(), h = t.home.s3, ps = state.projects || [];
+  return `
+    <h2>${esc(h.h2.replace('{n}', ps.length))}</h2>
+    <ul class="hp-lista">${ps.map(p => `
+      <li><a href="${projLink(p)}"><span class="ic" aria-hidden="true">${window.NDMarca ? NDMarca.icone(p.slug) : ''}</span>
+        <b>${esc(p.nome)}</b><span>${esc(pxx(p, 'tagline'))}</span><small>${esc(pxx(p, 'status'))}</small></a></li>`).join('')}
+    </ul>
+    <a class="btn ghost hp-todos" href="#/projects">${esc(t.ui.all)} <span class="ar">${IC.arrow}</span></a>`;
+}
+function homeProj(){ const el = document.getElementById('home-proj'); if (el) el.innerHTML = homeProjHTML(); }
+
+/* ---------------- hero: os clipes em laço, como um gif, sem WebGL ----------------
+   Dois <video> se revezam com uma dissolução. Os arquivos ficam fora do git
+   (media/hero/v2/ no localhost, ou o R2 em produção); sem eles fica o pôster. */
+const HV_CLIPES = ['05','01','04a','09a','10','08','11'];
+function hvBase(){
+  if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) || new URLSearchParams(location.search).get('midia') === 'local') return 'media/hero/v2/';
+  return window.ND_HERO_MEDIA_V2 || 'https://media.neurodynamics.dev/hero/v2/';
+}
+let hvParar = null;
+function heroInit(){
+  hvParar?.(); hvParar = null;
+  const sec = document.getElementById('hero'); if (!sec) return;
+  const vs = [...sec.querySelectorAll('.hv-v')], bt = sec.querySelector('.hv-pausa'), tx = T().home.reel;
+  const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ext = vs[0].canPlayType('video/webm; codecs="vp9"') ? '.webm' : '.mp4';
+  const n = HV_CLIPES.length, pedeClipe = HV_CLIPES.indexOf(new URLSearchParams(location.search).get('clipe'));
+  const ini = pedeClipe >= 0 ? pedeClipe : Math.floor(Math.random() * n);   // ?clipe=05 fixa o primeiro, para comparar filtros
+  let i = 0, ativo = 0, pedido = rm ? 'pausa' : null, visivel = true, trocando = false, vivo = true;
+  const id = k => HV_CLIPES[(ini + k) % n];
+  const carregar = (v, k) => { v.poster = 'hero/posters/' + id(k) + '.webp'; v.dataset.k = k; v.src = hvBase() + id(k) + ext; v.preload = 'auto'; };
+  const parado = () => pedido === 'pausa' || !visivel;
+  function tocar(){ const v = vs[ativo]; if (parado()) { v.pause(); } else v.play().catch(() => {}); }
+  function troca(){
+    if (trocando || !vivo) return; trocando = true;
+    const a = vs[ativo], b = vs[1 - ativo];
+    i++; if (+b.dataset.k !== i) carregar(b, i);
+    b.currentTime = 0; b.classList.add('on'); a.classList.remove('on'); ativo = 1 - ativo; tocar();
+    setTimeout(() => { if (!vivo) return; a.pause(); carregar(a, i + 1); trocando = false; }, 1300);
+  }
+  vs.forEach(v => {
+    v.addEventListener('timeupdate', () => { if (v === vs[ativo] && v.duration && v.currentTime > v.duration - 1.2) troca(); });
+    v.addEventListener('ended', () => { if (v === vs[ativo]) troca(); });
+  });
+  carregar(vs[0], 0); vs[0].classList.add('on');
+  vs[0].addEventListener('playing', () => { if (vs[1].dataset.k === undefined) carregar(vs[1], 1); }, { once: true });
+  function pinta(){
+    const p = pedido === 'pausa';
+    sec.classList.toggle('parado', p); bt.setAttribute('aria-pressed', String(p));
+    bt.setAttribute('aria-label', p ? tx.play : tx.pause);
+  }
+  bt.addEventListener('click', () => { pedido = pedido === 'pausa' ? 'play' : 'pausa'; pinta(); tocar(); });
+  const io = new IntersectionObserver(([en]) => { visivel = en.isIntersecting && !document.hidden; tocar(); });
+  io.observe(sec);
+  const vis = () => { visivel = !document.hidden; tocar(); };
+  document.addEventListener('visibilitychange', vis);
+  pinta(); tocar();
+  hvParar = () => { vivo = false; io.disconnect(); document.removeEventListener('visibilitychange', vis);
+    vs.forEach(v => { v.pause(); v.removeAttribute('src'); v.load(); }); };
+}
+
+/* ---------------- ND-01: o dispositivo que abre na diagonal ----------------
    Dez camadas, cada uma uma imagem na mesma câmera (cena de 1280 x 2480).
-   [arquivo, caixa no quadro aberto (x, y, w, h), deslocamento até fechado] */
+   [arquivo, caixa no quadro aberto (x, y, w, h), deslocamento até fechado].
+   Fica à direita e ao fundo; à esquerda, o que a equipe faz, um passo por vez. */
 const ND01 = [
   ['tampa',[257,126.1,766,470.9],1704.4], ['luz-guia',[228,313,824,505],1515.0], ['placa',[372,604.3,536,316.4],1325.6],
   ['bateria',[420,825.0,449,275.9],1136.3], ['chassi',[280,939.1,720,442.9],946.9], ['bobina',[504,1278.0,272,189.0],757.5],
   ['base',[257,1293.5,766,482.9],568.1], ['filme',[272,1533.7,736,424.6],378.8], ['eletrodos',[316,1749.8,648,381.4],189.4],
   ['peliculas',[248,1909.4,784,452.2],0]];
-function nd01Secao(d){
+function nd01Secao(t){
+  const d = t.dev, rows = t.s2.rows;
   return `
-  <section class="nd01" id="nd01" aria-label="${esc(d.lb)}">
+  <section class="nd01" id="nd01" aria-label="${esc(t.s2.h2)}">
     <div class="nd01-palco">
-      <div class="nd01-cab"><span class="eyebrow">${esc(d.lb)}</span><h2>${esc(d.h2)}</h2></div>
       <div class="nd01-cena" aria-hidden="true">${ND01.map((c,i)=>{ const [x,y,w,h]=c[1];
         return `<div class="nd01-cam${c[0]==='luz-guia'?' luz':''}" style="z-index:${20-i}"><img src="assets/nd01/${c[0]}.webp" alt="" decoding="async" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${c[0]==='tampa'?[[503.8,392.6],[531,408.2],[558.3,423.9]].map(([a,b])=>`<span class="nd01-led" style="left:${a}px;top:${b}px"></span>`).join(''):''}</div>`; }).join('')}
         <div class="nd01-cam luz nd01-junta" style="z-index:19"><img src="assets/nd01/luz-junta.webp" alt="" decoding="async" style="left:219px;top:1822px;width:842px;height:526px"></div>
       </div>
-      ${d.partes.map((n,i)=>`<div class="nd01-rot" aria-hidden="true"><b>${String(i+1).padStart(2,'0')}</b>${esc(n)}</div>`).join('')}
-      <div class="nd01-fase"><p class="t"></p><p class="p"></p><p class="nota">${esc(d.nota)}</p></div>
+      <div class="nd01-txt">
+        <h2>${esc(t.s2.h2)}</h2>
+        <div class="nd01-passos"><span class="nd01-trilho" aria-hidden="true"></span>${rows.map((r,i)=>`
+          <div class="nd01-passo${i?'':' on'}"><h3>${esc(r[0])}</h3><p>${esc(r[1])}</p></div>`).join('')}
+        </div>
+        <p class="nd01-nota">${esc(d.nota)}</p>
+      </div>
     </div>
   </section>`;
 }
@@ -2206,49 +2358,45 @@ let nd01Parar = null;
 function nd01Init(){
   nd01Parar?.(); nd01Parar = null;
   const sec = document.getElementById('nd01'); if (!sec) return;
-  const fases = T().home.dev.fases;
   const palco = sec.querySelector('.nd01-palco'), cena = sec.querySelector('.nd01-cena');
   const cams = [...cena.querySelectorAll('.nd01-cam:not(.nd01-junta)')], junta = cena.querySelector('.nd01-junta');
-  const rots = [...sec.querySelectorAll('.nd01-rot')], leds = [...cena.querySelectorAll('.nd01-led')];
-  const ft = sec.querySelector('.nd01-fase .t'), fp = sec.querySelector('.nd01-fase .p');
-  const cab = sec.querySelector('.nd01-cab'), fase = sec.querySelector('.nd01-fase');
-  const K = 1.4, EXT = ['tampa','luz-guia','base'];
+  const leds = [...cena.querySelectorAll('.nd01-led')], passos = [...sec.querySelectorAll('.nd01-passo')], trilho = sec.querySelector('.nd01-trilho');
+  const K = 1.4, DIAG = 0.62;            // DIAG: quanto cada camada anda para o lado por unidade que desce
   const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const cl = (x,a,b)=>Math.min(b,Math.max(a,x)), ss = (a,b,x)=>{ x=cl((x-a)/(b-a),0,1); return x*x*(3-2*x); }, mix = (a,b,t)=>a+(b-a)*t;
-  let p = -1, vis = false, raf = 0, faseAt = -1;
+  let p = 0, vis = false, raf = 0, passoAt = 0;
+  const N = passos.length;
   function quadro(t){
-    const W = palco.clientWidth, H = palco.clientHeight, estreito = W < 760;
-    const e = ss(0.08,0.5,p), z = ss(0.72,0.94,p);
-    let top = 1e9, bot = -1e9;
-    ND01.forEach(c=>{ const off = c[2]*(1-e*K); if (e<0.02 && !EXT.includes(c[0])) return;
-      top = Math.min(top, c[1][1]+off); bot = Math.max(bot, c[1][1]+c[1][3]+off); });
-    /* a câmera enquadra entre o título e a legenda */
-    const y0 = cab.offsetTop + cab.offsetHeight + 24, y1 = fase.offsetTop - 24, Hu = Math.max(120, y1 - y0);
-    const fit = Math.min(Hu/(bot-top), W*(estreito?0.86:0.42)/824);
-    const pl = ND01[2][1], plOff = ND01[2][2]*(1-e*K);
-    const sz = Math.min(W*(estreito?0.92:0.56)/pl[2], Hu*0.9/pl[3]);
-    const s = mix(fit, sz, z);
-    const cx = mix(640, pl[0]+pl[2]/2, z), cy = mix((top+bot)/2, pl[1]+pl[3]/2+plOff, z);
-    const ox = W*0.5, oy = (y0 + y1)/2;
+    const W = palco.clientWidth, H = palco.clientHeight, estreito = W < 860;
+    const e = ss(0.06, 0.4, p);                  // abrir
+    const z = ss(0.4, 0.55, p);                  // aproximar
+    const via = ss(0.45, 1, p);                  // percorrer as camadas, de cima para baixo
+    /* posição de cada camada: desce K e anda na diagonal na mesma medida */
+    const pos = ND01.map(c => { const dy = c[2]*(1-e*K) - c[2]; const off = c[2]*(1-e*K); return [ -dy*0 + (c[1][1]+off+c[1][3]/2 - 1960)*DIAG*e, off ]; });
+    const meio = i => [ND01[i][1][0] + ND01[i][1][2]/2 + pos[i][0], ND01[i][1][1] + ND01[i][1][3]/2 + pos[i][1]];
+    const fechado = [640, 2090];
+    const sF = Math.min(H*0.62/540, W*(estreito?0.95:0.5)/830);
+    const sA = Math.min(H*0.9/2550, W*(estreito?0.9:0.5)/1900);
+    const sZ = H*0.85/900;
+    const s = mix(mix(sF, sA, e), sZ, z);
+    const alvoA = [(meio(0)[0]+meio(9)[0])/2, (meio(0)[1]+meio(9)[1])/2];
+    const k = via*(ND01.length-1), k0 = Math.floor(k), k1 = Math.min(ND01.length-1, k0+1), f = k-k0;
+    const alvoZ = [mix(meio(k0)[0], meio(k1)[0], f), mix(meio(k0)[1], meio(k1)[1], f)];
+    const cx = mix(mix(fechado[0], alvoA[0], e), alvoZ[0], z), cy = mix(mix(fechado[1], alvoA[1], e), alvoZ[1], z);
+    const ox = estreito ? W*0.5 : W*0.66, oy = H*(estreito ? 0.36 : 0.5);
     cena.style.transform = `translate(${ox-cx*s}px,${oy-cy*s}px) scale(${s})`;
     const respira = rm ? 1 : 0.82+0.18*Math.sin(t/900);
-    const rotA = estreito ? 0 : ss(0.46,0.56,p)*(1-ss(0.7,0.76,p));
     cams.forEach((d,i)=>{
-      const c = ND01[i], off = c[2]*(1-e*K);
-      d.style.transform = `translateY(${off}px)`;
-      let o = EXT.includes(c[0]) ? 1 : ss(0.02,0.25,e);
-      if (z>0 && c[0]!=='placa') o *= 1 - z;
-      if (c[0]==='luz-guia') o *= respira;
+      d.style.transform = `translate(${pos[i][0]}px,${pos[i][1]}px)`;
+      let o = ['tampa','luz-guia','base'].includes(ND01[i][0]) ? 1 : ss(0.02,0.25,e);
+      if (ND01[i][0]==='luz-guia') o *= respira;
       d.style.opacity = o;
-      const [x,y,w,h] = c[1];
-      rots[i].style.transform = `translate(${(ox-cx*s)+(x+w)*s+18}px,${(oy-cy*s)+(y+h/2+off)*s-9}px)`;
-      rots[i].style.opacity = rotA;
     });
-    cab.style.opacity = 1 - Math.sin(z*Math.PI)*0.92;   /* o título sai do caminho enquanto a câmera aproxima */
     junta.style.opacity = (1-ss(0,0.14,e))*(rm ? 1 : 0.88+0.12*Math.sin(t/900));
     leds.forEach((l,i)=> l.style.opacity = rm ? 1 : 0.6+0.4*Math.max(0, Math.sin(t/500-i*0.9)));
-    const f = p<0.08 ? 0 : p<0.46 ? 1 : p<0.72 ? 2 : 3;
-    if (f !== faseAt){ faseAt = f; ft.textContent = fases[f][0]; fp.textContent = fases[f][1]; }
+    const q = Math.min(N-1, Math.floor(cl(p, 0, 0.999)*N));
+    if (q !== passoAt){ passos[passoAt].classList.remove('on'); passos[q].classList.add('on'); passoAt = q; }
+    trilho.style.transform = `translateY(${q*100}%)`;
   }
   function ler(){ const r = sec.getBoundingClientRect(); p = cl(-r.top/Math.max(1, r.height-innerHeight), 0, 1); }
   function laco(t){ raf = 0; if (!vis) return; ler(); quadro(t); raf = requestAnimationFrame(laco); }
@@ -2893,8 +3041,7 @@ async function homeNews(){
     const { data, error } = await sb.rpc('noticias_publicas', { p_limite:3 });
     if (error || !Array.isArray(data) || !data.length || vez !== news.vez || !el.isConnected) return;
     const t = T().news;
-    el.innerHTML = `<div class="sec-head"><span class="eyebrow">${esc(t.home)}</span>
-        <div><h2>${esc(t.home)}</h2></div></div>
+    el.innerHTML = `<h2 class="hn-tit">${esc(t.home)}</h2>
       <div class="home-news">${data.map(it => {
         const link = it.tipo === 'noticia' && SLUG_OK.test(it.slug || '') ? '#/news/' + it.slug : '#/news';
         return `<a href="${link}"><div class="news-meta">${tagTipo(it.tipo)}<span>${esc(dataLonga(it.publicado_em))}</span></div><h3>${esc(it.titulo)}</h3></a>`; }).join('')}</div>
@@ -2913,7 +3060,6 @@ function route(){
 function render(r){
   const t = T();
   pressDestroy();                       // the old page's player goes with its markup
-  window.NDHero?.desmontar();           // and so do the hero's videos and GL context
   secN = 0;                             // section numbering restarts on every page
   document.documentElement.lang = t.htmlLang;
   document.title = t.titles[r];
@@ -2924,12 +3070,12 @@ function render(r){
   NDCasca.marcar(r);
   NDCasca.menu(false);
   observe();
-  nd01Parar?.(); nd01Parar = null;
+  nd01Parar?.(); nd01Parar = null; hvParar?.(); hvParar = null;
   if (r === 'home') nd01Init();
   if (r === 'projects') rotaProjeto() ? projetoInit() : indiceInit();
   if (r === 'news') newsInit();
   if (r === 'newsletter') confirmarInit();
-  if (r === 'home'){ news.vez++; homeNews(); window.NDHero?.montar($('#hero'), t.home.reel); }
+  if (r === 'home'){ news.vez++; homeNews(); heroInit(); }
 }
 window.addEventListener('hashchange', ()=>{ render(route()); window.scrollTo({top:0,behavior:'instant'}); });
 

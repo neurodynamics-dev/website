@@ -157,6 +157,15 @@ efeito. A tomografia (9A, 9B) e as células (13) passam sempre juntas.
 | `hero/posters/` | Primeiro quadro de cada clipe, 480×270. O primeiro desenho já sai com o efeito |
 | `scripts/hero-midia.sh` | Gera vídeos e pôsteres a partir dos masters |
 
+**Hero da home (dez. 2026): vídeo em laço, sem WebGL.** A home não carrega mais
+`hero/hero.js`: dois `<video>` se revezam (como um gif, mas 50 a 80 vezes mais leve:
+um clipe de 8 s tem 17 MB em GIF, 1,4 MB em WebP animado e 120 a 350 KB em
+VP9/H.264). Os arquivos ficam em `https://media.neurodynamics.dev/hero/v2/<id>.webm`
+e `.mp4` (960 px, sem áudio; ids em `HV_CLIPES`, no `index.html`); no localhost saem
+de `media/hero/v2/`. Sem os arquivos, fica o pôster de `hero/posters/`. Como não
+passam por WebGL, não precisam de CORS. `?fundo=a|b|c|d` troca a camada de filtro
+e `?clipe=05` fixa o primeiro clipe, para comparar.
+
 **Os vídeos ficam fora do git.** Vão para o R2, em
 `https://media.neurodynamics.dev/hero/v1/<id>.mp4` e `<id>.webm` (H.264 para
 Safari, Chrome e Edge; VP9 para os navegadores sem H.264). O bucket precisa
