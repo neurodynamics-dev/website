@@ -891,11 +891,11 @@ en:{ label:'EN', htmlLang:'en',
     s2:{ lb:'What we build', h2:'Engineering, end to end.',
       sub:'From first sketch to tested prototype, one team carries the idea through every layer of the stack.',
       rows:[
-        ['Software engineering','Clinical platforms and data tools.'],
         ['Firmware & embedded systems','Real-time, low-power, medical-grade.'],
+        ['Software engineering','Clinical platforms and data tools.'],
         ['AI for health','From signal to decision.'],
-        ['Signals & data','EEG, EMG, ECG and motion.'],
-        ['Integrated hardware','Electronics, mechanics and design, together.']] },
+        ['Integrated hardware','Electronics, mechanics and design, together.'],
+        ['Signals & data','EEG, EMG, ECG and motion.']] },
     s3:{ lb:'Selected work', h2:'{n} fronts, one direction.',
       sub:'Internal codenames for work that ranges from early research to field-ready systems.' },
     s4:{ lb:'In collaboration with', h2:'Grounded in the university.' },
@@ -1022,11 +1022,11 @@ pt:{ label:'PT', htmlLang:'pt-BR',
     s2:{ lb:'O que construímos', h2:'Engenharia de ponta a ponta.',
       sub:'Do primeiro esboço ao protótipo testado, uma equipe leva a ideia por todas as camadas do projeto.',
       rows:[
-        ['Engenharia de software','Plataformas clínicas e ferramentas de dados.'],
         ['Firmware e sistemas embarcados','Tempo real, baixo consumo, grau médico.'],
+        ['Engenharia de software','Plataformas clínicas e ferramentas de dados.'],
         ['IA para a saúde','Do sinal à decisão.'],
-        ['Sinais e dados','EEG, EMG, ECG e movimento.'],
-        ['Hardware integrado','Eletrônica, mecânica e design, juntos.']] },
+        ['Hardware integrado','Eletrônica, mecânica e design, juntos.'],
+        ['Sinais e dados','EEG, EMG, ECG e movimento.']] },
     s3:{ lb:'Trabalhos selecionados', h2:'{n} frentes, uma direção.',
       sub:'Nomes internos para trabalhos que vão da pesquisa inicial a sistemas prontos para o campo.' },
     s4:{ lb:'Em colaboração com', h2:'Enraizados na universidade.' },
@@ -1164,11 +1164,11 @@ fr:{ label:'FR', htmlLang:'fr',
     s2:{ lb:'Ce que nous construisons', h2:'De l\'ingénierie, de bout en bout.',
       sub:'De la première esquisse au prototype testé, une même équipe porte l\'idée à travers toutes les couches.',
       rows:[
-        ['Génie logiciel','Plateformes cliniques et outils de données.'],
         ['Firmware et systèmes embarqués','Temps réel, basse consommation, qualité médicale.'],
+        ['Génie logiciel','Plateformes cliniques et outils de données.'],
         ['IA pour la santé','Du signal à la décision.'],
-        ['Signaux et données','EEG, EMG, ECG et mouvement.'],
-        ['Matériel intégré','Électronique, mécanique et design, ensemble.']] },
+        ['Matériel intégré','Électronique, mécanique et design, ensemble.'],
+        ['Signaux et données','EEG, EMG, ECG et mouvement.']] },
     s3:{ lb:'Travaux choisis', h2:'{n} fronts, une direction.',
       sub:'Des noms de code internes pour des travaux allant de la recherche initiale aux systèmes prêts pour le terrain.' },
     s4:{ lb:'En collaboration avec', h2:'Ancrés dans l\'université.' },
@@ -2394,7 +2394,9 @@ function nd01Init(){
     });
     junta.style.opacity = (1-ss(0,0.14,e))*(rm ? 1 : 0.88+0.12*Math.sin(t/900));
     leds.forEach((l,i)=> l.style.opacity = rm ? 1 : 0.6+0.4*Math.max(0, Math.sin(t/500-i*0.9)));
-    const q = Math.min(N-1, Math.floor(cl(p, 0, 0.999)*N));
+    /* o passo segue a camada que a câmera mostra: a tampa fica com firmware, a placa com software,
+       o chassi com IA, a base com hardware, os eletrodos com sinais */
+    const q = p < 0.47 ? 0 : Math.min(N-1, Math.floor(via*(ND01.length-1)/2 + 0.5));
     if (q !== passoAt){ passos[passoAt].classList.remove('on'); passos[q].classList.add('on'); passoAt = q; }
     trilho.style.transform = `translateY(${q*100}%)`;
   }
