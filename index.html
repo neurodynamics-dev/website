@@ -301,7 +301,7 @@ a.chan:hover .go{color:var(--syn)}
   background:linear-gradient(180deg,rgba(var(--tom),.06),rgba(var(--tom),.018));
   -webkit-backdrop-filter:var(--blur-glass);backdrop-filter:var(--blur-glass);
   box-shadow:inset 0 1px 0 rgba(var(--ink-rgb),.06)}
-.luz{position:absolute;z-index:-1;border-radius:50%;pointer-events:none;filter:blur(90px);opacity:.38;
+.luz{position:absolute;z-index:-1;border-radius:50%;pointer-events:none;opacity:.38;
   background:radial-gradient(circle,var(--axon) 0%,transparent 68%)}
 .luz.c{background:radial-gradient(circle,var(--cortex-medium) 0%,transparent 66%);opacity:.08}
 .st{font-family:var(--fd);font-weight:600;font-size:10px;letter-spacing:var(--tr-label);text-transform:uppercase;
@@ -431,7 +431,7 @@ a.chan:hover .go{color:var(--syn)}
 .band.fam::before{content:'';position:absolute;inset:0;
   background-image:linear-gradient(rgba(var(--tom),.035) 1px,transparent 1px),linear-gradient(90deg,rgba(var(--tom),.035) 1px,transparent 1px);
   background-size:28px 28px;-webkit-mask-image:linear-gradient(90deg,transparent 35%,black);mask-image:linear-gradient(90deg,transparent 35%,black)}
-.band.fam::after{right:-12%;top:auto;bottom:-60%;width:70%;height:auto;aspect-ratio:1;filter:blur(40px);
+.band.fam::after{right:-12%;top:auto;bottom:-60%;width:70%;height:auto;aspect-ratio:1;
   background:radial-gradient(circle,color-mix(in srgb,var(--fam-primary) 38%,transparent),transparent 68%)}
 .band.fam > *{position:relative;z-index:1}
 .band.fam p{color:var(--muted);max-width:480px;line-height:1.5}
@@ -467,7 +467,7 @@ a.chan:hover .go{color:var(--syn)}
   border-radius:24px;padding:clamp(38px,6vw,68px);position:relative;overflow:hidden;
   border:1px solid rgba(206,220,0,.18)}
 .band::after{content:'';position:absolute;right:-90px;top:-90px;width:330px;height:330px;border-radius:50%;
-  background:radial-gradient(circle,rgba(206,220,0,.22),transparent 70%);filter:blur(34px)}
+  background:radial-gradient(circle,rgba(206,220,0,.22),transparent 70%)}
 .band .eyebrow{color:rgba(245,245,247,.6)}
 .band h2{font-size:clamp(28px,4.6vw,50px);font-weight:600;line-height:1.05;max-width:620px;margin:14px 0 14px}
 .band p{color:rgba(245,245,247,.78);max-width:520px;margin-bottom:30px;font-size:15px}
@@ -601,11 +601,14 @@ main:has(>.home){max-width:none;padding:0}
 .hv-tx{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.14);
   filter:blur(16px) brightness(.55) saturate(1.2)}
 /* o quadro nítido: só escala, a partir do assunto, então a borda nunca aparece; a esquerda escura se dissolve na textura */
-.hv-q{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.8);
+.hv-q{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.82;
   transform-origin:var(--fx,70%) var(--fy,42%);animation:hv-mov 20s ease-in-out infinite alternate;
-  -webkit-mask-image:linear-gradient(90deg,transparent calc(var(--mk,.18)*50%),#000 calc(var(--mk,.18)*100%));
-  mask-image:linear-gradient(90deg,transparent calc(var(--mk,.18)*50%),#000 calc(var(--mk,.18)*100%))}
+  }
+@media (min-width:721px) and (hover:hover){
+  .hv-q{-webkit-mask-image:linear-gradient(90deg,transparent calc(var(--mk,.18)*50%),#000 calc(var(--mk,.18)*100%));
+    mask-image:linear-gradient(90deg,transparent calc(var(--mk,.18)*50%),#000 calc(var(--mk,.18)*100%))}}
 @keyframes hv-mov{from{transform:scale(1)}to{transform:scale(1.07)}}
+.hv-v.solo .hv-tx{filter:none;transform:none}   /* o desfoque desses clipes já está gravado no arquivo */
 .hv-v:not(.on) .hv-q,#hero.hv-pausa .hv-q{animation-play-state:paused}
 .hv-fundo::after{content:'';position:absolute;inset:0;pointer-events:none;
   background:radial-gradient(120% 100% at 72% 42%,transparent 35%,var(--void) 92%),
@@ -623,10 +626,10 @@ main:has(>.home){max-width:none;padding:0}
 /* ---- ND-01: abre na diagonal, ao fundo, à direita; o texto conta o que a equipe faz ---- */
 .nd01{position:relative;height:520vh;margin:0 0 clamp(90px,12vh,150px)}
 .nd01-palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
-.nd01-cena{position:absolute;left:0;top:0;width:1280px;height:2480px;transform-origin:0 0;will-change:transform;
-  opacity:.8;filter:brightness(.85) saturate(.85)}
-.nd01-cam{position:absolute;left:0;top:0;width:1280px;height:2480px;will-change:transform,opacity;pointer-events:none}
-.nd01-cam img{position:absolute;display:block}
+.nd01-cena{position:absolute;left:0;top:0;width:1280px;height:2480px;transform-origin:0 0;will-change:transform;opacity:.34}
+@media (min-width:861px){.nd01-cena{opacity:.8;filter:brightness(.85) saturate(.85)}}   /* o filtro do grupo inteiro só no desktop: no celular pesa */
+.nd01-cam{position:absolute;will-change:transform,opacity;pointer-events:none}   /* left/top/width/height de cada camada vêm do JS: só o tamanho da imagem */
+.nd01-cam img{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
 .nd01-cam.luz img{mix-blend-mode:screen}
 .nd01-led{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--led);
   box-shadow:0 0 6px 2px var(--led-brilho),0 0 22px 6px var(--led-halo)}
@@ -645,7 +648,6 @@ main:has(>.home){max-width:none;padding:0}
 .nd01-nota{font-size:13px;color:var(--dim)}
 @media (max-width:860px){
   .nd01{height:440vh}
-  .nd01-cena{opacity:.4}
   .nd01-palco::after{background:linear-gradient(0deg,var(--void) 30%,var(--veu-3) 60%,transparent)}
   .nd01-txt{left:18px;right:18px;width:auto;top:auto;bottom:8vh;justify-content:flex-end;gap:22px}
 }
@@ -2345,14 +2347,16 @@ function homeProj(){ const el = document.getElementById('home-proj'); if (el) el
    Cada cena é um quadro nítido (media/hero/v3/<id>.webp, 2560 px, e <id>-m.webp para telas pequenas)
    que se aproxima devagar a partir do assunto. Os clipes de 854 px (media/hero/v2/) ficam atrás,
    muito desfocados e escuros, só como luz em movimento. O 10 (microscópio) é cena nova e não tem clipe. */
-const HV_CLIPES = ['05','01','04a','09a','10','08','11'];
-const HV_SEM_CLIPE = ['10'];
+const HV_CLIPES = ['05','01','04a','09a','10','13','08','09b','11','04b','07'];
+const HV_SEM_CLIPE = ['10'];                     // só o quadro, sem clipe atrás
+const HV_SO_CLIPE = ['13','09b','04b','07'];     // só o clipe, com o desfoque já gravado no arquivo (sem filtro em tempo real, que pesa no celular)
 /* onde está o assunto de cada clipe (fração do quadro), a parte do quadro que pode aparecer
    [x0, x1, y0, y1] (o 11 tem uma faixa escura à esquerda que não pode virar borda) e m, até onde
    a esquerda do quadro se dissolve na textura (0 = não se dissolve) */
 const HV_FOCO = {
   '05':{p:[.66,.40],m:.34}, '01':{p:[.60,.42],m:.34}, '04a':{p:[.56,.50],m:.16}, '09a':{p:[.68,.50],m:0},
-  '10':{p:[.64,.36],m:.36}, '08':{p:[.70,.32],m:.26}, '11':{p:[.72,.55],r:[.37,1,0,1],m:.42} };
+  '10':{p:[.64,.36],m:.36}, '08':{p:[.70,.32],m:.26}, '11':{p:[.72,.55],r:[.37,1,0,1],m:.42},
+  '13':{p:[.72,.50]}, '09b':{p:[.73,.55]}, '04b':{p:[.72,.50]}, '07':{p:[.70,.36]} };
 /* a caixa corta o quadro: a borda que não pode entrar é a da própria caixa (ou a do recorte r) */
 /* todo quadro leva o assunto ao ponto onde fica a cabeça da mulher do 05; o corredor (01) um pouco mais à direita */
 function hvEnquadra(v, semRecorte){
@@ -2394,18 +2398,23 @@ function heroInit(){
   const vs = [...sec.querySelectorAll('.hv-v')];
   const tx = v => v.querySelector('.hv-tx'), im = v => v.querySelector('.hv-q');
   const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* celular, toque, economia de dados: só o quadro; o clipe de textura (desfoque sobre vídeo) pesa demais lá */
+  const leve = matchMedia('(max-width:720px), (pointer:coarse)').matches || navigator.connection?.saveData;
   const ext = tx(vs[0]).canPlayType('video/webm; codecs="vp9"') ? '.webm' : '.mp4';
-  const n = HV_CLIPES.length, pedeClipe = HV_CLIPES.indexOf(new URLSearchParams(location.search).get('clipe'));
+  const lista = HV_CLIPES.filter(c => !HV_SO_CLIPE.includes(c) || !(rm || navigator.connection?.saveData));   // sem movimento ou com economia de dados: só os quadros
+  const n = lista.length, pedeClipe = lista.indexOf(new URLSearchParams(location.search).get('clipe'));
   const ini = pedeClipe >= 0 ? pedeClipe : Math.floor(Math.random() * n);   // ?clipe=05 fixa o primeiro
   let i = 0, ativo = 0, visivel = true, trocando = false, vivo = true, rel = null;
-  const id = k => HV_CLIPES[(ini + k) % n];
+  const id = k => lista[(ini + k) % n];
   const carregar = (v, k) => {
     const c = id(k), f = HV_FOCO[c], q = im(v), t = tx(v), b = hvQuadros();
     v.dataset.k = k; v.dataset.id = c;
-    v.style.setProperty('--mk', f.m); v.style.setProperty('--fx', f.p[0] * 100 + '%'); v.style.setProperty('--fy', f.p[1] * 100 + '%');
-    q.srcset = `${b}${c}-m.webp 1280w, ${b}${c}.webp 2560w`; q.sizes = '100vw'; q.src = `${b}${c}.webp`;
-    q.decode?.().catch(() => {});
-    if (HV_SEM_CLIPE.includes(c)){ t.removeAttribute('src'); t.load(); t.hidden = true; }
+    v.style.setProperty('--mk', f.m ?? 0); v.style.setProperty('--fx', f.p[0] * 100 + '%'); v.style.setProperty('--fy', f.p[1] * 100 + '%');
+    const solo = HV_SO_CLIPE.includes(c);
+    v.classList.toggle('solo', solo); q.hidden = solo;
+    if (solo){ q.removeAttribute('srcset'); q.removeAttribute('src'); }
+    else { q.srcset = `${b}${c}-m.webp 1280w, ${b}${c}.webp 2560w`; q.sizes = '100vw'; q.src = `${b}${c}.webp`; q.decode?.().catch(() => {}); }
+    if (!solo && (leve || HV_SEM_CLIPE.includes(c))){ t.removeAttribute('src'); t.load(); t.hidden = true; }
     else { t.hidden = false; t.loop = true; t.src = hvBase() + c + ext; t.preload = 'auto'; }
     hvEnquadra(v);
   };
@@ -2451,8 +2460,8 @@ function nd01Secao(t){
   <section class="nd01" id="nd01" aria-label="${esc(t.s2.h2)}">
     <div class="nd01-palco">
       <div class="nd01-cena" aria-hidden="true">${ND01.map((c,i)=>{ const [x,y,w,h]=c[1];
-        return `<div class="nd01-cam${c[0]==='luz-guia'?' luz':''}" style="z-index:${20-i}"><img src="assets/nd01/${c[0]}.webp" alt="" decoding="async" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${c[0]==='tampa'?[[503.8,392.6],[531,408.2],[558.3,423.9]].map(([a,b])=>`<span class="nd01-led" style="left:${a}px;top:${b}px"></span>`).join(''):''}</div>`; }).join('')}
-        <div class="nd01-cam luz nd01-junta" style="z-index:19"><img src="assets/nd01/luz-junta.webp" alt="" decoding="async" style="left:219px;top:1822px;width:842px;height:526px"></div>
+        return `<div class="nd01-cam${c[0]==='luz-guia'?' luz':''}" style="z-index:${20-i};left:${x}px;top:${y}px;width:${w}px;height:${h}px"><img src="assets/nd01/${c[0]}.webp" alt="" decoding="async">${c[0]==='tampa'?[[503.8,392.6],[531,408.2],[558.3,423.9]].map(([a,b])=>`<span class="nd01-led" style="left:${(a-x).toFixed(1)}px;top:${(b-y).toFixed(1)}px"></span>`).join(''):''}</div>`; }).join('')}
+        <div class="nd01-cam luz nd01-junta" style="z-index:19;left:219px;top:1822px;width:842px;height:526px"><img src="assets/nd01/luz-junta.webp" alt="" decoding="async"></div>
       </div>
       <div class="nd01-txt">
         <h2>${esc(t.s2.h2)}</h2>

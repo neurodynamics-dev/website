@@ -164,7 +164,12 @@ aproxima devagar a partir do assunto (só escala, então a borda nunca aparece).
 clipes de 854 px, a origem da baixa qualidade, ficam atrás só como textura: muito
 desfocados e escuros (`.hv-tx`), em `media/hero/v2/<id>.webm` e `.mp4` (960 px, sem
 áudio). A esquerda escura do quadro se dissolve nessa textura (`m` em `HV_FOCO`). A
-cena 10 (microscópio) é nova e não tem clipe. Os quadros foram refeitos a partir do
+cena 10 (microscópio) é nova e não tem clipe. As cenas 13 (células), 09b (TC), 04b (prótese e braço)
+e 07 (respiração) não têm quadro em 2K: usam só o clipe, com um desfoque forte já gravado no
+arquivo (`media/hero/v2/<id>`, 768 px, 45 a 100 KB), então não há filtro em tempo real. No
+celular o clipe de textura atrás dos quadros não carrega (desfoque sobre vídeo pesa lá), e
+sem movimento ou com economia de dados só entram as cenas com quadro. ND-01: cada camada tem
+o tamanho da própria imagem (eram 11 camadas de 1280x2480 px), e o filtro do grupo só existe no desktop. Os quadros foram refeitos a partir do
 primeiro quadro de cada clipe e depois passaram por um acabamento fotográfico (textura de
 pele e tecido, micro contraste, halação, aberração cromática e grão de filme) para não
 parecerem lisos demais; refaça do mesmo jeito se uma cena entrar (referência
