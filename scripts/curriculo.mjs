@@ -411,7 +411,7 @@ function indice(cfgs){
     const arq = new URL(`${c.slug}.json`, RAIZ);
     if (!existsSync(arq)) continue;
     const cv = JSON.parse(readFileSync(arq, 'utf8'));
-    lista.push({ slug: cv.slug, nome: cv.nome, foto: cv.foto, cargo: cv.cargo, papel: cv.papel,
+    lista.push({ slug: cv.slug, nome: cv.nome, phd: cv.formacao.some(f => f.nivel === 'DOUTORADO' && f.fim) || undefined, foto: cv.foto, cargo: cv.cargo, papel: cv.papel,
                  areas: cv.areas.slice(0, 3).map(a => ({ pt: a.pt, en: a.en })), totais: cv.totais });
   }
   writeFileSync(new URL('indice.json', RAIZ), JSON.stringify({ pessoas: lista }, null, 1) + '\n');

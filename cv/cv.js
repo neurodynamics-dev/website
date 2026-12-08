@@ -10,7 +10,7 @@
   const LANGS = ['pt', 'en', 'fr'];
 
   const L = {
-    pt:{ htmlLang:'pt-BR', sobre:'Sobre', formacao:'Formação', atuacao:'Atuação profissional', gestao:'Gestão acadêmica',
+    pt:{ em:'em', htmlLang:'pt-BR', sobre:'Sobre', formacao:'Formação', atuacao:'Atuação profissional', gestao:'Gestão acadêmica',
       projetos:'Projetos', producao:'Produção', patentes:'Patentes e registros', orientacoes:'Orientações', premios:'Prêmios',
       citacoes:'Citações', atual:'atual', andamento:'em andamento', coord:'coordenação', orientador:'Orientação',
       verMais:'Ver mais ({n})', verMenos:'Ver menos', email:'E-mail',
@@ -23,10 +23,10 @@
         posdoc:'Pós-doutorado', outra:'Outra natureza' },
       todas:'Todas', emAndamento:'Em andamento', concluidas:'Concluídas',
       cit:'{n} citações', h:'índice h {n}', trab:'{n} trabalhos',
-      fonte:'Dados do <a href="{lattes}">Currículo Lattes</a> (atualizado em {d}){orcid}. Importado em {i}.', eOrcid:' e do <a href="{u}">ORCID</a>',
+      fonte:'Dados do <a href="{lattes}" target="_blank" rel="noopener">Currículo Lattes{sai}</a> (atualizado em {d}){orcid}. Importado em {i}.', eOrcid:' e do <a href="{u}" target="_blank" rel="noopener">ORCID{sai}</a>',
       voltar:'NeuroDynamics', indiceH:'Pessoas', indiceLead:'Currículos dos pesquisadores da NeuroDynamics, a partir do Lattes e do ORCID.',
       naoAchou:'Currículo não encontrado.', erro:'Não foi possível carregar o currículo.' },
-    en:{ htmlLang:'en', sobre:'About', formacao:'Education', atuacao:'Professional experience', gestao:'Academic leadership',
+    en:{ em:'in', htmlLang:'en', sobre:'About', formacao:'Education', atuacao:'Professional experience', gestao:'Academic leadership',
       projetos:'Projects', producao:'Publications and outputs', patentes:'Patents and registrations', orientacoes:'Supervision', premios:'Awards',
       citacoes:'Citations', atual:'present', andamento:'ongoing', coord:'lead', orientador:'Advisor',
       verMais:'Show more ({n})', verMenos:'Show less', email:'Email',
@@ -39,10 +39,10 @@
         posdoc:'Postdoc', outra:'Other' },
       todas:'All', emAndamento:'Ongoing', concluidas:'Completed',
       cit:'{n} citations', h:'h-index {n}', trab:'{n} works',
-      fonte:'Data from the <a href="{lattes}">Lattes CV</a> (updated {d}){orcid}. Imported {i}. Titles appear in their original language.', eOrcid:' and <a href="{u}">ORCID</a>',
+      fonte:'Data from the <a href="{lattes}" target="_blank" rel="noopener">Lattes CV{sai}</a> (updated {d}){orcid}. Imported {i}. Titles appear in their original language.', eOrcid:' and <a href="{u}" target="_blank" rel="noopener">ORCID{sai}</a>',
       voltar:'NeuroDynamics', indiceH:'People', indiceLead:'CVs of NeuroDynamics researchers, built from Lattes and ORCID.',
       naoAchou:'CV not found.', erro:'Could not load the CV.' },
-    fr:{ htmlLang:'fr', sobre:'À propos', formacao:'Formation', atuacao:'Parcours professionnel', gestao:'Responsabilités académiques',
+    fr:{ em:'en', htmlLang:'fr', sobre:'À propos', formacao:'Formation', atuacao:'Parcours professionnel', gestao:'Responsabilités académiques',
       projetos:'Projets', producao:'Publications et productions', patentes:'Brevets et dépôts', orientacoes:'Encadrement', premios:'Prix',
       citacoes:'Citations', atual:'aujourd\'hui', andamento:'en cours', coord:'coordination', orientador:'Direction',
       verMais:'Voir plus ({n})', verMenos:'Voir moins', email:'E-mail',
@@ -55,7 +55,7 @@
         posdoc:'Postdoctorat', outra:'Autre' },
       todas:'Tout', emAndamento:'En cours', concluidas:'Terminés',
       cit:'{n} citations', h:'indice h {n}', trab:'{n} travaux',
-      fonte:'Données du <a href="{lattes}">CV Lattes</a> (mis à jour le {d}){orcid}. Importées le {i}. Les titres restent dans leur langue d\'origine.', eOrcid:' et d\'<a href="{u}">ORCID</a>',
+      fonte:'Données du <a href="{lattes}" target="_blank" rel="noopener">CV Lattes{sai}</a> (mis à jour le {d}){orcid}. Importées le {i}. Les titres restent dans leur langue d\'origine.', eOrcid:' et d\'<a href="{u}" target="_blank" rel="noopener">ORCID{sai}</a>',
       voltar:'NeuroDynamics', indiceH:'Personnes', indiceLead:'Les CV des chercheurs de NeuroDynamics, à partir de Lattes et d\'ORCID.',
       naoAchou:'CV introuvable.', erro:'Impossible de charger le CV.' },
   };
@@ -85,6 +85,10 @@
     github:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5a10.5 10.5 0 0 0-3.3 20.5c.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.3-3.5-1.3-.5-1.2-1.2-1.5-1.2-1.5-1-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.6 2.5 1.2 3.1.9.1-.7.4-1.2.7-1.4-2.3-.3-4.8-1.2-4.8-5.2 0-1.1.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 2.9 1.1a10 10 0 0 1 5.2 0c2-1.4 2.9-1.1 2.9-1.1.6 1.4.2 2.5.1 2.8.7.7 1.1 1.7 1.1 2.8 0 4-2.5 4.9-4.8 5.2.4.3.7 1 .7 1.9v2.8c0 .3.2.6.7.5A10.5 10.5 0 0 0 12 1.5z"/></svg>',
     email:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
   };
+  const SAI = '<svg class="sai" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 2h6v6M10 2 2 10"/></svg>';
+  const ext = (u, txt) => `<a class="ext" href="${esc(u)}" target="_blank" rel="noopener">${txt}${SAI}</a>`;
+  /* "Nome, Ph.D." quando há doutorado concluído */
+  const nomeTitulo = c => c.nome + ((c.formacao || []).some(f => f.nivel === 'DOUTORADO' && f.fim) || c.phd ? ', Ph.D.' : '');
   const ROTULO = { lattes:'Lattes', orcid:'ORCID', scholar:'Google Scholar', researcherid:'ResearcherID', github:'GitHub' };
 
   /* ---------- pedaços ---------- */
@@ -110,8 +114,7 @@
     return nomes.length > 8 ? nomes.slice(0, 6).join(', ') + ', … ' + nomes.at(-1) : nomes.join(', ');
   }
   function obra(o){
-    const link = o.doi ? `<a class="doi" href="https://doi.org/${esc(o.doi)}" target="_blank" rel="noopener">DOI</a>`
-               : o.url ? `<a class="doi" href="${esc(o.url)}" target="_blank" rel="noopener">link</a>` : '';
+    const link = o.doi ? ext('https://doi.org/' + o.doi, 'DOI') : o.url ? ext(o.url, 'link') : '';
     const au = autores(o.autores);
     const sub = au && o.veiculo ? `${au}${/\.(<\/span>)?$/.test(au) ? '' : '.'} <i>${esc(o.veiculo)}</i>` : au || (o.veiculo ? `<i>${esc(o.veiculo)}</i>` : '');
     return li(o.ano || '', esc(o.titulo) + link, sub);
@@ -121,7 +124,7 @@
     const t = T(), c = cv, nums = c.totais;
     document.documentElement.lang = t.htmlLang;
     const links = Object.entries(c.links).filter(([k]) => k !== 'email').map(([k, u]) =>
-      `<a href="${esc(u)}" target="_blank" rel="noopener">${IC[k] || ''}${ROTULO[k] || k}</a>`).join('')
+      `<a href="${esc(u)}" target="_blank" rel="noopener">${IC[k] || ''}${ROTULO[k] || k}${SAI}</a>`).join('')
       + (c.links.email ? `<a href="mailto:${esc(c.links.email)}">${IC.email}${esc(t.email)}</a>` : '');
 
     const bio = (lang === 'pt' ? c.bio.pt : c.bio.en || c.bio.pt) || '';
@@ -141,31 +144,31 @@
     <header class="pessoa">
       ${c.foto ? `<img class="foto" src="${DADOS}${esc(c.foto)}" alt="${esc(c.nome)}">` : '<div class="foto"></div>'}
       <div>
-        <h1>${esc(c.nome)}</h1>
-        ${tr(c.cargo) ? `<p class="cargo">${esc(tr(c.cargo))}</p>` : ''}
-        ${tr(c.papel) ? `<span class="papel">${esc(tr(c.papel))}</span>` : ''}
+        <h1>${esc(nomeTitulo(c))}</h1>
+        ${tr(c.cargo) ? `<p class="cargo">${tr(c.cargo).split(/\n|\s+·\s+/).map(esc).join('<br>')}</p>` : ''}
+        ${tr(c.papel) ? `<p class="papel">${esc(tr(c.papel))}</p>` : ''}
         <div class="links">${links}</div>
       </div>
     </header>
     <div class="nums">${['artigos', 'anais', 'patentes', 'orientacoes'].map(k => `<div><b>${nums[k]}</b><span>${esc(t.nums[k])}</span></div>`).join('')}</div>
 
     ${secao('sobre', t.sobre, (bio ? `<div class="bio">${bio.split(/\n\s*\n/).map(p => `<p>${esc(p)}</p>`).join('')}</div>` : '')
-      + (areas.length ? `<div class="tags">${areas.map(a => `<span>${esc(a)}</span>`).join('')}</div>` : ''))}
+      + (areas.length ? `<p class="tags">${areas.map(esc).join(', ')}</p>` : ''))}
 
     ${secao('formacao', t.formacao, lista('formacao', c.formacao, f => li(periodo(f.inicio, f.fim),
-      `${esc(t.niveis[f.nivel] || f.nivel)}${f.curso ? ' · ' + esc(f.curso) : ''}`,
+      `${esc(t.niveis[f.nivel] || f.nivel)}${f.curso ? ' ' + esc(t.em) + ' ' + esc(f.curso) : ''}`,
       [esc(f.inst), f.titulo ? `<i>${esc(f.titulo)}</i>` : '', f.orientador ? `${esc(t.orientador)}: ${esc(f.orientador)}` : ''].filter(Boolean).join('<br>')), 10))}
 
     ${secao('producao', t.producao, grupos.length ? `<div class="filtros" role="group">${grupos.map(k => botao('producao', k, t.grupos[k], c.producao[k].length)).join('')}</div>
       ${lista('producao-' + filtro.producao, prod, obra, 8)}` : '')}
 
     ${secao('patentes', t.patentes, c.patentes.length ? lista('patentes', c.patentes, p => li(p.ano || '', esc(p.titulo),
-      esc([p.tipo, p.numero, p.instituto, p.situacao].filter(Boolean).join(' · '))), 6) : '')}
+      esc([p.tipo, p.numero, p.instituto, p.situacao].filter(Boolean).join(', '))), 6) : '')}
 
     ${secao('orientacoes', t.orientacoes, c.orientacoes.length ? `<div class="filtros" role="group">
         ${botao('orientacoes', 'todas', t.todas, c.orientacoes.length)}${nAnd ? botao('orientacoes', 'andamento', t.emAndamento, nAnd) : ''}${botao('orientacoes', 'concluidas', t.concluidas, c.orientacoes.length - nAnd)}</div>
       ${lista('orientacoes-' + filtro.orientacoes, ori, o => li(o.ano || '', esc(o.nome) + (o.andamento ? `<span class="and">${esc(t.andamento)}</span>` : ''),
-        `${esc(t.or[o.nivel] || o.nivel)} · <i>${esc(o.titulo)}</i>`), 6)}` : '')}
+        `${esc(t.or[o.nivel] || o.nivel)}<br><i>${esc(o.titulo)}</i>`), 6)}` : '')}
 
     ${secao('projetos', t.projetos, c.projetos.length ? lista('projetos', c.projetos, p => li(periodo(p.inicio, p.fim),
       esc(p.nome) + (p.coordenador === c.nome ? `<span class="and">${esc(t.coord)}</span>` : ''),
@@ -178,12 +181,12 @@
     ${secao('premios', t.premios, c.premios.length ? lista('premios', c.premios, p => li(p.ano || '', esc(p.nome), esc(p.entidade || '')), 6) : '')}
 
     ${secao('citacoes', t.citacoes, c.metricas.length ? `<div class="cit">${c.metricas.map(m => `<div><b>${m.citacoes ?? '—'}</b>
-      <span>${esc(fmt(t.cit, { n: '' }).trim())} · ${esc(m.base)}</span>
-      <span>${[m.h ? fmt(t.h, { n: m.h }) : '', m.trabalhos ? fmt(t.trab, { n: m.trabalhos }) : ''].filter(Boolean).map(esc).join(' · ')}</span></div>`).join('')}</div>` : '')}
+      <span>${esc(m.base)}</span>
+      <span>${[m.h ? fmt(t.h, { n: m.h }) : '', m.trabalhos ? fmt(t.trab, { n: m.trabalhos }) : ''].filter(Boolean).map(esc).join(', ')}</span></div>`).join('')}</div>` : '')}
 
     <footer>
       <p>${fmt(t.fonte, { lattes: esc(c.links.lattes), d: data(c.fontes.lattes.atualizado),
-        orcid: c.fontes.orcid ? fmt(t.eOrcid, { u: esc(c.links.orcid) }) : '', i: data(c.fontes.importado) })}</p>
+        orcid: c.fontes.orcid ? fmt(t.eOrcid, { u: esc(c.links.orcid), sai: SAI }) : '', i: data(c.fontes.importado), sai: SAI })}</p>
       <p><a href="${SITE}?lang=${lang}">neurodynamics.dev</a></p>
     </footer>`;
   }
@@ -196,7 +199,7 @@
       <h1>${esc(t.indiceH)}</h1><p class="lead">${esc(t.indiceLead)}</p>
       ${lista.map(p => `<a class="cartao" href="${esc(p.slug)}/">
         ${p.foto ? `<img src="dados/${esc(p.foto)}" alt="" loading="lazy">` : '<img alt="">'}
-        <div><h2>${esc(p.nome)}</h2><p>${esc(tr(p.cargo) || p.areas.map(a => lang === 'pt' ? a.pt : a.en || a.pt).join(', '))}</p></div></a>`).join('')}
+        <div><h2>${esc(p.nome + (p.phd ? ', Ph.D.' : ''))}</h2><p>${esc(tr(p.cargo).split(/\n|\s+·\s+/)[0] || p.areas.map(a => lang === 'pt' ? a.pt : a.en || a.pt).join(', '))}</p></div></a>`).join('')}
     </div>`;
   }
 
