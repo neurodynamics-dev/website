@@ -2373,6 +2373,7 @@ function homeProj(){ const el = document.getElementById('home-proj'); if (el) el
 const HV_CLIPES = ['05','01','04a','09a','13','08','09b','11','04b','07'];
 const HV_SEM_CLIPE = [];                         // cenas só com o quadro, sem clipe atrás (a do microscópio saiu até o uso do rosto ser autorizado)
 const HV_SO_CLIPE = ['13','09b','04b','07'];     // só o clipe, com o desfoque já gravado no arquivo (sem filtro em tempo real, que pesa no celular)
+const HV_VIDEO = ['05','01','04a','09a','08','11'];    // cenas com vídeo nítido em loop (media/hero/v4/); no celular, com economia de dados ou sem movimento, voltam ao quadro 2K
 /* onde está o assunto de cada clipe (fração do quadro), a parte do quadro que pode aparecer
    [x0, x1, y0, y1] (o 11 tem uma faixa escura à esquerda que não pode virar borda) e m, até onde
    a esquerda do quadro se dissolve na textura (0 = não se dissolve) */
@@ -2414,6 +2415,7 @@ function hvEnquadra(v, semRecorte){
 /* quadros e clipes moram no próprio site; ND_HERO_MEDIA_V3 e ND_HERO_MEDIA_V2 trocam o endereço se um dia for preciso */
 function hvQuadros(){ return window.ND_HERO_MEDIA_V3 || 'media/hero/v3/'; }
 function hvBase(){ return window.ND_HERO_MEDIA_V2 || 'media/hero/v2/'; }
+function hvVideos(){ return window.ND_HERO_MEDIA_V4 || 'media/hero/v4/'; }
 let hvParar = null;
 function heroInit(){
   hvParar?.(); hvParar = null;
@@ -2433,12 +2435,13 @@ function heroInit(){
     const c = id(k), f = HV_FOCO[c], q = im(v), t = tx(v), b = hvQuadros();
     v.dataset.k = k; v.dataset.id = c;
     v.style.setProperty('--mk', f.m ?? 0); v.style.setProperty('--fx', f.p[0] * 100 + '%'); v.style.setProperty('--fy', f.p[1] * 100 + '%');
-    const solo = HV_SO_CLIPE.includes(c);
+    const nitido = HV_VIDEO.includes(c) && !leve && !rm;
+    const solo = HV_SO_CLIPE.includes(c) || nitido;
     v.classList.toggle('solo', solo); q.hidden = solo;
     if (solo){ q.removeAttribute('srcset'); q.removeAttribute('src'); }
     else { q.srcset = `${b}${c}-m.webp 1280w, ${b}${c}.webp 2560w`; q.sizes = '100vw'; q.src = `${b}${c}.webp`; q.decode?.().catch(() => {}); }
     if (!solo && (leve || HV_SEM_CLIPE.includes(c))){ t.removeAttribute('src'); t.load(); t.hidden = true; }
-    else { t.hidden = false; t.loop = true; t.src = hvBase() + c + ext; t.preload = 'auto'; }
+    else { t.hidden = false; t.loop = true; t.src = (nitido ? hvVideos() : hvBase()) + c + ext; t.preload = 'auto'; if (nitido) t.poster = `${b}${c}-m.webp`; else t.removeAttribute('poster'); }
     hvEnquadra(v);
   };
   function tocar(){
