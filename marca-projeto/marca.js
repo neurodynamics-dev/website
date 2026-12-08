@@ -8,7 +8,7 @@
    sistema de identidade generativo.
 
    Uso:
-     NDMarca.icone('opalina')                 -> <svg> só da malha
+     NDMarca.icone('opalina')                 -> <svg> só da malha, sempre em squircles
      NDMarca.icone('opalina', { forma: 't' }) -> força outra figura
      NDMarca.assinatura(p, { rotulo: 'Projeto', tamanho: 'g' })
      NDMarca.desenho(slug)                    -> o desenho cru (para quem quiser redesenhar)
@@ -98,10 +98,13 @@
     return '<path transform="' + tr + '" d="' + g + '" fill="' + (t === 'O' ? ac : 'currentColor') + '"/>';
   }
 
+  /* dez. 2026: toda marca usa o squircle; a figura de cada desenho fica só como opção (o.forma: d.forma) */
+  var PADRAO = 's';
+
   /* a malha sozinha: viewBox 30 x 30, herda a cor do texto; o acento é Synapse por padrão */
   function icone(slug, o) {
     o = o || {};
-    var d = o.desenho || desenho(slug), forma = o.forma || d.forma;
+    var d = o.desenho || desenho(slug), forma = o.forma || PADRAO;
     var ac = o.acento || 'var(--nd-marca-acento, #CEDC00)', traco = o.traco || 1.3;
     var corpo = d.cel.map(function (c, i) { return celula(c, forma, 5 + (i % 3) * 10, 5 + Math.floor(i / 3) * 10, ac, traco); }).join('');
     return '<svg class="nd-marca-ic" viewBox="0 0 30 30" aria-hidden="true" focusable="false">' + corpo + '</svg>';

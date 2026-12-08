@@ -577,6 +577,7 @@ a.reacao:hover{border-color:var(--dim);color:var(--ink)}
   --veu-1:rgba(5,8,7,.15); --veu-2:rgba(5,8,7,.25); --veu-3:rgba(5,8,7,.4); --veu-4:rgba(5,8,7,.55);
   --veu-5:rgba(5,8,7,.75); --veu-6:rgba(5,8,7,.85);
   --claro-linha:rgba(29,29,31,.1); --claro-linha2:rgba(29,29,31,.2); --claro-veu:rgba(232,237,235,.92);
+  --vidro-veu:rgba(var(--tom),.035);
   --led:#EEF58A; --led-brilho:rgba(206,220,0,.9); --led-halo:rgba(206,220,0,.45);
   --gut:max(26px,calc((100% - var(--max))/2 + 26px));
 }
@@ -594,39 +595,20 @@ main:has(>.home){max-width:none;padding:0}
 #hero.hv{min-height:max(620px,100svh);display:flex;flex-direction:column;justify-content:flex-end;
   padding:140px var(--gut) clamp(56px,10vh,110px);position:relative;isolation:isolate}
 .hv-fundo{position:absolute;inset:0;z-index:-1;overflow:hidden;background:var(--void)}
-.hv-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 45%;opacity:0;
-  transition:opacity 1.2s var(--ease)}
+.hv-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;opacity:0;
+  transform-origin:50% 50%;transition:opacity 1.2s var(--ease);filter:blur(2.5px) brightness(.72)}
 .hv-v.on{opacity:1}
-.hv-fundo::after{content:'';position:absolute;inset:0;pointer-events:none}
-/* quatro camadas para testar (?fundo=a, b, c ou d); nenhuma mexe na cor dos clipes, só na luz */
-[data-fundo="a"] .hv-v{filter:brightness(.55)}
-[data-fundo="a"] .hv-fundo::after{background:
-  linear-gradient(0deg,var(--void) 2%,var(--veu-3) 45%,var(--veu-1)),
-  linear-gradient(90deg,var(--veu-6),var(--veu-2) 62%,transparent)}
-[data-fundo="b"] .hv-v{filter:brightness(.72)}
-[data-fundo="b"] .hv-fundo::after{background:radial-gradient(120% 100% at 75% 45%,transparent 35%,var(--void) 90%),
-  linear-gradient(0deg,var(--void) 2%,transparent 55%),linear-gradient(90deg,var(--veu-6),transparent 65%)}
-[data-fundo="c"] .hv-v{filter:blur(14px) brightness(.62);transform:scale(1.08)}
-[data-fundo="c"] .hv-fundo::after{background:
-  linear-gradient(0deg,var(--void) 2%,transparent 50%),linear-gradient(90deg,var(--veu-4),transparent 60%)}
-[data-fundo="d"] .hv-v{filter:brightness(.6)}
-[data-fundo="d"] .hv-fundo::after{background:
-  repeating-linear-gradient(0deg,var(--veu-3) 0 1px,transparent 1px 3px),
-  radial-gradient(120% 90% at 70% 45%,transparent 30%,var(--void) 88%),
-  linear-gradient(90deg,var(--veu-5),transparent 60%)}
+/* vidro jateado fino: luz baixa, um véu leve e o desfoque mínimo; a cor dos clipes fica como está.
+   O enquadramento de cada clipe (escala e deslocamento, em JS) mantém a borda do quadro sempre fora da tela. */
+.hv-fundo::after{content:'';position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 100% at 72% 42%,transparent 35%,var(--void) 92%),
+  linear-gradient(0deg,var(--void) 2%,transparent 55%),linear-gradient(90deg,var(--veu-6),transparent 65%),var(--vidro-veu)}
 .hero-txt{max-width:760px;position:relative}
-@media (max-width:720px){.hv-v{object-position:80% 35%}
-  #hero.hv .hv-fundo::after{background:linear-gradient(0deg,var(--void) 8%,var(--veu-4) 55%,var(--veu-1))}}
+@media (max-width:720px){
+  #hero.hv .hv-fundo::after{background:linear-gradient(0deg,var(--void) 8%,var(--veu-4) 55%,var(--veu-1)),var(--vidro-veu)}}
 #hero.hv h1{font-size:clamp(42px,6.4vw,88px);font-weight:600;letter-spacing:-.03em;line-height:.98;margin:0 0 22px;
   text-wrap:balance;overflow-wrap:break-word;min-width:0}
 #hero.hv .hero-sub{font-family:var(--fd);font-size:clamp(16px,1.6vw,19px);color:var(--muted);max-width:500px;margin:0 0 30px}
-.hv-pausa{position:absolute;right:var(--gut);bottom:clamp(56px,10vh,110px);width:40px;height:40px;border-radius:50%;
-  border:1px solid var(--line2);display:grid;place-items:center;color:var(--ink);background:var(--veu-3);
-  transition:border-color .15s,background .15s}
-.hv-pausa:hover{border-color:var(--dim);background:rgba(var(--tom),.08)}
-.hv-pausa svg{width:12px;height:12px}
-.hv-pausa .i-play,.hv.parado .hv-pausa .i-pausa{display:none}
-.hv.parado .hv-pausa .i-play{display:block}
 .hero-txt>*{animation:hv-surge .9s var(--ease) both}
 .hero-txt>:nth-child(2){animation-delay:.12s}.hero-txt>:nth-child(3){animation-delay:.24s}
 @keyframes hv-surge{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
@@ -714,6 +696,90 @@ main:has(>.home){max-width:none;padding:0}
   .hv-v,.nd01-passo,.nd01-trilho{transition:none}
   .hero-txt>*{animation:none}
 }
+
+/* ============ PÁGINAS INTERNAS (dez. 2026): a mesma linha da home ============
+   Tipo grande, régua fina no lugar de cartão, nada de vidro nem luz atrás, rótulos sem caixa alta
+   e uma foto de impacto por página, de borda a borda. */
+main:has(>.pg-head){max-width:none;padding:0}
+main:has(>.pg-head)>:not(.sangria-pg){max-width:var(--max);margin-inline:auto;padding-inline:26px}
+.pg-head{padding-top:clamp(150px,24vh,230px);margin-bottom:clamp(70px,11vh,130px)}
+.pg-head h1{font-size:clamp(46px,8.2vw,116px);line-height:.95;letter-spacing:-.04em;max-width:13ch}
+.pg-head .lead{font-size:clamp(17px,1.7vw,20px);line-height:1.55;max-width:580px}
+.sec-head,.statement{grid-template-columns:minmax(0,1fr);gap:0}
+.sec-head{margin-bottom:40px}
+.sec-head h2{font-size:clamp(34px,4.8vw,64px);letter-spacing:-.035em;line-height:1;max-width:16ch}
+.statement .big{font-size:clamp(26px,3.6vw,48px);line-height:1.12;letter-spacing:-.025em;max-width:24ch;color:var(--muted)}
+.statement .after{font-size:clamp(16px,1.5vw,18px)}
+section{margin-bottom:clamp(110px,16vh,190px)}
+/* cartões viram linhas sob uma régua */
+.how-grid{gap:0 56px}
+.how,.chan,.chan.art{border:0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none;padding:26px 0 40px}
+.how:hover{border-color:var(--line2)}
+.ledger{border:0;border-radius:0;background:none;gap:0 40px}
+.ledger .cell{border:0;border-top:1px solid var(--line);padding:26px 0 0}
+.ledger .v em{color:inherit}
+.quiet{border-left:0;padding:0;max-width:680px}
+.quiet p{font-size:clamp(19px,2vw,24px);line-height:1.45;letter-spacing:-.01em}
+.st,.pj-num .pre,.pj-voltar,.news-tag,.chan .lb,.chan.art .lb,.ledger .k,.pj-card .go,.chan .go,.how .no,.reason .no,.pj-meta .no{
+  font-family:var(--f);font-weight:500;font-size:13px;letter-spacing:0;text-transform:none}
+.st{padding:2px 9px}
+.vidro{background:var(--card);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;border-color:var(--line)}
+.pj-filtro.vidro{background:none;border:0;padding:0}
+.band,.band.fam{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:56px 0 0}
+.band::before,.band::after,.band.fam::before,.band.fam::after,.band .band-ic{display:none}
+.band p{color:var(--muted)}
+.nl{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:48px 0 0}
+.mailrow .addr{font-family:var(--fd);letter-spacing:-.02em}
+.reason{border-color:var(--line)}
+/* a foto da página, de borda a borda */
+.pg-foto{margin:0 0 clamp(110px,16vh,190px);height:clamp(380px,72svh,760px);overflow:hidden;background:var(--void)}
+.pg-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.claro-foto{background:var(--pia-light)}
+.claro-foto img{object-position:50% 35%}
+/* o fecho claro dos projetos: a órtese e o convite */
+.pg-fecho{position:relative;margin:0;min-height:clamp(460px,80svh,820px);display:flex;align-items:flex-start;overflow:hidden}
+.pg-fecho img{position:absolute;top:0;bottom:0;left:34%;width:66%;height:100%;object-fit:cover;object-position:40% 55%;
+  -webkit-mask-image:linear-gradient(90deg,transparent,var(--void) 22%);mask-image:linear-gradient(90deg,transparent,var(--void) 22%)}
+.pg-fecho-in{position:relative;width:100%;max-width:var(--max);margin-inline:auto;padding:clamp(70px,12vh,130px) 26px}
+.pg-fecho h2{font-size:clamp(34px,4.8vw,64px);font-weight:600;letter-spacing:-.035em;line-height:1;max-width:14ch;margin:0 0 18px;
+  overflow-wrap:break-word;min-width:0}
+.pg-fecho p{color:var(--muted);max-width:420px;margin:0 0 28px}
+.pg-fecho .btn.solid{background:var(--ink);color:var(--bg)}
+main:has(>.pg-head) + .nd-rod,.pg-fecho + *{margin-top:0}
+@media (max-width:720px){
+  .how-grid,.ledger{grid-template-columns:minmax(0,1fr)}
+  .pg-foto{height:clamp(300px,56svh,520px)}
+  .pg-fecho{align-items:flex-start;min-height:640px}
+  .pg-fecho img{left:0;width:100%;top:auto;height:55%;object-position:50% 60%;
+    -webkit-mask-image:linear-gradient(0deg,var(--void) 70%,transparent);mask-image:linear-gradient(0deg,var(--void) 70%,transparent)}
+}
+
+/* uma cor só para todos os projetos: o acento é o Synapse da marca, a superfície é a mesma */
+.f-ion,.f-neuron,.f-glia,.f-retina,.f-nexo,.f-dendrito,.f-lumen,.f-ritmo,.f-impulso,.f-plexo,.f-iris,.f-nenhuma{
+  --fam-light:var(--ink);--fam-medium:var(--syn);--fam-primary:var(--syn);--fam-dark:var(--deep)}
+.pj-logo{background:var(--card)}
+/* o índice dos projetos em linhas */
+.pj-grade{display:block}
+.pj-linhas{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.pj-linhas a{display:grid;grid-template-columns:72px 56px minmax(0,1.1fr) minmax(0,1.4fr) 130px 28px;align-items:center;gap:24px;
+  padding:26px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;transition:background .2s var(--ease)}
+.pj-linhas a:hover{background:rgba(var(--tom),.03)}
+.pj-linhas a:focus-visible{outline:2px solid var(--foco,var(--syn));outline-offset:2px;transition:none}
+.pj-l-ic svg{width:56px;height:56px;display:block;color:var(--ink);transition:transform .5s var(--ease)}
+.pj-linhas a:hover .pj-l-ic svg{transform:scale(1.06)}
+.pj-l-no{font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+.pj-l-nome{font-family:var(--fd);font-weight:600;font-size:clamp(28px,3.4vw,44px);letter-spacing:-.03em;line-height:1;min-width:0;overflow-wrap:break-word}
+.pj-l-tl{color:var(--muted);font-size:16px;line-height:1.45}
+.pj-l-st{justify-self:end}
+.pj-l-ir svg{width:18px;height:18px;color:var(--dim);transition:transform .25s var(--ease),color .25s}
+.pj-linhas a:hover .pj-l-ir svg{transform:translateX(4px);color:var(--ink)}
+@media (max-width:860px){
+  .pj-linhas a{grid-template-columns:52px minmax(0,1fr) 22px;gap:8px 16px;padding:22px 0}
+  .pj-l-ic{grid-row:1/3}.pj-l-ic svg{width:44px;height:44px}
+  .pj-l-no{display:none}.pj-l-nome{grid-column:2}.pj-l-tl{grid-column:2;font-size:15px}
+  .pj-l-st{grid-column:2}.pj-l-ir{grid-column:3;grid-row:1}
+}
+@media (prefers-reduced-motion:reduce){.pj-l-ic svg,.pj-l-ir svg,.pj-linhas a{transition:none}}
 </style>
 </head>
 <body>
@@ -1901,7 +1967,6 @@ function pressSection(onde){
   return `
   <section class="press-sec${onde === 'home' ? ' destaque' : ''}">
     <div class="sec-head reveal">
-      <span class="eyebrow">${eyebrow(t.lb)}</span>
       <div>
         <h2>${t.h2}</h2>
         <p class="sub">${t.sub}</p>
@@ -2201,7 +2266,6 @@ function galeriaConceitos(){
   return `
   <section class="galeria-sec">
     <div class="sec-head reveal">
-      <span class="eyebrow">${eyebrow(g.lb)}</span>
       <div><h2>${esc(g.h2)}</h2><p class="sub">${esc(g.sub)}</p></div>
     </div>
     <div class="galeria">${F.map(([f, k, c]) => `
@@ -2213,10 +2277,9 @@ function galeriaConceitos(){
 
 function pageHome(){
   const t = T().home, g = GALERIA_L[state.lang] || GALERIA_L.en;
-  const fundo = ['a','b','c','d'].includes(new URLSearchParams(location.search).get('fundo')) ? new URLSearchParams(location.search).get('fundo') : 'a';
   return `
   <div class="home">
-  <section id="hero" class="hv" data-fundo="${fundo}">
+  <section id="hero" class="hv">
     <div class="hv-fundo" aria-hidden="true">
       <video class="hv-v" muted playsinline preload="none" disablepictureinpicture></video>
       <video class="hv-v" muted playsinline preload="none" disablepictureinpicture></video>
@@ -2226,10 +2289,6 @@ function pageHome(){
       <p class="hero-sub">${t.sub}</p>
       <div class="hero-acts"><a class="btn solid" href="#/projects">${t.b1} <span class="ar">${IC.arrow}</span></a></div>
     </div>
-    <button class="hv-pausa" type="button" aria-pressed="false" aria-label="${t.reel.pause}">
-      <svg class="i-pausa" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="2.6" height="9" rx=".6" fill="currentColor"/><rect x="7.4" y="1.5" width="2.6" height="9" rx=".6" fill="currentColor"/></svg>
-      <svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.6v8.8a.6.6 0 0 0 .9.5l7-4.4a.6.6 0 0 0 0-1L3.9 1.1a.6.6 0 0 0-.9.5z" fill="currentColor"/></svg>
-    </button>
   </section>
 
   ${nd01Secao(t)}
@@ -2278,6 +2337,42 @@ function homeProj(){ const el = document.getElementById('home-proj'); if (el) el
    Dois <video> se revezam com uma dissolução. Os arquivos ficam fora do git
    (media/hero/v2/ no localhost, ou o R2 em produção); sem eles fica o pôster. */
 const HV_CLIPES = ['05','01','04a','09a','10','08','11'];
+/* onde está o assunto de cada clipe (fração do quadro) e a parte do quadro que pode aparecer
+   [x0, x1, y0, y1]: o 11 tem uma faixa escura à esquerda que não pode virar borda */
+const HV_FOCO = {
+  '05':{p:[.66,.40]}, '01':{p:[.60,.42]}, '04a':{p:[.56,.50]}, '09a':{p:[.68,.50]},
+  '10':{p:[.46,.36]}, '08':{p:[.70,.32]}, '11':{p:[.72,.55], r:[.37,1,0,1]} };
+/* o <video> corta o quadro na própria caixa: a borda que não pode entrar é a do elemento (ou a do recorte r) */
+/* todo clipe leva o assunto ao ponto onde fica a cabeça da mulher do 05; o corredor (01) um pouco mais à direita */
+function hvEnquadra(v, semRecorte){
+  const k = v.dataset.id, f = HV_FOCO[k]; if (!f) return;
+  const W = v.clientWidth, H = v.clientHeight; if (!W || !H) return;
+  const vw = v.videoWidth || 16, vh = v.videoHeight || 9, c = Math.max(W / vw, H / vh);
+  const dw = vw * c, dh = vh * c, ox = (W - dw) / 2, oy = (H - dh) / 2;
+  const estreito = W < 720;
+  const alvo = estreito ? [.6, .3] : [k === '01' ? .78 : .68, k === '01' ? .46 : .42];
+  const r = (!semRecorte && f.r) || [0, 1, 0, 1], m = 14;
+  const eixo = (s, P, T, C, lo, hi, L) => {        // deslocamento ideal, preso para a borda do quadro não entrar
+    const ideal = T - C - s * (P - C), max = s * (C - lo) - C, min = L - C - s * (hi - C);
+    return min > max ? null : Math.min(max, Math.max(min, ideal)) - ideal;
+  };
+  let best = null;
+  for (let s = 1.02; s <= 1.5; s += .01){
+    const Px = ox + f.p[0] * dw, Py = oy + f.p[1] * dh;
+    const ex = eixo(s, Px, alvo[0] * W, W / 2, Math.max(0, ox + r[0] * dw) + m, Math.min(W, ox + r[1] * dw) - m, W);
+    const ey = eixo(s, Py, alvo[1] * H, H / 2, Math.max(0, oy + r[2] * dh) + m, Math.min(H, oy + r[3] * dh) - m, H);
+    if (ex === null || ey === null) continue;
+    const err = Math.hypot(ex, ey);
+    if (!best || err < best.err - 1) best = { s, err };
+    if (err < 2) break;
+  }
+  if (!best) return semRecorte ? void (v.style.transform = 'scale(1.1)') : hvEnquadra(v, true);
+  const s = best.s;
+  const lim = (P, T, C, lo, hi, L) => { const ideal = T - C - s * (P - C), max = s * (C - lo) - C, min = L - C - s * (hi - C); return Math.min(max, Math.max(min, ideal)); };
+  const dx = lim(ox + f.p[0] * dw, alvo[0] * W, W / 2, Math.max(0, ox + r[0] * dw) + m, Math.min(W, ox + r[1] * dw) - m, W);
+  const dy = lim(oy + f.p[1] * dh, alvo[1] * H, H / 2, Math.max(0, oy + r[2] * dh) + m, Math.min(H, oy + r[3] * dh) - m, H);
+  v.style.transform = `translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) scale(${s.toFixed(3)})`;
+}
 function hvBase(){
   if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) || new URLSearchParams(location.search).get('midia') === 'local') return 'media/hero/v2/';
   return window.ND_HERO_MEDIA_V2 || 'https://media.neurodynamics.dev/hero/v2/';
@@ -2286,41 +2381,37 @@ let hvParar = null;
 function heroInit(){
   hvParar?.(); hvParar = null;
   const sec = document.getElementById('hero'); if (!sec) return;
-  const vs = [...sec.querySelectorAll('.hv-v')], bt = sec.querySelector('.hv-pausa'), tx = T().home.reel;
+  const vs = [...sec.querySelectorAll('.hv-v')];
   const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const ext = vs[0].canPlayType('video/webm; codecs="vp9"') ? '.webm' : '.mp4';
   const n = HV_CLIPES.length, pedeClipe = HV_CLIPES.indexOf(new URLSearchParams(location.search).get('clipe'));
-  const ini = pedeClipe >= 0 ? pedeClipe : Math.floor(Math.random() * n);   // ?clipe=05 fixa o primeiro, para comparar filtros
-  let i = 0, ativo = 0, pedido = rm ? 'pausa' : null, visivel = true, trocando = false, vivo = true;
+  const ini = pedeClipe >= 0 ? pedeClipe : Math.floor(Math.random() * n);   // ?clipe=05 fixa o primeiro
+  let i = 0, ativo = 0, visivel = true, trocando = false, vivo = true;
   const id = k => HV_CLIPES[(ini + k) % n];
-  const carregar = (v, k) => { v.poster = 'hero/posters/' + id(k) + '.webp'; v.dataset.k = k; v.src = hvBase() + id(k) + ext; v.preload = 'auto'; };
-  const parado = () => pedido === 'pausa' || !visivel;
-  function tocar(){ const v = vs[ativo]; if (parado()) { v.pause(); } else v.play().catch(() => {}); }
+  const carregar = (v, k) => { v.poster = 'hero/posters/' + id(k) + '.webp'; v.dataset.k = k; v.dataset.id = id(k);
+    hvEnquadra(v); v.src = hvBase() + id(k) + ext; v.preload = 'auto'; };
+  function tocar(){ const v = vs[ativo]; if (rm || !visivel) v.pause(); else v.play().catch(() => {}); }
   function troca(){
-    if (trocando || !vivo) return; trocando = true;
+    if (trocando || !vivo || rm) return; trocando = true;
     const a = vs[ativo], b = vs[1 - ativo];
     i++; if (+b.dataset.k !== i) carregar(b, i);
     b.currentTime = 0; b.classList.add('on'); a.classList.remove('on'); ativo = 1 - ativo; tocar();
     setTimeout(() => { if (!vivo) return; a.pause(); carregar(a, i + 1); trocando = false; }, 1300);
   }
   vs.forEach(v => {
+    v.addEventListener('loadedmetadata', () => hvEnquadra(v));
     v.addEventListener('timeupdate', () => { if (v === vs[ativo] && v.duration && v.currentTime > v.duration - 1.2) troca(); });
     v.addEventListener('ended', () => { if (v === vs[ativo]) troca(); });
   });
   carregar(vs[0], 0); vs[0].classList.add('on');
   vs[0].addEventListener('playing', () => { if (vs[1].dataset.k === undefined) carregar(vs[1], 1); }, { once: true });
-  function pinta(){
-    const p = pedido === 'pausa';
-    sec.classList.toggle('parado', p); bt.setAttribute('aria-pressed', String(p));
-    bt.setAttribute('aria-label', p ? tx.play : tx.pause);
-  }
-  bt.addEventListener('click', () => { pedido = pedido === 'pausa' ? 'play' : 'pausa'; pinta(); tocar(); });
   const io = new IntersectionObserver(([en]) => { visivel = en.isIntersecting && !document.hidden; tocar(); });
   io.observe(sec);
   const vis = () => { visivel = !document.hidden; tocar(); };
-  document.addEventListener('visibilitychange', vis);
-  pinta(); tocar();
-  hvParar = () => { vivo = false; io.disconnect(); document.removeEventListener('visibilitychange', vis);
+  const rs = () => vs.forEach(hvEnquadra);
+  document.addEventListener('visibilitychange', vis); addEventListener('resize', rs);
+  tocar();
+  hvParar = () => { vivo = false; io.disconnect(); document.removeEventListener('visibilitychange', vis); removeEventListener('resize', rs);
     vs.forEach(v => { v.pause(); v.removeAttribute('src'); v.load(); }); };
 }
 
@@ -2426,14 +2517,12 @@ function pageAbout(){
   const t = T().about;
   return `
   <div class="pg-head">
-    <span class="eyebrow">${t.eyebrow}</span>
     <h1>${t.h1}</h1>
     <p class="lead">${t.lead}</p>
   </div>
 
   <section>
     <div class="statement reveal">
-      <span class="eyebrow">${eyebrow(t.s1.lb)}</span>
       <div>
         <p class="big">${t.s1.big}</p>
         <p class="after">${t.s1.after}</p>
@@ -2441,9 +2530,10 @@ function pageAbout(){
     </div>
   </section>
 
+  <figure class="pg-foto sangria-pg"><img src="assets/conceitos/25-ns4-clear.webp" alt="" loading="lazy" decoding="async"></figure>
+
   <section>
     <div class="sec-head reveal">
-      <span class="eyebrow">${eyebrow(t.s2.lb)}</span>
       <div><h2>${t.s2.h2}</h2></div>
     </div>
     <div class="how-grid">
@@ -2458,7 +2548,6 @@ function pageAbout(){
 
   <section>
     <div class="sec-head reveal">
-      <span class="eyebrow">${eyebrow(t.funding.lb)}</span>
       <div><h2>${t.funding.h2}</h2></div>
     </div>
     <div class="ledger reveal">
@@ -2473,7 +2562,6 @@ function pageAbout(){
 
   <section>
     <div class="sec-head reveal">
-      <span class="eyebrow">${eyebrow(t.ai.lb)}</span>
       <div><h2>${t.ai.h2}</h2></div>
     </div>
     <div class="quiet reveal">
@@ -2484,7 +2572,6 @@ function pageAbout(){
 
   <section>
     <div class="sec-head reveal">
-      <span class="eyebrow">${eyebrow(t.beyond.lb)}</span>
       <div>
         <h2>${t.beyond.h2}</h2>
         <p class="sub">${t.beyond.sub}</p>
@@ -2511,27 +2598,23 @@ function pageProjetosIndice(){
   const t = T().projects;
   return `
   <div class="pg-head">
-    <span class="eyebrow">${t.eyebrow}</span>
     <h1>${t.h1}</h1>
     <p class="lead">${esc(t.lead.replace('{n}', cap(numWordM(state.projects.length))))}</p>
   </div>
   <section class="parc-sec">
     <div class="sec-head reveal">
-      <span class="eyebrow">${eyebrow(T().home.s4.lb)}</span>
       <div><h2>${T().home.s4.h2}</h2></div>
     </div>
     ${parceirosFaixa()}
   </section>
   <section style="position:relative">
-    <div class="luz" style="width:60vmax;height:60vmax;left:-20vmax;top:-10vmax"></div>
-    <div class="luz c" style="width:44vmax;height:44vmax;right:-14vmax;top:30%"></div>
     <div class="pj-filtro vidro reveal" role="group" aria-label="${esc(t.h1)}">${Object.entries(t.filtros).map(([k, lb]) =>
       `<button type="button" data-f="${k}" class="${indice.filtro === k ? 'on' : ''}" aria-pressed="${indice.filtro === k}">${esc(lb)}</button>`).join('')}</div>
     <div class="pj-grade" id="pj-grade">${indiceCartoes()}</div>
   </section>
-  <section>
-    <div class="band reveal">
-      <span class="eyebrow">${t.band.eyebrow}</span>
+  <section class="pg-fecho claro sangria-pg">
+    <img src="assets/conceitos/33-ortese-branca.webp" alt="" loading="lazy" decoding="async">
+    <div class="pg-fecho-in">
       <h2>${t.band.h2}</h2>
       <p>${t.band.p}</p>
       <a class="btn solid" href="#/contact">${t.band.btn} <span class="ar">${IC.arrow}</span></a>
@@ -2542,20 +2625,16 @@ function indiceCartoes(){
   const todos = state.projects, f = indice.filtro;
   const lista = f === 'todos' ? todos : todos.filter(p => (FASES[f] || []).includes(p.status));
   if (!lista.length) return `<p class="pj-vazio">${esc(T().projects.vazio)}</p>`;
-  /* os dois primeiros abrem a grade em 8 + 4; o resto, de três em três */
-  return lista.map((p, i) => {
-    const g = i === 0 ? 'g8' : '';
-    return `<a class="pj-card vidro ${fam(p)} ${g} reveal" href="${projLink(p)}">
-      <div class="pj-img pj-logo">${NDMarca.assinatura(p, { rotulo: T().pj.rotulo, tamanho: i === 0 ? 'xg' : 'g' })}</div>
-      <div class="pj-bd">
-        <div class="pj-meta"><span class="no">${projNo(todos.indexOf(p), todos.length)}</span>${statusChip(p.status)}</div>
-        <h3 class="sr">${esc(p.nome)}</h3>
-        <p class="tl">${esc(pxx(p, 'tagline'))}</p>
-        ${i === 0 ? `<p class="rs">${esc(pxx(p, 'resumo'))}</p>` : ''}
-        <span class="go">${esc(T().ui.view)} ${IC.arrow}</span>
-      </div>
-    </a>`;
-  }).join('');
+  /* um índice em linhas, todas iguais: a marca em squircles, o nome grande, a frase e a fase */
+  return `<ul class="pj-linhas">${lista.map(p => `
+    <li class="reveal"><a href="${projLink(p)}">
+      <span class="pj-l-ic" aria-hidden="true">${NDMarca.icone(p.slug)}</span>
+      <span class="pj-l-no">${projNo(todos.indexOf(p), todos.length)}</span>
+      <span class="pj-l-nome">${esc(p.nome)}</span>
+      <span class="pj-l-tl">${esc(pxx(p, 'tagline'))}</span>
+      <span class="pj-l-st">${statusChip(p.status)}</span>
+      <span class="pj-l-ir" aria-hidden="true">${IC.arrow}</span>
+    </a></li>`).join('')}</ul>`;
 }
 function indiceInit(){
   document.querySelectorAll('.pj-filtro button').forEach(b => b.addEventListener('click', () => {
@@ -2590,7 +2669,6 @@ function pageProjeto(slug){
   if (!p) return `<div class="pj-pg ${slug === '-' ? '' : 'carrega'}" id="pj-pg">${volta}
     <p class="pj-msg" id="pj-msg">${esc(slug === '-' ? t.naoAchou : t.carregando)}</p></div>`;
   return `<div class="pj-pg ${fam(p)}" id="pj-pg">
-    <div class="luz" style="width:64vmax;height:64vmax;left:-24vmax;top:-18vmax"></div>
     ${volta}
     <div class="pj-hero" id="pj-topo">${projetoTopo(p)}</div>
     <div class="pj-palco vidro" id="pj-palco">${projetoPalco(p)}</div>
@@ -2637,7 +2715,6 @@ function projetoCorpo(p){
   const porque = !desc.length ? '' : `
   <section class="pj-porque">
     <div class="statement reveal">
-      <span class="eyebrow">${eyebrow(esc(t.porque))}</span>
       <div>
         <p class="big">${esc(desc[0])}</p>
         ${desc.slice(1).map(x => `<p class="after">${esc(x)}</p>`).join('')}
@@ -2647,9 +2724,7 @@ function projetoCorpo(p){
 
   const numeros = !nums.length ? '' : `
   <section style="position:relative">
-    <div class="luz" style="width:50vmax;height:50vmax;right:-16vmax;top:-6vmax"></div>
     <div class="sec-head reveal">
-      <span class="eyebrow">${eyebrow(esc(t.numeros.lb))}</span>
       <div><h2>${esc(t.numeros.h2)}</h2><p class="sub">${esc(t.numeros.sub)}</p></div>
     </div>
     <div class="pj-nums c${Math.min(nums.length, 4)}">${nums.map(numeroBloco).join('')}</div>
@@ -2659,7 +2734,6 @@ function projetoCorpo(p){
   const producao = p.saidas == null ? '' : `
   <section>
     <div class="sec-head reveal">
-      <span class="eyebrow">${eyebrow(esc(t.saidas.lb))}</span>
       <div><h2>${esc(t.saidas.h2)}</h2><p class="sub">${esc(t.saidas.sub)}</p></div>
     </div>
     <div id="pj-saidas">${producaoLista(saidas)}</div>
@@ -2681,7 +2755,6 @@ function projetoCorpo(p){
   <section>
     <div class="band fam reveal">
       <svg class="band-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>
-      <span class="eyebrow">${esc(t.band.eyebrow)}</span>
       <h2>${esc(t.band.h2)}</h2>
       <p>${esc(t.band.p)}</p>
       <a class="btn fam" href="mailto:${CONTACT_EMAIL}?subject=${assunto}">${esc(t.band.btn)} <span class="ar">${IC.arrow}</span></a>
@@ -2787,7 +2860,6 @@ function pageContact(){
   const t = T().contact;
   return `
   <div class="pg-head">
-    <span class="eyebrow">${t.eyebrow}</span>
     <h1>${t.h1}</h1>
     <p class="lead">${t.lead}</p>
     <div class="mailrow reveal">
@@ -2795,6 +2867,8 @@ function pageContact(){
       <button class="copybtn" onclick="copyMail()" aria-label="${esc(T().ui.copied)}">${IC.copy}</button>
     </div>
   </div>
+
+  <figure class="pg-foto sangria-pg claro-foto"><img src="assets/conceitos/31-gravacao-grafite.webp" alt="" loading="lazy" decoding="async"></figure>
 
   <section>
     <div class="reasons">
@@ -2895,7 +2969,7 @@ function newsItem(it){
 function nlBloco(){
   const t = T().nl;
   return `<div class="nl" id="nl">
-    <div><span class="eyebrow">${esc(t.h)}</span><h2>${esc(t.h)}</h2><p class="lead">${esc(t.lead)}</p></div>
+    <div><h2>${esc(t.h)}</h2><p class="lead">${esc(t.lead)}</p></div>
     <form id="nl-form" novalidate onsubmit="nlEnviar(event)">
       <label class="campo" for="nl-nome">${esc(t.nome)}
         <input type="text" id="nl-nome" name="nome" autocomplete="name" maxlength="120">
@@ -2938,7 +3012,6 @@ function pageNews(){
   if (r.tipo === 'materia') return `<div class="pg-head news-art" id="news-art"><p class="news-msg">…</p></div>`;
   return `
   <div class="pg-head">
-    <span class="eyebrow">${esc(t.eyebrow)}</span>
     <h1>${esc(t.h1)}</h1>
     <p class="lead">${esc(t.lead)}</p>
   </div>
@@ -3018,7 +3091,7 @@ function materiaCopiar(){
 
 /* #/newsletter/confirmar?t=<token> */
 function pageNewsletterConfirm(){
-  return `<div class="pg-head nl-conf"><span class="eyebrow">${esc(T().nl.h)}</span><h1>${esc(T().nl.h)}</h1>
+  return `<div class="pg-head nl-conf"><h1>${esc(T().nl.h)}</h1>
     <div id="nl-conf"><p>${esc(T().nl.confirmando)}</p></div></div>`;
 }
 async function confirmarInit(){
@@ -3091,7 +3164,6 @@ function paintChrome(){
            todos: t.ui.all, rotuloSub: t.ui.escolher,
            sub: state.projects.map(p => ({ href: projLink(p), rotulo: p.nome, nota: pxx(p, 'tagline'), icone: NDMarca.icone(p.slug) }))
          } : {}) })),
-    cta:{ href:'#/contact', rotulo:t.cta },
     desc:t.ft.desc,
     aoIdioma:setLang
   });

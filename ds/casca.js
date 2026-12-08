@@ -32,8 +32,8 @@
       nome: { pt: 'Manual da marca', en: 'Brand manual', fr: 'Charte de marque' },
       desc: { pt: 'Logos, cores e recursos', en: 'Logos, colours and assets', fr: 'Logos, couleurs et ressources' } },
     { k: 'soma', href: 'https://membro.neurodynamics.dev',
-      nome: { pt: 'SOMA', en: 'SOMA', fr: 'SOMA' },
-      desc: { pt: 'Área da equipe', en: 'Team workspace', fr: 'Espace de l’équipe' } }
+      nome: { pt: 'Portal do membro', en: 'Member portal', fr: 'Portail des membres' },
+      desc: { pt: 'SOMA, a área da equipe', en: 'SOMA, the team workspace', fr: 'SOMA, l’espace de l’équipe' } }
   ];
 
   var TEXTOS = {
@@ -161,26 +161,27 @@
     }).join('') + '</ul>';
   }
 
-  /* o rodapé enxuto: a frase, os links do site, os outros endereços e uma linha de base */
+  /* o rodapé simples: uma linha com os links do site e o portal do membro, outra com o resto */
   function rodape(c) {
     var lang = c.lang || 'pt', tx = t(lang), email = c.email || EMAIL;
     var links = (c.links || []).map(function (l) {
       return '<li><a href="' + esc(l.href) + '"' + alvo(l.href) + atual(l) + ' data-nd-link="' + esc(l.chave || l.href) + '">' +
-        esc(l.rotulo) + (externo(l.href) ? ' ↗' : '') + '</a></li>';
+        esc(l.rotulo) + '</a></li>';
     }).join('');
-    var eco = ECOSSISTEMA.filter(function (e) { return e.k !== c.site; }).map(function (e) {
-      return '<li><a href="' + e.href + '" target="_blank" rel="noopener">' + esc(e.nome[lang]) + ' <span aria-hidden="true">↗</span></a></li>';
+    var soma = ECOSSISTEMA.filter(function (e) { return e.k === 'soma'; })[0];
+    var membro = c.site === 'soma' ? '' : '<a class="nd-rod-membro" href="' + soma.href + '" target="_blank" rel="noopener">' +
+      esc(soma.nome[lang]) + ' <span aria-hidden="true">↗</span></a>';
+    var eco = ECOSSISTEMA.filter(function (e) { return e.k !== c.site && e.k !== 'soma'; }).map(function (e) {
+      return '<li><a href="' + e.href + '" target="_blank" rel="noopener">' + esc(e.nome[lang]) + '</a></li>';
     }).join('');
     var ano = c.ano || new Date().getFullYear();
-    return '<footer class="nd-rod nd-rod-leve" data-nd-rod>' +
-      '<div class="nd-rod-in"><div class="nd-rod-topo">' +
-        '<p class="nd-rod-frase">' + esc(c.frase || tx.frase) + '</p>' +
-        '<nav class="nd-rod-col" aria-label="' + esc(tx.navegacao) + '"><ul>' + links + '</ul></nav>' +
-        '<nav class="nd-rod-col" aria-label="' + esc(tx.eco) + '"><ul>' + eco + '</ul></nav>' +
-      '</div>' +
+    return '<footer class="nd-rod nd-rod-leve nd-rod-simples" data-nd-rod>' +
+      '<div class="nd-rod-in">' +
+      '<div class="nd-rod-linha"><nav aria-label="' + esc(tx.navegacao) + '"><ul>' + links + '</ul></nav>' + membro + '</div>' +
       '<div class="nd-rod-base"><span>' + esc(tx.direitos.replace('{a}', ano)) + '</span>' +
         '<span class="nd-mail"><a href="mailto:' + esc(email) + '">' + esc(email) + '</a>' +
           '<button class="nd-copiar" type="button" data-nd-copiar="' + esc(email) + '" aria-label="' + esc(tx.copiar) + '" title="' + esc(tx.copiar) + '">' + ICONE.copiar + '</button></span>' +
+        '<nav class="nd-rod-eco" aria-label="' + esc(tx.eco) + '"><ul>' + eco + '</ul></nav>' +
         '<div class="dir">' + idiomaHTML(c, 'no-rod') +
         '<button class="nd-topo-bt" type="button" data-nd-topo>' + esc(tx.topo) + ' <span aria-hidden="true">↑</span></button></div></div>' +
       '<p class="nd-aviso" role="status" aria-live="polite"></p>' +
@@ -252,7 +253,18 @@
           menu(false); var bt = doc.querySelector('.nd-menu-bt'); if (bt) bt.focus();
         }
       });
-      var rolou = function () { var c = doc.querySelector('[data-nd-cab]'); if (c) c.classList.toggle('rolou', window.scrollY > 8); };
+      /* a barra recolhe ao descer e volta ao subir (nunca com o menu aberto ou com o foco nela) */
+      var ultimoY = window.scrollY;
+      var rolou = function () {
+        var c = doc.querySelector('[data-nd-cab]'); if (!c) return;
+        var y = Math.max(0, window.scrollY), d = y - ultimoY;
+        c.classList.toggle('rolou', y > 8);
+        if (y < 90 || doc.documentElement.classList.contains('nd-menu-aberto') || c.contains(doc.activeElement) && doc.activeElement !== doc.body) c.classList.remove('recolhido');
+        else if (d > 6) c.classList.add('recolhido');
+        else if (d < -6) c.classList.remove('recolhido');
+        if (Math.abs(d) > 6) ultimoY = y;
+      };
+      doc.addEventListener('focusin', function (e) { var c = doc.querySelector('[data-nd-cab]'); if (c && c.contains(e.target)) c.classList.remove('recolhido'); });
       window.addEventListener('scroll', rolou, { passive: true }); rolou();
       if (typeof matchMedia !== 'undefined') matchMedia('(min-width: 961px)').addEventListener('change', function (m) { if (m.matches) menu(false); });
       doc.addEventListener('visibilitychange', function () { if (!doc.hidden) hora(); });
