@@ -43,10 +43,10 @@
       copiar: 'Copiar e-mail', copiado: 'E-mail copiado.', topo: 'Topo',
       hora: 'agora em Belo Horizonte',
       frase: 'Sistemas inteligentes para a saúde humana.',
-      desc: 'Iniciativa sem fins lucrativos de pesquisa e desenvolvimento em tecnologia para a saúde, na Escola de Engenharia da UFMG, sediada no LABBIO.',
+      desc: 'Equipe de pesquisa e desenvolvimento em tecnologia para a saúde, na Escola de Engenharia da UFMG, sediada no LABBIO.',
       local: ['LABBIO, Escola de Engenharia, UFMG', 'Belo Horizonte, MG, Brasil'],
       menuPe: ['Escola de Engenharia, UFMG', 'Belo Horizonte, Brasil'],
-      org: 'Sem fins lucrativos', direitos: '© {a} NeuroDynamics'
+      org: 'P&D em saúde', direitos: '© {a} NeuroDynamics'
     },
     en: {
       menu: 'Open menu', fechar: 'Close menu', inicio: 'home', idioma: 'Language',
@@ -54,10 +54,10 @@
       copiar: 'Copy e-mail', copiado: 'E-mail copied.', topo: 'Top',
       hora: 'now in Belo Horizonte',
       frase: 'Intelligent systems for human health.',
-      desc: 'A nonprofit health-tech research and development initiative at the School of Engineering of UFMG, based at LABBIO.',
+      desc: 'A health-technology research and development team at the School of Engineering of UFMG, based at LABBIO.',
       local: ['LABBIO, School of Engineering, UFMG', 'Belo Horizonte, MG, Brazil'],
       menuPe: ['School of Engineering, UFMG', 'Belo Horizonte, Brazil'],
-      org: 'Nonprofit', direitos: '© {a} NeuroDynamics'
+      org: 'Health-tech R&D', direitos: '© {a} NeuroDynamics'
     },
     fr: {
       menu: 'Ouvrir le menu', fechar: 'Fermer le menu', inicio: 'accueil', idioma: 'Langue',
@@ -65,10 +65,10 @@
       copiar: 'Copier l’e-mail', copiado: 'E-mail copié.', topo: 'Haut',
       hora: 'en ce moment à Belo Horizonte',
       frase: 'Des systèmes intelligents pour la santé humaine.',
-      desc: 'Initiative à but non lucratif de recherche et développement en technologies de la santé, à l’École d’Ingénierie de l’UFMG, hébergée au LABBIO.',
+      desc: 'Équipe de recherche et développement en technologies de la santé, à l’École d’Ingénierie de l’UFMG, hébergée au LABBIO.',
       local: ['LABBIO, École d’Ingénierie, UFMG', 'Belo Horizonte, MG, Brésil'],
       menuPe: ['École d’Ingénierie, UFMG', 'Belo Horizonte, Brésil'],
-      org: 'À but non lucratif', direitos: '© {a} NeuroDynamics'
+      org: 'R&D en santé', direitos: '© {a} NeuroDynamics'
     }
   };
   var IDIOMAS = { pt: 'PT', en: 'EN', fr: 'FR' };
