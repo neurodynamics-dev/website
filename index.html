@@ -2370,15 +2370,15 @@ function homeProj(){ const el = document.getElementById('home-proj'); if (el) el
    Cada cena é um quadro nítido (media/hero/v3/<id>.webp, 2560 px, e <id>-m.webp para telas pequenas)
    que se aproxima devagar a partir do assunto. Os clipes de 854 px (media/hero/v2/) ficam atrás,
    muito desfocados e escuros, só como luz em movimento. O 10 (microscópio) é cena nova e não tem clipe. */
-const HV_CLIPES = ['05','01','04a','09a','10','13','08','09b','11','04b','07'];
-const HV_SEM_CLIPE = ['10'];                     // só o quadro, sem clipe atrás
+const HV_CLIPES = ['05','01','04a','09a','13','08','09b','11','04b','07'];
+const HV_SEM_CLIPE = [];                         // cenas só com o quadro, sem clipe atrás (a do microscópio saiu até o uso do rosto ser autorizado)
 const HV_SO_CLIPE = ['13','09b','04b','07'];     // só o clipe, com o desfoque já gravado no arquivo (sem filtro em tempo real, que pesa no celular)
 /* onde está o assunto de cada clipe (fração do quadro), a parte do quadro que pode aparecer
    [x0, x1, y0, y1] (o 11 tem uma faixa escura à esquerda que não pode virar borda) e m, até onde
    a esquerda do quadro se dissolve na textura (0 = não se dissolve) */
 const HV_FOCO = {
   '05':{p:[.66,.40],m:.34}, '01':{p:[.60,.42],m:.34}, '04a':{p:[.56,.50],m:.16}, '09a':{p:[.68,.50],m:0},
-  '10':{p:[.64,.36],m:.36}, '08':{p:[.70,.32],m:.26}, '11':{p:[.72,.55],r:[.37,1,0,1],m:.42},
+  '08':{p:[.70,.32],m:.26}, '11':{p:[.72,.55],r:[.37,1,0,1],m:.42},
   '13':{p:[.72,.50]}, '09b':{p:[.73,.55]}, '04b':{p:[.72,.50]}, '07':{p:[.70,.36]} };
 /* a caixa corta o quadro: a borda que não pode entrar é a da própria caixa (ou a do recorte r) */
 /* todo quadro leva o assunto ao ponto onde fica a cabeça da mulher do 05; o corredor (01) um pouco mais à direita */

@@ -159,12 +159,12 @@ efeito. A tomografia (9A, 9B) e as células (13) passam sempre juntas.
 
 **Hero da home (dez. 2026): quadros em 2K, sem WebGL.** A home não carrega mais
 `hero/hero.js`. Cada cena é um quadro nítido de 2560 px (`media/hero/v3/<id>.webp`,
-mais `<id>-m.webp` de 1280 px para telas pequenas, 3.5 MB os 14 arquivos) que se
+mais `<id>-m.webp` de 1280 px para telas pequenas, 3.2 MB os 12 arquivos) que se
 aproxima devagar a partir do assunto (só escala, então a borda nunca aparece). Os
 clipes de 854 px, a origem da baixa qualidade, ficam atrás só como textura: muito
 desfocados e escuros (`.hv-tx`), em `media/hero/v2/<id>.webm` e `.mp4` (960 px, sem
 áudio). A esquerda escura do quadro se dissolve nessa textura (`m` em `HV_FOCO`). A
-cena 10 (microscópio) é nova e não tem clipe. As cenas 13 (células), 09b (TC), 04b (prótese e braço)
+cena 10 (microscópio, com o rosto de um membro da equipe) está fora do hero até o uso ser autorizado; para voltar, recolocar `10` em `HV_CLIPES` e `HV_FOCO`, e `10.webp` e `10-m.webp` em `media/hero/v3/` (estão no histórico do git). As cenas 13 (células), 09b (TC), 04b (prótese e braço)
 e 07 (respiração) não têm quadro em 2K: usam só o clipe, com um desfoque forte já gravado no
 arquivo (`media/hero/v2/<id>`, 768 px, 45 a 100 KB), então não há filtro em tempo real. No
 celular o clipe de textura atrás dos quadros não carrega (desfoque sobre vídeo pesa lá), e
