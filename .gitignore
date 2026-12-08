@@ -1,3 +1,6 @@
 testes/node_modules
 testes/.logs
-media/
+media/*
+!media/hero/
+media/hero/*
+!media/hero/v2/
