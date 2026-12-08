@@ -15,10 +15,11 @@ vidro, fundo animado) em versão mais sóbria.
 | `index.html`   | O site (rotas por hash: `#/`, `#/about`, `#/projects`, `#/projects/<slug>`, `#/news`, `#/contact`) |
 | `hero/`        | O hero da home: efeito de glifos em WebGL2, a fonte Obel Mono e os pôsteres dos clipes (ver [Hero](#hero)) |
 | `anim/`        | As animações das páginas de projeto, uma por arquivo, e os pôsteres (ver [Animações](#animações)) |
+| `cv/`          | Currículos dos membros, com endereço próprio (`/cv/<slug>/`), gerados do Lattes e do ORCID (ver `cv/LEIAME.md`) |
 | `admin.html`   | Aviso de que a edição mudou para o portal; redireciona para `#/admin/site` do SOMA |
 | `assets/`      | Logos locais usadas no letreiro de parceiros |
 | `ds/`          | Tokens e casca do design system, copiados do repositório `brand` |
-| `scripts/`     | `posteres.mjs`, que gera os pôsteres das animações |
+| `scripts/`     | `posteres.mjs`, que gera os pôsteres das animações; `curriculo.mjs`, que gera os currículos de `cv/` |
 | `testes/`      | Testes no navegador, sem banco (ver `testes/LEIAME.md`) |
 | `CNAME`        | Domínio do GitHub Pages (`neurodynamics.dev`) |
 

@@ -1,0 +1,17 @@
+{
+  "_leia": "Quem tem currículo em neurodynamics.dev/cv/<slug>/. Edite aqui e rode: node scripts/curriculo.mjs <slug> (ou sem argumento, para todos). Ver cv/LEIAME.md.",
+  "pessoas": [
+    {
+      "slug": "henrique-martins",
+      "lattes": "3365695090552840",
+      "orcid": "0000-0002-4879-1345",
+      "github": "",
+      "papel": { "pt": "", "en": "", "fr": "" },
+      "cargo": {
+        "pt": "Diretor da Escola de Engenharia da UFMG\nProfessor Associado do Departamento de Engenharia Elétrica",
+        "en": "Dean of the School of Engineering, UFMG\nAssociate Professor, Department of Electrical Engineering",
+        "fr": "Directeur de l'École d'ingénieurs de l'UFMG\nProfesseur associé, Département de génie électrique"
+      }
+    }
+  ]
+}
