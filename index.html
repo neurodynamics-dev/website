@@ -591,15 +591,22 @@ main:has(>.home){max-width:none;padding:0}
   background:var(--bg); color:var(--ink)}
 .home :focus-visible{outline:2px solid var(--foco,var(--syn));outline-offset:3px;transition:none}
 
-/* ---- hero: o vídeo em laço, sem efeito, só fundo ---- */
+/* ---- hero: quadros nítidos em 2K com movimento lento; o clipe fica atrás, só como textura ---- */
 #hero.hv{min-height:max(620px,100svh);display:flex;flex-direction:column;justify-content:flex-end;
   padding:140px var(--gut) clamp(56px,10vh,110px);position:relative;isolation:isolate}
 .hv-fundo{position:absolute;inset:0;z-index:-1;overflow:hidden;background:var(--void)}
-.hv-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;opacity:0;
-  transform-origin:50% 50%;transition:opacity 1.2s var(--ease);filter:blur(2.5px) brightness(.72)}
+.hv-v{position:absolute;inset:0;opacity:0;transform-origin:50% 50%;transition:opacity 1.2s var(--ease)}
 .hv-v.on{opacity:1}
-/* vidro jateado fino: luz baixa, um véu leve e o desfoque mínimo; a cor dos clipes fica como está.
-   O enquadramento de cada clipe (escala e deslocamento, em JS) mantém a borda do quadro sempre fora da tela. */
+/* o clipe de 854 px vira luz em movimento: muito desfocado e escuro, atrás do quadro */
+.hv-tx{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.14);
+  filter:blur(16px) brightness(.55) saturate(1.2)}
+/* o quadro nítido: só escala, a partir do assunto, então a borda nunca aparece; a esquerda escura se dissolve na textura */
+.hv-q{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.8);
+  transform-origin:var(--fx,70%) var(--fy,42%);animation:hv-mov 20s ease-in-out infinite alternate;
+  -webkit-mask-image:linear-gradient(90deg,transparent calc(var(--mk,.18)*50%),#000 calc(var(--mk,.18)*100%));
+  mask-image:linear-gradient(90deg,transparent calc(var(--mk,.18)*50%),#000 calc(var(--mk,.18)*100%))}
+@keyframes hv-mov{from{transform:scale(1)}to{transform:scale(1.07)}}
+.hv-v:not(.on) .hv-q,#hero.hv-pausa .hv-q{animation-play-state:paused}
 .hv-fundo::after{content:'';position:absolute;inset:0;pointer-events:none;
   background:radial-gradient(120% 100% at 72% 42%,transparent 35%,var(--void) 92%),
   linear-gradient(0deg,var(--void) 2%,transparent 55%),linear-gradient(90deg,var(--veu-6),transparent 65%),var(--vidro-veu)}
@@ -694,6 +701,7 @@ main:has(>.home){max-width:none;padding:0}
 
 @media (prefers-reduced-motion:reduce){
   .hv-v,.nd01-passo,.nd01-trilho{transition:none}
+  .hv-q{animation:none}.hv-tx{display:none}
   .hero-txt>*{animation:none}
 }
 
@@ -2281,8 +2289,8 @@ function pageHome(){
   <div class="home">
   <section id="hero" class="hv">
     <div class="hv-fundo" aria-hidden="true">
-      <video class="hv-v" muted playsinline preload="none" disablepictureinpicture></video>
-      <video class="hv-v" muted playsinline preload="none" disablepictureinpicture></video>
+      <div class="hv-v"><video class="hv-tx" muted playsinline preload="none" disablepictureinpicture></video><img class="hv-q" alt="" decoding="async"></div>
+      <div class="hv-v"><video class="hv-tx" muted playsinline preload="none" disablepictureinpicture></video><img class="hv-q" alt="" decoding="async"></div>
     </div>
     <div class="hero-txt">
       <h1>${t.h1}</h1>
@@ -2333,23 +2341,26 @@ function homeProjHTML(){
 }
 function homeProj(){ const el = document.getElementById('home-proj'); if (el) el.innerHTML = homeProjHTML(); }
 
-/* ---------------- hero: os clipes em laço, como um gif, sem WebGL ----------------
-   Dois <video> se revezam com uma dissolução. Os arquivos ficam fora do git
-   (media/hero/v2/ no localhost, ou o R2 em produção); sem eles fica o pôster. */
+/* ---------------- hero: quadros em 2K com movimento lento; o clipe só como textura ----------------
+   Cada cena é um quadro nítido (media/hero/v3/<id>.webp, 2560 px, e <id>-m.webp para telas pequenas)
+   que se aproxima devagar a partir do assunto. Os clipes de 854 px (media/hero/v2/) ficam atrás,
+   muito desfocados e escuros, só como luz em movimento. O 10 (microscópio) é cena nova e não tem clipe. */
 const HV_CLIPES = ['05','01','04a','09a','10','08','11'];
-/* onde está o assunto de cada clipe (fração do quadro) e a parte do quadro que pode aparecer
-   [x0, x1, y0, y1]: o 11 tem uma faixa escura à esquerda que não pode virar borda */
+const HV_SEM_CLIPE = ['10'];
+/* onde está o assunto de cada clipe (fração do quadro), a parte do quadro que pode aparecer
+   [x0, x1, y0, y1] (o 11 tem uma faixa escura à esquerda que não pode virar borda) e m, até onde
+   a esquerda do quadro se dissolve na textura (0 = não se dissolve) */
 const HV_FOCO = {
-  '05':{p:[.66,.40]}, '01':{p:[.60,.42]}, '04a':{p:[.56,.50]}, '09a':{p:[.68,.50]},
-  '10':{p:[.46,.36]}, '08':{p:[.70,.32]}, '11':{p:[.72,.55], r:[.37,1,0,1]} };
-/* o <video> corta o quadro na própria caixa: a borda que não pode entrar é a do elemento (ou a do recorte r) */
-/* todo clipe leva o assunto ao ponto onde fica a cabeça da mulher do 05; o corredor (01) um pouco mais à direita */
+  '05':{p:[.66,.40],m:.34}, '01':{p:[.60,.42],m:.34}, '04a':{p:[.56,.50],m:.16}, '09a':{p:[.68,.50],m:0},
+  '10':{p:[.64,.36],m:.36}, '08':{p:[.70,.32],m:.26}, '11':{p:[.72,.55],r:[.37,1,0,1],m:.42} };
+/* a caixa corta o quadro: a borda que não pode entrar é a da própria caixa (ou a do recorte r) */
+/* todo quadro leva o assunto ao ponto onde fica a cabeça da mulher do 05; o corredor (01) um pouco mais à direita */
 function hvEnquadra(v, semRecorte){
   const k = v.dataset.id, f = HV_FOCO[k]; if (!f) return;
   const W = v.clientWidth, H = v.clientHeight; if (!W || !H) return;
-  const vw = v.videoWidth || 16, vh = v.videoHeight || 9, c = Math.max(W / vw, H / vh);
+  const vw = 16, vh = 9, c = Math.max(W / vw, H / vh);
   const dw = vw * c, dh = vh * c, ox = (W - dw) / 2, oy = (H - dh) / 2;
-  const estreito = W < 720;
+  const estreito = W < 720, pp = f.p;
   const alvo = estreito ? [.6, .3] : [k === '01' ? .78 : .68, k === '01' ? .46 : .42];
   const r = (!semRecorte && f.r) || [0, 1, 0, 1], m = 14;
   const eixo = (s, P, T, C, lo, hi, L) => {        // deslocamento ideal, preso para a borda do quadro não entrar
@@ -2358,7 +2369,7 @@ function hvEnquadra(v, semRecorte){
   };
   let best = null;
   for (let s = 1.02; s <= 1.5; s += .01){
-    const Px = ox + f.p[0] * dw, Py = oy + f.p[1] * dh;
+    const Px = ox + pp[0] * dw, Py = oy + pp[1] * dh;
     const ex = eixo(s, Px, alvo[0] * W, W / 2, Math.max(0, ox + r[0] * dw) + m, Math.min(W, ox + r[1] * dw) - m, W);
     const ey = eixo(s, Py, alvo[1] * H, H / 2, Math.max(0, oy + r[2] * dh) + m, Math.min(H, oy + r[3] * dh) - m, H);
     if (ex === null || ey === null) continue;
@@ -2369,48 +2380,60 @@ function hvEnquadra(v, semRecorte){
   if (!best) return semRecorte ? void (v.style.transform = 'scale(1.1)') : hvEnquadra(v, true);
   const s = best.s;
   const lim = (P, T, C, lo, hi, L) => { const ideal = T - C - s * (P - C), max = s * (C - lo) - C, min = L - C - s * (hi - C); return Math.min(max, Math.max(min, ideal)); };
-  const dx = lim(ox + f.p[0] * dw, alvo[0] * W, W / 2, Math.max(0, ox + r[0] * dw) + m, Math.min(W, ox + r[1] * dw) - m, W);
-  const dy = lim(oy + f.p[1] * dh, alvo[1] * H, H / 2, Math.max(0, oy + r[2] * dh) + m, Math.min(H, oy + r[3] * dh) - m, H);
+  const dx = lim(ox + pp[0] * dw, alvo[0] * W, W / 2, Math.max(0, ox + r[0] * dw) + m, Math.min(W, ox + r[1] * dw) - m, W);
+  const dy = lim(oy + pp[1] * dh, alvo[1] * H, H / 2, Math.max(0, oy + r[2] * dh) + m, Math.min(H, oy + r[3] * dh) - m, H);
   v.style.transform = `translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) scale(${s.toFixed(3)})`;
 }
-/* os clipes moram no próprio site (media/hero/v2/, 3,3 MB no total); ND_HERO_MEDIA_V2 troca o endereço se um dia for preciso */
+/* quadros e clipes moram no próprio site; ND_HERO_MEDIA_V3 e ND_HERO_MEDIA_V2 trocam o endereço se um dia for preciso */
+function hvQuadros(){ return window.ND_HERO_MEDIA_V3 || 'media/hero/v3/'; }
 function hvBase(){ return window.ND_HERO_MEDIA_V2 || 'media/hero/v2/'; }
 let hvParar = null;
 function heroInit(){
   hvParar?.(); hvParar = null;
   const sec = document.getElementById('hero'); if (!sec) return;
   const vs = [...sec.querySelectorAll('.hv-v')];
+  const tx = v => v.querySelector('.hv-tx'), im = v => v.querySelector('.hv-q');
   const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const ext = vs[0].canPlayType('video/webm; codecs="vp9"') ? '.webm' : '.mp4';
+  const ext = tx(vs[0]).canPlayType('video/webm; codecs="vp9"') ? '.webm' : '.mp4';
   const n = HV_CLIPES.length, pedeClipe = HV_CLIPES.indexOf(new URLSearchParams(location.search).get('clipe'));
   const ini = pedeClipe >= 0 ? pedeClipe : Math.floor(Math.random() * n);   // ?clipe=05 fixa o primeiro
-  let i = 0, ativo = 0, visivel = true, trocando = false, vivo = true;
+  let i = 0, ativo = 0, visivel = true, trocando = false, vivo = true, rel = null;
   const id = k => HV_CLIPES[(ini + k) % n];
-  const carregar = (v, k) => { v.poster = 'hero/posters/' + id(k) + '.webp'; v.dataset.k = k; v.dataset.id = id(k);
-    hvEnquadra(v); v.src = hvBase() + id(k) + ext; v.preload = 'auto'; };
-  function tocar(){ const v = vs[ativo]; if (rm || !visivel) v.pause(); else v.play().catch(() => {}); }
+  const carregar = (v, k) => {
+    const c = id(k), f = HV_FOCO[c], q = im(v), t = tx(v), b = hvQuadros();
+    v.dataset.k = k; v.dataset.id = c;
+    v.style.setProperty('--mk', f.m); v.style.setProperty('--fx', f.p[0] * 100 + '%'); v.style.setProperty('--fy', f.p[1] * 100 + '%');
+    q.srcset = `${b}${c}-m.webp 1280w, ${b}${c}.webp 2560w`; q.sizes = '100vw'; q.src = `${b}${c}.webp`;
+    q.decode?.().catch(() => {});
+    if (HV_SEM_CLIPE.includes(c)){ t.removeAttribute('src'); t.load(); t.hidden = true; }
+    else { t.hidden = false; t.loop = true; t.src = hvBase() + c + ext; t.preload = 'auto'; }
+    hvEnquadra(v);
+  };
+  function tocar(){
+    vs.forEach((v, k) => { const t = tx(v); if (!t.getAttribute('src')) return;
+      if (rm || !visivel || k !== ativo) t.pause(); else t.play().catch(() => {}); });
+    sec.classList.toggle('hv-pausa', !visivel); agenda();
+  }
+  function agenda(){ clearTimeout(rel); rel = null; if (!rm && visivel && vivo) rel = setTimeout(troca, 7500); }
   function troca(){
     if (trocando || !vivo || rm) return; trocando = true;
     const a = vs[ativo], b = vs[1 - ativo];
     i++; if (+b.dataset.k !== i) carregar(b, i);
-    b.currentTime = 0; b.classList.add('on'); a.classList.remove('on'); ativo = 1 - ativo; tocar();
-    setTimeout(() => { if (!vivo) return; a.pause(); carregar(a, i + 1); trocando = false; }, 1300);
+    const t = tx(b); if (t.getAttribute('src')) t.currentTime = 0;
+    b.classList.add('on'); a.classList.remove('on'); ativo = 1 - ativo; tocar();
+    setTimeout(() => { if (!vivo) return; tx(a).pause(); carregar(a, i + 1); trocando = false; }, 1300);
   }
-  vs.forEach(v => {
-    v.addEventListener('loadedmetadata', () => hvEnquadra(v));
-    v.addEventListener('timeupdate', () => { if (v === vs[ativo] && v.duration && v.currentTime > v.duration - 1.2) troca(); });
-    v.addEventListener('ended', () => { if (v === vs[ativo]) troca(); });
-  });
-  carregar(vs[0], 0); vs[0].classList.add('on');
-  vs[0].addEventListener('playing', () => { if (vs[1].dataset.k === undefined) carregar(vs[1], 1); }, { once: true });
+  carregar(vs[0], 0); vs[0].classList.add('on'); im(vs[0]).fetchPriority = 'high';
+  const pronto = () => { if (vs[1].dataset.k === undefined) carregar(vs[1], 1); };
+  if (im(vs[0]).complete && im(vs[0]).naturalWidth) pronto(); else im(vs[0]).addEventListener('load', pronto, { once: true });
   const io = new IntersectionObserver(([en]) => { visivel = en.isIntersecting && !document.hidden; tocar(); });
   io.observe(sec);
   const vis = () => { visivel = !document.hidden; tocar(); };
   const rs = () => vs.forEach(hvEnquadra);
   document.addEventListener('visibilitychange', vis); addEventListener('resize', rs);
   tocar();
-  hvParar = () => { vivo = false; io.disconnect(); document.removeEventListener('visibilitychange', vis); removeEventListener('resize', rs);
-    vs.forEach(v => { v.pause(); v.removeAttribute('src'); v.load(); }); };
+  hvParar = () => { vivo = false; clearTimeout(rel); io.disconnect(); document.removeEventListener('visibilitychange', vis); removeEventListener('resize', rs);
+    vs.forEach(v => { const t = tx(v); t.pause(); t.removeAttribute('src'); t.load(); }); };
 }
 
 /* ---------------- ND-01: o dispositivo que abre na diagonal ----------------
