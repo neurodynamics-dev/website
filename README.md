@@ -157,12 +157,19 @@ efeito. A tomografia (9A, 9B) e as células (13) passam sempre juntas.
 | `hero/posters/` | Primeiro quadro de cada clipe, 480×270. O primeiro desenho já sai com o efeito |
 | `scripts/hero-midia.sh` | Gera vídeos e pôsteres a partir dos masters |
 
-**Os vídeos ficam fora do git.** Vão para o R2, em
-`https://media.neurodynamics.dev/hero/v1/<id>.mp4` e `<id>.webm` (H.264 para
-Safari, Chrome e Edge; VP9 para os navegadores sem H.264). O bucket precisa
-responder com `Access-Control-Allow-Origin: https://neurodynamics.dev`, porque o
-WebGL só lê vídeo de outra origem com CORS. Enquanto o R2 não tiver os
-arquivos, o hero usa os pôsteres com um zoom lento, sem quebrar.
+**Hero da home (dez. 2026): vídeo em laço, sem WebGL.** A home não carrega mais
+`hero/hero.js`: dois `<video>` se revezam (como um gif, mas 50 a 80 vezes mais leve:
+um clipe de 8 s tem 17 MB em GIF, 1,4 MB em WebP animado e 120 a 350 KB em
+VP9/H.264). Os clipes ficam no próprio repositório, em `media/hero/v2/<id>.webm`
+e `.mp4` (960 px, sem áudio, 3,3 MB os 14 arquivos; ids em `HV_CLIPES`, no
+`index.html`), e o GitHub Pages serve junto com o site. Sem eles, fica o pôster de
+`hero/posters/`. Um filtro só (vidro jateado fino: luz baixa e 2,5 px de desfoque);
+cada clipe é ampliado e deslocado em JS (`HV_FOCO`) para o assunto cair no mesmo
+ponto e a borda do quadro nunca aparecer. `?clipe=05` fixa o primeiro clipe. O login
+do SOMA usa o 05 daqui, por `https://neurodynamics.dev/media/hero/v2/`.
+
+Só a pasta `media/hero/v2/` entra no git; o resto de `media/` (masters e a v1 do
+hero em WebGL) continua ignorado. Clipe novo: mantenha perto de 300 KB.
 
 Testar local: rode `scripts/hero-midia.sh <pasta-dos-masters>`, sirva a raiz
 (`python3 -m http.server`) e abra `http://localhost:8000/`. Em localhost os
