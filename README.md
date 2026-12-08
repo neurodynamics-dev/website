@@ -2,7 +2,7 @@
 
 Site principal da NeuroDynamics em **três idiomas** (inglês, português e
 francês, com seletor no cabeçalho): home, **Quem somos**, **Projetos** (com
-uma página para cada projeto) e **Contato**. Apresenta a equipe como uma **organização sem fins lucrativos**
+uma página para cada projeto) e **Contato**. Apresenta a equipe como uma **equipe universitária de pesquisa e desenvolvimento**
 de pesquisa e desenvolvimento em health-tech, nascida na Escola de Engenharia
 da UFMG e sediada no LABBIO. Arquivo único (`index.html`), no mesmo padrão dos
 demais apps do SOMA, com a base visual do site do processo seletivo (paleta,
@@ -157,24 +157,32 @@ efeito. A tomografia (9A, 9B) e as células (13) passam sempre juntas.
 | `hero/posters/` | Primeiro quadro de cada clipe, 480×270. O primeiro desenho já sai com o efeito |
 | `scripts/hero-midia.sh` | Gera vídeos e pôsteres a partir dos masters |
 
-**Hero da home (dez. 2026): vídeo em laço, sem WebGL.** A home não carrega mais
-`hero/hero.js`: dois `<video>` se revezam (como um gif, mas 50 a 80 vezes mais leve:
-um clipe de 8 s tem 17 MB em GIF, 1,4 MB em WebP animado e 120 a 350 KB em
-VP9/H.264). Os clipes ficam no próprio repositório, em `media/hero/v2/<id>.webm`
-e `.mp4` (960 px, sem áudio, 3,3 MB os 14 arquivos; ids em `HV_CLIPES`, no
-`index.html`), e o GitHub Pages serve junto com o site. Sem eles, fica o pôster de
-`hero/posters/`. Um filtro só (vidro jateado fino: luz baixa e 2,5 px de desfoque);
-cada clipe é ampliado e deslocado em JS (`HV_FOCO`) para o assunto cair no mesmo
-ponto e a borda do quadro nunca aparecer. `?clipe=05` fixa o primeiro clipe. O login
-do SOMA usa o 05 daqui, por `https://neurodynamics.dev/media/hero/v2/`.
+**Hero da home (dez. 2026): quadros em 2K, sem WebGL.** A home não carrega mais
+`hero/hero.js`. Cada cena é um quadro nítido de 2560 px (`media/hero/v3/<id>.webp`,
+mais `<id>-m.webp` de 1280 px para telas pequenas, 3.2 MB os 12 arquivos) que se
+aproxima devagar a partir do assunto (só escala, então a borda nunca aparece). Os
+clipes de 854 px, a origem da baixa qualidade, ficam atrás só como textura: muito
+desfocados e escuros (`.hv-tx`), em `media/hero/v2/<id>.webm` e `.mp4` (960 px, sem
+áudio). A esquerda escura do quadro se dissolve nessa textura (`m` em `HV_FOCO`). A
+cena 10 (microscópio, com o rosto de um membro da equipe) está fora do hero até o uso ser autorizado; para voltar, recolocar `10` em `HV_CLIPES` e `HV_FOCO`, e `10.webp` e `10-m.webp` em `media/hero/v3/` (estão no histórico do git). As cenas 13 (células), 09b (TC), 04b (prótese e braço)
+e 07 (respiração) não têm quadro em 2K: usam só o clipe, com um desfoque forte já gravado no
+arquivo (`media/hero/v2/<id>`, 768 px, 45 a 100 KB), então não há filtro em tempo real. No
+celular o clipe de textura atrás dos quadros não carrega (desfoque sobre vídeo pesa lá), e
+sem movimento ou com economia de dados só entram as cenas com quadro. ND-01: cada camada tem
+o tamanho da própria imagem (eram 11 camadas de 1280x2480 px), e o filtro do grupo só existe no desktop. Os quadros foram refeitos a partir do
+primeiro quadro de cada clipe e depois passaram por um acabamento fotográfico (textura de
+pele e tecido, micro contraste, halação, aberração cromática e grão de filme) para não
+parecerem lisos demais; refaça do mesmo jeito se uma cena entrar (referência
+de imagem, 2K, mesma composição). A cena troca a cada 7,5 s, e com movimento
+reduzido fica parada no primeiro quadro. O enquadramento (escala e deslocamento em
+JS, `HV_FOCO`) leva o assunto ao mesmo ponto em todas as cenas. `?clipe=05` fixa a
+primeira. O login do SOMA usa o 05 daqui, por `https://neurodynamics.dev/media/hero/v2/`.
 
-Só a pasta `media/hero/v2/` entra no git; o resto de `media/` (masters e a v1 do
-hero em WebGL) continua ignorado. Clipe novo: mantenha perto de 300 KB.
+Só as pastas `media/hero/v2/` e `media/hero/v3/` entram no git; o resto de `media/`
+(masters e a v1 do hero em WebGL) continua ignorado.
 
 Testar local: rode `scripts/hero-midia.sh <pasta-dos-masters>`, sirva a raiz
-(`python3 -m http.server`) e abra `http://localhost:8000/`. Em localhost os
-vídeos saem de `media/hero/` (ignorada pelo git); em outro endereço, use
-`?midia=local`. `?hero=06,09b` força uma sequência para revisar clipes.
+(`python3 -m http.server`) e abra `http://localhost:8000/`. `?hero=06,09b` força uma sequência para revisar clipes.
 
 Desempenho: o efeito roda em três passadas (o fundo difuso numa textura de um terço
 da resolução, uma conta por célula da grade, e por pixel só a montagem), com teto de

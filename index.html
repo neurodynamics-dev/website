@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta id="meta-desc" name="description" content="NeuroDynamics is a nonprofit health-tech research and development initiative at the School of Engineering of the Federal University of Minas Gerais (UFMG). Software, firmware, embedded systems and AI in service of human health.">
+<meta id="meta-desc" name="description" content="NeuroDynamics is a health-technology research and development team at the School of Engineering of the Federal University of Minas Gerais (UFMG). Software, firmware, embedded systems and AI built with partners, in service of human health.">
 <meta name="theme-color" content="#050807"> <!-- auditar: ok, theme-color exige valor literal -->
-<title>NeuroDynamics | Nonprofit Health-Tech R&D</title>
+<title>NeuroDynamics | Health-Tech R&D at UFMG</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -201,7 +201,7 @@ a.chan:hover{border-color:var(--line2);transform:translateY(-3px)}
   text-transform:uppercase;color:var(--dim)}
 a.chan:hover .go{color:var(--syn)}
 
-/* ============ NONPROFIT LEDGER (about page) ============ */
+/* ============ LEDGER (about page) ============ */
 .ledger{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);
   border-radius:var(--r);overflow:hidden;background:var(--card)}
 @media (max-width:820px){.ledger{grid-template-columns:1fr}}
@@ -301,7 +301,7 @@ a.chan:hover .go{color:var(--syn)}
   background:linear-gradient(180deg,rgba(var(--tom),.06),rgba(var(--tom),.018));
   -webkit-backdrop-filter:var(--blur-glass);backdrop-filter:var(--blur-glass);
   box-shadow:inset 0 1px 0 rgba(var(--ink-rgb),.06)}
-.luz{position:absolute;z-index:-1;border-radius:50%;pointer-events:none;filter:blur(90px);opacity:.38;
+.luz{position:absolute;z-index:-1;border-radius:50%;pointer-events:none;opacity:.38;
   background:radial-gradient(circle,var(--axon) 0%,transparent 68%)}
 .luz.c{background:radial-gradient(circle,var(--cortex-medium) 0%,transparent 66%);opacity:.08}
 .st{font-family:var(--fd);font-weight:600;font-size:10px;letter-spacing:var(--tr-label);text-transform:uppercase;
@@ -431,7 +431,7 @@ a.chan:hover .go{color:var(--syn)}
 .band.fam::before{content:'';position:absolute;inset:0;
   background-image:linear-gradient(rgba(var(--tom),.035) 1px,transparent 1px),linear-gradient(90deg,rgba(var(--tom),.035) 1px,transparent 1px);
   background-size:28px 28px;-webkit-mask-image:linear-gradient(90deg,transparent 35%,black);mask-image:linear-gradient(90deg,transparent 35%,black)}
-.band.fam::after{right:-12%;top:auto;bottom:-60%;width:70%;height:auto;aspect-ratio:1;filter:blur(40px);
+.band.fam::after{right:-12%;top:auto;bottom:-60%;width:70%;height:auto;aspect-ratio:1;
   background:radial-gradient(circle,color-mix(in srgb,var(--fam-primary) 38%,transparent),transparent 68%)}
 .band.fam > *{position:relative;z-index:1}
 .band.fam p{color:var(--muted);max-width:480px;line-height:1.5}
@@ -467,7 +467,7 @@ a.chan:hover .go{color:var(--syn)}
   border-radius:24px;padding:clamp(38px,6vw,68px);position:relative;overflow:hidden;
   border:1px solid rgba(206,220,0,.18)}
 .band::after{content:'';position:absolute;right:-90px;top:-90px;width:330px;height:330px;border-radius:50%;
-  background:radial-gradient(circle,rgba(206,220,0,.22),transparent 70%);filter:blur(34px)}
+  background:radial-gradient(circle,rgba(206,220,0,.22),transparent 70%)}
 .band .eyebrow{color:rgba(245,245,247,.6)}
 .band h2{font-size:clamp(28px,4.6vw,50px);font-weight:600;line-height:1.05;max-width:620px;margin:14px 0 14px}
 .band p{color:rgba(245,245,247,.78);max-width:520px;margin-bottom:30px;font-size:15px}
@@ -541,12 +541,25 @@ a.reacao:hover{border-color:var(--dim);color:var(--ink)}
 .nl .ok{color:var(--ink);font-size:15px;border-left:2px solid var(--syn);padding:6px 0 6px 18px}
 .nl-conf{max-width:640px}
 .nl-conf p{font-size:17px;margin-bottom:22px}
-.home-news{display:grid;grid-template-columns:1fr;gap:12px}
-@media (min-width:900px){.home-news{grid-template-columns:repeat(3,1fr)}}
-.home-news a{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:20px 20px 22px;
-  display:flex;flex-direction:column;gap:10px;min-width:0}
-.home-news a:hover{border-color:var(--line2)}
-.home-news h3{font-size:17px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+.hn-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:26px}
+.hn-cab .hn-tit{margin:0}
+.hn-grade{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.hn-grade:not(.so){grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.hn-grade a{display:flex;flex-direction:column;gap:14px;min-width:0;border:1px solid var(--line);border-radius:var(--r);
+  background:var(--card);padding:clamp(22px,2.6vw,32px);transition:border-color .2s}
+.hn-grade a:hover{border-color:var(--line2)}
+.hn-main{display:grid!important;grid-template-columns:minmax(0,1fr);gap:28px;padding:clamp(26px,3.6vw,46px)!important;box-shadow:inset 3px 0 0 var(--syn)}
+.hn-main.com-img{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
+.hn-main img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:calc(var(--r) - 6px);display:block}
+.hn-txt{display:flex;flex-direction:column;gap:16px;min-width:0}
+.hn-main h3{font-family:var(--fd);font-size:clamp(25px,3.2vw,42px);font-weight:600;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;overflow-wrap:anywhere}
+.hn-main p{font-size:clamp(15.5px,1.4vw,17.5px);line-height:1.55;color:var(--muted);max-width:60ch}
+.hn-main .ar{display:inline-flex;align-self:flex-start;width:22px;height:22px;margin-top:4px;color:var(--ink)}
+.hn-main .ar svg{width:100%;height:100%}
+.hn-lado{display:flex;flex-direction:column;gap:14px}
+.hn-lado a{flex:1}
+.hn-lado h3{font-size:19px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+@media (max-width:760px){.hn-main.com-img{grid-template-columns:minmax(0,1fr)}.hn-cab{align-items:center}}
 
 /* ---- marca de projeto, galeria de conceitos, imprensa em destaque, parceiros no índice ---- */
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -569,6 +582,7 @@ a.reacao:hover{border-color:var(--dim);color:var(--ink)}
 @media (hover:none){.gal figcaption{opacity:1;transform:none}}
 @media (max-width:860px){.galeria{grid-template-columns:repeat(2,1fr);grid-auto-rows:42vw}.gal{grid-column:span 1!important;grid-row:span 1}.gw8,.gw6{grid-column:span 2!important}}
 .press-sec.destaque .press{max-width:none}
+#press-slot>.press-sec{max-width:var(--max);margin-inline:auto;padding:clamp(90px,13vh,160px) 26px 0}
 .press-sec.destaque .sec-head h2{font-size:clamp(34px,5.4vw,72px);letter-spacing:-.035em;line-height:1}
 .parc-sec{padding-top:0}
 
@@ -591,15 +605,25 @@ main:has(>.home){max-width:none;padding:0}
   background:var(--bg); color:var(--ink)}
 .home :focus-visible{outline:2px solid var(--foco,var(--syn));outline-offset:3px;transition:none}
 
-/* ---- hero: o vídeo em laço, sem efeito, só fundo ---- */
+/* ---- hero: quadros nítidos em 2K com movimento lento; o clipe fica atrás, só como textura ---- */
 #hero.hv{min-height:max(620px,100svh);display:flex;flex-direction:column;justify-content:flex-end;
   padding:140px var(--gut) clamp(56px,10vh,110px);position:relative;isolation:isolate}
 .hv-fundo{position:absolute;inset:0;z-index:-1;overflow:hidden;background:var(--void)}
-.hv-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;opacity:0;
-  transform-origin:50% 50%;transition:opacity 1.2s var(--ease);filter:blur(2.5px) brightness(.72)}
+.hv-v{position:absolute;inset:0;opacity:0;transform-origin:50% 50%;transition:opacity 1.2s var(--ease)}
 .hv-v.on{opacity:1}
-/* vidro jateado fino: luz baixa, um véu leve e o desfoque mínimo; a cor dos clipes fica como está.
-   O enquadramento de cada clipe (escala e deslocamento, em JS) mantém a borda do quadro sempre fora da tela. */
+/* o clipe de 854 px vira luz em movimento: muito desfocado e escuro, atrás do quadro */
+.hv-tx{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.14);
+  filter:blur(16px) brightness(.55) saturate(1.2)}
+/* o quadro nítido: só escala, a partir do assunto, então a borda nunca aparece; a esquerda escura se dissolve na textura */
+.hv-q{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.82;
+  transform-origin:var(--fx,70%) var(--fy,42%);animation:hv-mov 20s ease-in-out infinite alternate;
+  }
+@media (min-width:721px) and (hover:hover){
+  .hv-q{-webkit-mask-image:linear-gradient(90deg,transparent calc(var(--mk,.18)*50%),#000 calc(var(--mk,.18)*100%));
+    mask-image:linear-gradient(90deg,transparent calc(var(--mk,.18)*50%),#000 calc(var(--mk,.18)*100%))}}
+@keyframes hv-mov{from{transform:scale(1)}to{transform:scale(1.07)}}
+.hv-v.solo .hv-tx{filter:none;transform:none}   /* o desfoque desses clipes já está gravado no arquivo */
+.hv-v:not(.on) .hv-q,#hero.hv-pausa .hv-q{animation-play-state:paused}
 .hv-fundo::after{content:'';position:absolute;inset:0;pointer-events:none;
   background:radial-gradient(120% 100% at 72% 42%,transparent 35%,var(--void) 92%),
   linear-gradient(0deg,var(--void) 2%,transparent 55%),linear-gradient(90deg,var(--veu-6),transparent 65%),var(--vidro-veu)}
@@ -616,10 +640,10 @@ main:has(>.home){max-width:none;padding:0}
 /* ---- ND-01: abre na diagonal, ao fundo, à direita; o texto conta o que a equipe faz ---- */
 .nd01{position:relative;height:520vh;margin:0 0 clamp(90px,12vh,150px)}
 .nd01-palco{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
-.nd01-cena{position:absolute;left:0;top:0;width:1280px;height:2480px;transform-origin:0 0;will-change:transform;
-  opacity:.8;filter:brightness(.85) saturate(.85)}
-.nd01-cam{position:absolute;left:0;top:0;width:1280px;height:2480px;will-change:transform,opacity;pointer-events:none}
-.nd01-cam img{position:absolute;display:block}
+.nd01-cena{position:absolute;left:0;top:0;width:1280px;height:2480px;transform-origin:0 0;will-change:transform;opacity:.34}
+@media (min-width:861px){.nd01-cena{opacity:.8;filter:brightness(.85) saturate(.85)}}   /* o filtro do grupo inteiro só no desktop: no celular pesa */
+.nd01-cam{position:absolute;will-change:transform,opacity;pointer-events:none}   /* left/top/width/height de cada camada vêm do JS: só o tamanho da imagem */
+.nd01-cam img{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
 .nd01-cam.luz img{mix-blend-mode:screen}
 .nd01-led{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--led);
   box-shadow:0 0 6px 2px var(--led-brilho),0 0 22px 6px var(--led-halo)}
@@ -638,7 +662,6 @@ main:has(>.home){max-width:none;padding:0}
 .nd01-nota{font-size:13px;color:var(--dim)}
 @media (max-width:860px){
   .nd01{height:440vh}
-  .nd01-cena{opacity:.4}
   .nd01-palco::after{background:linear-gradient(0deg,var(--void) 30%,var(--veu-3) 60%,transparent)}
   .nd01-txt{left:18px;right:18px;width:auto;top:auto;bottom:8vh;justify-content:flex-end;gap:22px}
 }
@@ -667,7 +690,7 @@ main:has(>.home){max-width:none;padding:0}
 .hp-lista span{color:var(--muted);font-size:15px}
 .hp-lista small{font-size:13px;color:var(--dim)}
 .hp-todos{margin-top:28px}
-@media (max-width:760px){.hp-lista a{grid-template-columns:40px minmax(0,1fr);gap:4px 16px}.hp-lista span{grid-column:2}.hp-lista small{display:none}}
+@media (max-width:760px){.hp-lista a{grid-template-columns:44px minmax(0,1fr);gap:2px 16px;align-items:start}.hp-lista .ic{grid-column:1;grid-row:1/3}.hp-lista b{grid-column:2;grid-row:1;align-self:end}.hp-lista a>span:not(.ic){grid-column:2;grid-row:2;font-size:14.5px}.hp-lista small{display:none}}
 
 /* ---- placa: dois recortes do dispositivo, grandes ---- */
 .placa{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px;align-items:end}
@@ -689,11 +712,12 @@ main:has(>.home){max-width:none;padding:0}
 .hn-tit{font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.02em;margin-bottom:28px}
 .fecho-box h2{font-size:clamp(32px,4vw,54px);font-weight:600;letter-spacing:-.03em;line-height:1.04;margin-bottom:26px;text-wrap:balance}
 .fecho-box .btn.solid{background:var(--sulco-medium);color:var(--pia-light)}
-@media (max-width:760px){.fecho{align-items:flex-end;padding-bottom:40px}.fecho-in{align-self:auto;padding-top:0}.fecho-box{max-width:none}.fecho-foto img{object-position:10% 30%}
+@media (max-width:760px){.fecho{align-items:flex-end;padding-bottom:40px}.fecho-in{align-self:auto;padding-top:0}.fecho-box{max-width:none}.fecho-foto img{object-position:60% 50%}
   .fecho-foto::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,var(--claro-veu) 30%,transparent 70%)}}
 
 @media (prefers-reduced-motion:reduce){
   .hv-v,.nd01-passo,.nd01-trilho{transition:none}
+  .hv-q{animation:none}.hv-tx{display:none}
   .hero-txt>*{animation:none}
 }
 
@@ -734,6 +758,13 @@ section{margin-bottom:clamp(110px,16vh,190px)}
 /* a foto da página, de borda a borda */
 .pg-foto{margin:0 0 clamp(110px,16vh,190px);height:clamp(380px,72svh,760px);overflow:hidden;background:var(--void)}
 .pg-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.pg-trio,.pg-duo{display:grid;gap:14px;margin-bottom:clamp(90px,13vh,160px)}
+.pg-trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pg-duo{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pg-trio figure,.pg-duo figure{margin:0;overflow:hidden;border-radius:var(--r);background:var(--painel);aspect-ratio:4/5}
+.pg-duo figure{aspect-ratio:4/3}
+.pg-trio img,.pg-duo img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:760px){.pg-trio{grid-template-columns:repeat(2,minmax(0,1fr))}.pg-trio figure:first-child{grid-column:1/-1;aspect-ratio:4/3}.pg-trio figure{aspect-ratio:3/4}.pg-duo{grid-template-columns:minmax(0,1fr)}}
 .claro-foto{background:var(--pia-light)}
 .claro-foto img{object-position:50% 35%}
 /* o fecho claro dos projetos: a órtese e o convite */
@@ -918,24 +949,24 @@ const L = {
 
 /* ---------------------------------------------------------- EN */
 en:{ label:'EN', htmlLang:'en',
-  titles:{ home:'NeuroDynamics | Nonprofit Health-Tech R&D',
+  titles:{ home:'NeuroDynamics | Health-Tech R&D at UFMG',
            about:'Who we are | NeuroDynamics',
            projects:'Projects | NeuroDynamics',
            contact:'Contact | NeuroDynamics' },
-  desc:'NeuroDynamics is a nonprofit health-tech research and development initiative at the School of Engineering of the Federal University of Minas Gerais (UFMG). Software, firmware, embedded systems and AI in service of human health.',
+  desc:'NeuroDynamics is a health-technology research and development team at the School of Engineering of the Federal University of Minas Gerais (UFMG). Software, firmware, embedded systems and AI built with partners, in service of human health.',
   nums:['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'],
   nav:{ home:'Home', about:'Who we are', projects:'Projects', contact:'Contact' },
   cta:'Get in Touch',
   menu:{ place:'School of Engineering, UFMG', city:'Belo Horizonte, Brazil' },
-  ft:{ desc:'A nonprofit health-tech research and development initiative at the School of Engineering of the Federal University of Minas Gerais, based at LABBIO, the university\'s Bioengineering Laboratory.',
+  ft:{ desc:'A health-technology research and development team at the School of Engineering of the Federal University of Minas Gerais, based at LABBIO, the university\'s Bioengineering Laboratory.',
        nav:'Navigate', reach:'Reach us', join:'Join the team ↗',
-       rights:'© {y} NeuroDynamics, Nonprofit initiative' },
+       rights:'© {y} NeuroDynamics, R&D for health technology' },
   ui:{ copied:'E-mail address copied.', fig:'imagery in production', view:'View project',
        all:'All projects', allMobile:'See all {n} projects', escolher:'Choose a project' },
   home:{
-    eyebrow:'Nonprofit health-tech R&D initiative',
+    eyebrow:'Health-tech R&D at UFMG',
     h1:'Intelligent systems for human health.',
-    sub:'A nonprofit R&D initiative at the School of Engineering of UFMG, building software, firmware and devices for health.',
+    sub:'An R&D team at the School of Engineering of UFMG, building software, firmware and devices for health, with partners.',
     b1:'Explore the work', b2:'Who we are',
     reel:{ label:'Hero reel', pause:'Pause motion', play:'Play motion', end:'NeuroDynamics',
       gaze:['TV','Lights','Air','Fan'], gazeVal:['On','70%','22°','Speed 2'], gazeSent:'Sent by gaze',
@@ -944,14 +975,14 @@ en:{ label:'EN', htmlLang:'en',
         surgery:'Surgical systems', imaging:'Medical imaging', ct:'Tomography', lab:'Laboratory research',
         fill:'Lab automation', cells:'Cell imaging' } },
     meta:[['Based at','LABBIO, UFMG'],['Belo Horizonte','19°52′S 43°58′W'],
-          ['Field','Health technology'],['Structure','Nonprofit initiative']],
-    plate:{ h:'Designed down to the seam.', p:'ND-01 design concept.', a1:'Corner of the ND-01 with its light ring', a2:'Magnetic connector of the ND-01' },
+          ['Field','Health technology'],['Structure','University R&D partner']],
+    plate:{ h:'Every detail, from the light ring to the connector.', p:'ND-01 design concept.', a1:'Corner of the ND-01 with its light ring', a2:'Magnetic connector of the ND-01' },
     dev:{ lb:'ND-01 concept', h2:'Every layer, designed.', nota:'A design concept, not a product.',
       fases:[['Closed','A single line of light marks the seam.'],['Opening','Every part moves on its own.'],['Ten layers','From the shell to the electrodes.'],['The board','Where the firmware runs.']],
       partes:['Top shell, button and LEDs','Synapse light guide','Circuit board','Pouch battery','Inner chassis','Wireless charging coil','Bottom housing','Conductive layer','Hydrogel electrodes','Peel-off films'] },
     s1:{ lb:'Purpose',
       big:'We shorten the distance between engineering research and the people it serves.',
-      after:'Nonprofit. What we raise goes back into the work.' },
+      after:'Research and development, with partners. What comes in goes back into the work.' },
     s2:{ lb:'What we build', h2:'Engineering, end to end.',
       sub:'From first sketch to tested prototype, one team carries the idea through every layer of the stack.',
       rows:[
@@ -969,7 +1000,7 @@ en:{ label:'EN', htmlLang:'en',
   },
   about:{
     eyebrow:'Who we are', h1:'Built like a startup.<br>Grounded in research.',
-    lead:'NeuroDynamics is a nonprofit research and development initiative in health technology, formed by engineering students at the School of Engineering of the Federal University of Minas Gerais (UFMG) and based at LABBIO, the university\'s Bioengineering Laboratory.',
+    lead:'A research and development team in health technology, formed by engineering students at UFMG and based at LABBIO, the university\'s Bioengineering Laboratory. We build with partners, from first prototype to validation.',
     s1:{ lb:'Why we do it',
       big:'Technology only matters when it reaches people. Our purpose is to push development forward, <b>of devices, of systems, and of the engineers who build them</b>, so that better tools reach the people who need them, sooner.',
       after:'That is the test every project has to pass. Not novelty for its own sake; usefulness, held to an engineering standard.' },
@@ -979,10 +1010,10 @@ en:{ label:'EN', htmlLang:'en',
         ['Research, translated','We work side by side with the university\'s academic research, turning scientific knowledge into working prototypes and measurable results.'],
         ['Run by its members','We are organized in departments and project teams, with clear processes for management, evaluation and individual growth. The initiative is led by the people who build it.'],
         ['A professional rhythm','General meetings, agreed deliverables, periodic reviews, and room to grow, make mistakes and learn. The pace of a company, inside a university.']] },
-    funding:{ lb:'How we are funded', h2:'A nonprofit, by design.',
+    funding:{ lb:'How we work', h2:'A university team, by design.',
       ledger:[
-        ['Structure','Nonprofit <em>initiative</em>','No shareholders, no owners, no profit to distribute. We are a university initiative, and we intend to stay one.'],
-        ['Where it goes','Back into <em>the work</em>','Grants, partnerships and development engagements fund research, equipment, prototypes and the training of our members.'],
+        ['Structure','University <em>R&D team</em>','Part of the School of Engineering at UFMG, we take on research and development with partners and keep the discipline of a startup.'],
+        ['Where it goes','Back into <em>the work</em>','Grants, partnerships and engagements with partners fund research, equipment, prototypes and the training of our members.'],
         ['What we measure','Reach, not <em>revenue</em>','Success is a device that works in the field and a person who learned to build it. That is the ledger we keep.']] },
     press:{ lb:'In the press', h2:'Seen from the outside.',
       sub:'Television and press coverage of the initiative and the work coming out of the laboratory.',
@@ -992,8 +1023,8 @@ en:{ label:'EN', htmlLang:'en',
     ai:{ lb:'Intelligence, applied', h2:'AI, held to a clinical standard.',
       p1:'Artificial intelligence runs through much of our work in health, in how our devices listen, how our software reasons, and how signal becomes insight.',
       p2:'We won\'t enumerate the ways here; part of it is still in the lab. The principle, though, is constant: AI in service of care, never the other way around, and always accountable to the people behind the data.' },
-    beyond:{ lb:'Beyond our own projects', h2:'Occasionally, we build for others.',
-      sub:'Most of what we make is ours. Now and then, we take on development work for partners in software, firmware and embedded systems, when the problem is worth solving and the fit is right. Every engagement funds the research. If that sounds like your problem, we should talk.',
+    beyond:{ lb:'With partners', h2:'We also build for others.',
+      sub:'Alongside our own projects, we take on research and development for partners in software, firmware and embedded systems. If that sounds like your problem, we should talk.',
       chans:[
         ['E-mail', null, 'Partnerships, collaboration and development engagements.', 'Write to us', 'mail'],
         ['Where we are','School of Engineering, UFMG','LABBIO, Bioengineering Laboratory. Campus Pampulha, Belo Horizonte, Brazil.', null, null],
@@ -1035,12 +1066,12 @@ en:{ label:'EN', htmlLang:'en',
     reasons:[
       ['Research collaboration','Universities, laboratories and research groups working on problems adjacent to ours.'],
       ['Institutions & partnerships','Hospitals, clinics and organizations interested in what we are building, or in building together.'],
-      ['Development services','Select engagements in software, firmware and embedded systems. As a nonprofit, what we charge funds the research.'],
+      ['Research and development','Engagements in software, firmware and embedded systems, scoped with each partner and carried from prototype to validation.'],
       ['Supporting the work','Grants, donations of equipment and sponsorship of specific projects. Every contribution goes into the lab.'],
       ['Joining the team','We select new members once a year, among UFMG students. Start at <a href="https://selecao.neurodynamics.dev" target="_blank" rel="noopener" style="color:var(--ink);border-bottom:1px solid var(--line2)">selecao.neurodynamics.dev</a>.']],
     chans:[
       ['Where we are','School of Engineering, UFMG','LABBIO, Bioengineering Laboratory. Campus Pampulha, Belo Horizonte, Brazil.'],
-      ['What we are','Nonprofit initiative','A health-tech research and development initiative: student-led, university-grounded, run with the discipline of a startup.'],
+      ['What we are','University R&D team','A health-tech research and development team: student-led, university-grounded, run with the discipline of a startup.'],
       ['Response','Within a few days','We are engineers first, expect a considered reply rather than an instant one.']]
   },
   status:{}, tags:{}
@@ -1048,25 +1079,25 @@ en:{ label:'EN', htmlLang:'en',
 
 /* ---------------------------------------------------------- PT */
 pt:{ label:'PT', htmlLang:'pt-BR',
-  titles:{ home:'NeuroDynamics | P&D em saúde, sem fins lucrativos',
+  titles:{ home:'NeuroDynamics | P&D em saúde na UFMG',
            about:'Quem somos | NeuroDynamics',
            projects:'Projetos | NeuroDynamics',
            contact:'Contato | NeuroDynamics' },
-  desc:'A NeuroDynamics é uma iniciativa sem fins lucrativos de pesquisa e desenvolvimento em tecnologia para a saúde, na Escola de Engenharia da Universidade Federal de Minas Gerais (UFMG). Software, firmware, sistemas embarcados e IA a serviço da saúde humana.',
+  desc:'A NeuroDynamics é uma equipe de pesquisa e desenvolvimento em tecnologia para a saúde, na Escola de Engenharia da Universidade Federal de Minas Gerais (UFMG). Software, firmware, sistemas embarcados e IA, construídos com parceiros, a serviço da saúde humana.',
   nums:['zero','uma','duas','três','quatro','cinco','seis','sete','oito','nove','dez','onze','doze'],
   numsM:['zero','um','dois','três','quatro','cinco','seis','sete','oito','nove','dez','onze','doze'],
   nav:{ home:'Início', about:'Quem somos', projects:'Projetos', contact:'Contato' },
   cta:'Fale conosco',
   menu:{ place:'Escola de Engenharia, UFMG', city:'Belo Horizonte, Brasil' },
-  ft:{ desc:'Iniciativa sem fins lucrativos de pesquisa e desenvolvimento em tecnologia para a saúde, na Escola de Engenharia da Universidade Federal de Minas Gerais, sediada no LABBIO, o Laboratório de Bioengenharia da universidade.',
+  ft:{ desc:'Equipe de pesquisa e desenvolvimento em tecnologia para a saúde, na Escola de Engenharia da Universidade Federal de Minas Gerais, sediada no LABBIO, o Laboratório de Bioengenharia da universidade.',
        nav:'Navegar', reach:'Contato', join:'Faça parte da equipe ↗',
-       rights:'© {y} NeuroDynamics, Iniciativa sem fins lucrativos' },
+       rights:'© {y} NeuroDynamics, P&D em tecnologia para a saúde' },
   ui:{ copied:'E-mail copiado.', fig:'imagem em produção', view:'Ver projeto',
        all:'Todos os projetos', allMobile:'Ver todos os {n} projetos', escolher:'Escolher um projeto' },
   home:{
-    eyebrow:'Iniciativa de P&D em saúde, sem fins lucrativos',
+    eyebrow:'P&D em saúde na UFMG',
     h1:'Sistemas inteligentes para a saúde humana.',
-    sub:'Iniciativa sem fins lucrativos de P&D na Escola de Engenharia da UFMG. Software, firmware e dispositivos para a saúde.',
+    sub:'Equipe de P&D na Escola de Engenharia da UFMG. Software, firmware e dispositivos para a saúde, com parceiros.',
     b1:'Conheça o trabalho', b2:'Quem somos',
     reel:{ label:'Vídeos do hero', pause:'Pausar movimento', play:'Retomar movimento', end:'NeuroDynamics',
       gaze:['TV','Luz','Ar','Ventilador'], gazeVal:['Ligada','70%','22°','Vel. 2'], gazeSent:'Enviado pelo olhar',
@@ -1075,14 +1106,14 @@ pt:{ label:'PT', htmlLang:'pt-BR',
         surgery:'Sistemas cirúrgicos', imaging:'Imagem médica', ct:'Tomografia', lab:'Pesquisa em laboratório',
         fill:'Automação de laboratório', cells:'Imagem celular' } },
     meta:[['Sediada no','LABBIO, UFMG'],['Belo Horizonte','19°52′S 43°58′W'],
-          ['Área','Tecnologia em saúde'],['Estrutura','Sem fins lucrativos']],
-    plate:{ h:'Desenhado até a junta.', p:'Conceito de design ND-01.', a1:'Canto do ND-01 com o anel de luz', a2:'Conector magnético do ND-01' },
+          ['Área','Tecnologia em saúde'],['Estrutura','Parceira de P&D da universidade']],
+    plate:{ h:'Cada detalhe, do anel de luz ao conector.', p:'Conceito de design ND-01.', a1:'Canto do ND-01 com o anel de luz', a2:'Conector magnético do ND-01' },
     dev:{ lb:'Conceito ND-01', h2:'Cada camada, desenhada.', nota:'Um conceito de design, não um produto.',
       fases:[['Fechado','Um fio de luz marca a junta.'],['Abrindo','Cada peça se move sozinha.'],['Dez camadas','Da tampa aos eletrodos.'],['A placa','Onde o firmware roda.']],
       partes:['Tampa, botão e LEDs','Guia de luz Synapse','Placa de circuito','Bateria pouch','Chassi interno','Bobina de carga sem fio','Invólucro inferior','Camada condutora','Eletrodos de hidrogel','Películas individuais'] },
     s1:{ lb:'Propósito',
       big:'Encurtamos a distância entre a pesquisa em engenharia e as pessoas a quem ela serve.',
-      after:'Sem fins lucrativos. O que captamos volta para o trabalho.' },
+      after:'Pesquisa e desenvolvimento, com parceiros. O que entra volta para o trabalho.' },
     s2:{ lb:'O que construímos', h2:'Engenharia de ponta a ponta.',
       sub:'Do primeiro esboço ao protótipo testado, uma equipe leva a ideia por todas as camadas do projeto.',
       rows:[
@@ -1100,7 +1131,7 @@ pt:{ label:'PT', htmlLang:'pt-BR',
   },
   about:{
     eyebrow:'Quem somos', h1:'Feitos como uma startup.<br>Enraizados na pesquisa.',
-    lead:'A NeuroDynamics é uma iniciativa sem fins lucrativos de pesquisa e desenvolvimento em tecnologia para a saúde, formada por estudantes da Escola de Engenharia da Universidade Federal de Minas Gerais (UFMG) e sediada no LABBIO, o Laboratório de Bioengenharia da universidade.',
+    lead:'Uma equipe de pesquisa e desenvolvimento em tecnologia para a saúde, formada por estudantes de engenharia da UFMG e sediada no LABBIO, o Laboratório de Bioengenharia da universidade. Construímos com parceiros, do primeiro protótipo à validação.',
     s1:{ lb:'Por que fazemos',
       big:'Tecnologia só importa quando chega às pessoas. Nosso propósito é impulsionar o desenvolvimento, <b>de dispositivos, de sistemas e dos engenheiros que os constroem</b>, para que ferramentas melhores cheguem antes a quem precisa delas.',
       after:'É o teste que todo projeto precisa passar. Não novidade pela novidade; utilidade, no padrão da engenharia.' },
@@ -1110,10 +1141,10 @@ pt:{ label:'PT', htmlLang:'pt-BR',
         ['Pesquisa traduzida','Trabalhamos lado a lado com a pesquisa acadêmica da universidade, transformando conhecimento científico em protótipos que funcionam e resultados mensuráveis.'],
         ['Gerida pelos membros','Somos organizados em departamentos e equipes de projeto, com processos claros de gestão, avaliação e desenvolvimento individual. Quem constrói é quem conduz.'],
         ['Ritmo profissional','Reuniões gerais, entregas acordadas, avaliações periódicas e espaço para crescer, errar e aprender. O ritmo de uma empresa, dentro da universidade.']] },
-    funding:{ lb:'Como nos sustentamos', h2:'Sem fins lucrativos, por escolha.',
+    funding:{ lb:'Como trabalhamos', h2:'Uma equipe universitária, por desenho.',
       ledger:[
-        ['Estrutura','<em>Iniciativa</em> sem fins lucrativos','Sem acionistas, sem donos, sem lucro a distribuir. Somos uma iniciativa universitária e pretendemos continuar sendo.'],
-        ['Para onde vai','De volta ao <em>trabalho</em>','Editais, parcerias e projetos de desenvolvimento financiam pesquisa, equipamentos, protótipos e a formação dos nossos membros.'],
+        ['Estrutura','<em>Equipe</em> de P&D da universidade','Parte da Escola de Engenharia da UFMG, assumimos pesquisa e desenvolvimento com parceiros e mantemos a disciplina de uma startup.'],
+        ['Para onde vai','De volta ao <em>trabalho</em>','Editais, parcerias e projetos com parceiros financiam pesquisa, equipamentos, protótipos e a formação dos nossos membros.'],
         ['O que medimos','Alcance, não <em>receita</em>','Sucesso é um dispositivo que funciona em campo e uma pessoa que aprendeu a construí-lo. É esse o balanço que mantemos.']] },
     press:{ lb:'Na imprensa', h2:'Vistos de fora.',
       sub:'Reportagens de televisão e imprensa sobre a iniciativa e sobre o trabalho que sai do laboratório.',
@@ -1123,8 +1154,8 @@ pt:{ label:'PT', htmlLang:'pt-BR',
     ai:{ lb:'Inteligência aplicada', h2:'IA no padrão que a clínica exige.',
       p1:'A inteligência artificial atravessa boa parte do nosso trabalho em saúde: em como nossos dispositivos escutam, em como nosso software raciocina e em como o sinal vira informação.',
       p2:'Não vamos enumerar aqui de que formas; parte disso ainda está no laboratório. O princípio, porém, é constante: IA a serviço do cuidado, nunca o contrário, e sempre responsável diante das pessoas por trás dos dados.' },
-    beyond:{ lb:'Além dos nossos projetos', h2:'De vez em quando, construímos para outros.',
-      sub:'A maior parte do que fazemos é nossa. Vez ou outra, assumimos trabalhos de desenvolvimento para parceiros em software, firmware e sistemas embarcados, quando o problema vale a pena e o encaixe é bom. Cada projeto desses financia a pesquisa. Se isso se parece com o seu problema, vamos conversar.',
+    beyond:{ lb:'Com parceiros', h2:'Também construímos para outros.',
+      sub:'Além dos nossos projetos, assumimos pesquisa e desenvolvimento para parceiros em software, firmware e sistemas embarcados. Se isso se parece com o seu problema, vamos conversar.',
       chans:[
         ['E-mail', null, 'Parcerias, colaboração e projetos de desenvolvimento.', 'Escreva para nós', 'mail'],
         ['Onde estamos','Escola de Engenharia, UFMG','LABBIO, Laboratório de Bioengenharia. Campus Pampulha, Belo Horizonte, Brasil.', null, null],
@@ -1166,12 +1197,12 @@ pt:{ label:'PT', htmlLang:'pt-BR',
     reasons:[
       ['Colaboração em pesquisa','Universidades, laboratórios e grupos de pesquisa que trabalham com problemas vizinhos aos nossos.'],
       ['Instituições e parcerias','Hospitais, clínicas e organizações interessadas no que construímos, ou em construir junto.'],
-      ['Serviços de desenvolvimento','Projetos selecionados em software, firmware e sistemas embarcados. Como organização sem fins lucrativos, o que cobramos financia a pesquisa.'],
+      ['Pesquisa e desenvolvimento','Projetos em software, firmware e sistemas embarcados, definidos com cada parceiro e levados do protótipo à validação.'],
       ['Apoiar o trabalho','Editais, doação de equipamentos e patrocínio de projetos específicos. Toda contribuição vai para o laboratório.'],
       ['Fazer parte da equipe','Selecionamos novos membros uma vez por ano, entre estudantes da UFMG. Comece em <a href="https://selecao.neurodynamics.dev" target="_blank" rel="noopener" style="color:var(--ink);border-bottom:1px solid var(--line2)">selecao.neurodynamics.dev</a>.']],
     chans:[
       ['Onde estamos','Escola de Engenharia, UFMG','LABBIO, Laboratório de Bioengenharia. Campus Pampulha, Belo Horizonte, Brasil.'],
-      ['O que somos','Iniciativa sem fins lucrativos','Uma iniciativa de pesquisa e desenvolvimento em tecnologia para a saúde: conduzida por estudantes, enraizada na universidade, com a disciplina de uma startup.'],
+      ['O que somos','Equipe de P&D da universidade','Uma equipe de pesquisa e desenvolvimento em tecnologia para a saúde: conduzida por estudantes, enraizada na universidade, com a disciplina de uma startup.'],
       ['Resposta','Em alguns dias','Somos engenheiros antes de tudo: espere uma resposta pensada, não instantânea.']]
   },
   status:{ 'In development':'Em desenvolvimento', 'Applied research':'Pesquisa aplicada',
@@ -1191,24 +1222,24 @@ pt:{ label:'PT', htmlLang:'pt-BR',
 
 /* ---------------------------------------------------------- FR */
 fr:{ label:'FR', htmlLang:'fr',
-  titles:{ home:'NeuroDynamics | R&D en santé, à but non lucratif',
+  titles:{ home:'NeuroDynamics | R&D en santé à l\'UFMG',
            about:'Qui sommes-nous | NeuroDynamics',
            projects:'Projets | NeuroDynamics',
            contact:'Contact | NeuroDynamics' },
-  desc:'NeuroDynamics est une initiative à but non lucratif de recherche et développement en technologies de la santé, à l\'École d\'Ingénierie de l\'Université Fédérale du Minas Gerais (UFMG). Logiciel, firmware, systèmes embarqués et IA au service de la santé humaine.',
+  desc:'NeuroDynamics est une équipe de recherche et développement en technologies de la santé, à l\'École d\'Ingénierie de l\'Université Fédérale du Minas Gerais (UFMG). Logiciel, firmware, systèmes embarqués et IA conçus avec des partenaires, au service de la santé humaine.',
   nums:['zéro','un','deux','trois','quatre','cinq','six','sept','huit','neuf','dix','onze','douze'],
   nav:{ home:'Accueil', about:'Qui sommes-nous', projects:'Projets', contact:'Contact' },
   cta:'Nous contacter',
   menu:{ place:'École d\'Ingénierie, UFMG', city:'Belo Horizonte, Brésil' },
-  ft:{ desc:'Initiative à but non lucratif de recherche et développement en technologies de la santé, à l\'École d\'Ingénierie de l\'Université Fédérale du Minas Gerais, hébergée au LABBIO, le Laboratoire de Bio-ingénierie de l\'université.',
+  ft:{ desc:'Équipe de recherche et développement en technologies de la santé, à l\'École d\'Ingénierie de l\'Université Fédérale du Minas Gerais, hébergée au LABBIO, le Laboratoire de Bio-ingénierie de l\'université.',
        nav:'Navigation', reach:'Nous joindre', join:'Rejoindre l\'équipe ↗',
-       rights:'© {y} NeuroDynamics, Initiative à but non lucratif' },
+       rights:'© {y} NeuroDynamics, R&D en technologies de la santé' },
   ui:{ copied:'Adresse e-mail copiée.', fig:'image en production', view:'Voir le projet',
        all:'Tous les projets', allMobile:'Voir les {n} projets', escolher:'Choisir un projet' },
   home:{
-    eyebrow:'Initiative de R&D en santé, à but non lucratif',
+    eyebrow:'R&D en santé à l\'UFMG',
     h1:'Des systèmes intelligents au service de la santé.',
-    sub:'Initiative de R&D à but non lucratif à l\'École d\'Ingénierie de l\'UFMG. Logiciels, firmwares et dispositifs pour la santé.',
+    sub:'Équipe de R&D à l\'École d\'Ingénierie de l\'UFMG. Logiciels, firmwares et dispositifs pour la santé, avec des partenaires.',
     b1:'Découvrir nos travaux', b2:'Qui sommes-nous',
     reel:{ label:'Vidéos du hero', pause:'Mettre en pause', play:'Relancer', end:'NeuroDynamics',
       gaze:['Télé','Lumière','Clim','Ventilateur'], gazeVal:['Allumée','70 %','22°','Vit. 2'], gazeSent:'Envoyé par le regard',
@@ -1217,14 +1248,14 @@ fr:{ label:'FR', htmlLang:'fr',
         surgery:'Systèmes chirurgicaux', imaging:'Imagerie médicale', ct:'Tomographie', lab:'Recherche en laboratoire',
         fill:'Automatisation de laboratoire', cells:'Imagerie cellulaire' } },
     meta:[['Hébergée au','LABBIO, UFMG'],['Belo Horizonte','19°52′S 43°58′W'],
-          ['Domaine','Technologies de la santé'],['Structure','À but non lucratif']],
-    plate:{ h:'Dessiné jusqu\'à la jointure.', p:'Concept de design ND-01.', a1:'Angle du ND-01 avec son anneau de lumière', a2:'Connecteur magnétique du ND-01' },
+          ['Domaine','Technologies de la santé'],['Structure','Partenaire de R&D de l\'université']],
+    plate:{ h:'Chaque détail, de l\'anneau de lumière au connecteur.', p:'Concept de design ND-01.', a1:'Angle du ND-01 avec son anneau de lumière', a2:'Connecteur magnétique du ND-01' },
     dev:{ lb:'Concept ND-01', h2:'Chaque couche, dessinée.', nota:'Un concept de design, pas un produit.',
       fases:[['Fermé','Un fil de lumière marque la jointure.'],['Ouverture','Chaque pièce bouge seule.'],['Dix couches','De la coque aux électrodes.'],['La carte','Là où tourne le firmware.']],
       partes:['Coque supérieure, bouton et LED','Guide de lumière Synapse','Carte électronique','Batterie pouch','Châssis interne','Bobine de recharge sans fil','Boîtier inférieur','Couche conductrice','Électrodes en hydrogel','Films de protection'] },
     s1:{ lb:'Raison d\'être',
       big:'Nous rapprochons la recherche en ingénierie de celles et ceux qu\'elle sert.',
-      after:'À but non lucratif. Ce que nous recevons retourne au travail.' },
+      after:'Recherche et développement, avec des partenaires. Ce qui rentre retourne au travail.' },
     s2:{ lb:'Ce que nous construisons', h2:'De l\'ingénierie, de bout en bout.',
       sub:'De la première esquisse au prototype testé, une même équipe porte l\'idée à travers toutes les couches.',
       rows:[
@@ -1242,7 +1273,7 @@ fr:{ label:'FR', htmlLang:'fr',
   },
   about:{
     eyebrow:'Qui sommes-nous', h1:'Bâtis comme une startup.<br>Ancrés dans la recherche.',
-    lead:'NeuroDynamics est une initiative à but non lucratif de recherche et développement en technologies de la santé, formée par des étudiants de l\'École d\'Ingénierie de l\'Université Fédérale du Minas Gerais (UFMG) et hébergée au LABBIO, le Laboratoire de Bio-ingénierie de l\'université.',
+    lead:'Une équipe de recherche et développement en technologies de la santé, formée par des étudiants en ingénierie de l\'UFMG et hébergée au LABBIO, le Laboratoire de Bio-ingénierie de l\'université. Nous construisons avec des partenaires, du premier prototype à la validation.',
     s1:{ lb:'Pourquoi nous le faisons',
       big:'La technologie ne compte que lorsqu\'elle atteint les personnes. Notre raison d\'être est de faire avancer le développement, <b>des dispositifs, des systèmes et des ingénieurs qui les construisent</b>, pour que de meilleurs outils parviennent plus tôt à celles et ceux qui en ont besoin.',
       after:'C\'est l\'épreuve que chaque projet doit passer. Non pas la nouveauté pour elle-même, mais l\'utilité, tenue à un standard d\'ingénierie.' },
@@ -1252,10 +1283,10 @@ fr:{ label:'FR', htmlLang:'fr',
         ['La recherche, traduite','Nous travaillons aux côtés de la recherche académique de l\'université, transformant le savoir scientifique en prototypes fonctionnels et en résultats mesurables.'],
         ['Dirigés par ses membres','Nous sommes organisés en départements et en équipes projet, avec des processus clairs de gestion, d\'évaluation et de développement individuel. Celles et ceux qui construisent sont celles et ceux qui décident.'],
         ['Un rythme professionnel','Réunions générales, livrables convenus, évaluations périodiques, et de la place pour grandir, se tromper et apprendre. Le rythme d\'une entreprise, au sein d\'une université.']] },
-    funding:{ lb:'Comment nous sommes financés', h2:'À but non lucratif, par choix.',
+    funding:{ lb:'Comment nous travaillons', h2:'Une équipe universitaire, par conception.',
       ledger:[
-        ['Structure','<em>Initiative</em> à but non lucratif','Ni actionnaires, ni propriétaires, ni bénéfices à distribuer. Nous sommes une initiative universitaire et comptons le rester.'],
-        ['Où cela va','De retour au <em>travail</em>','Subventions, partenariats et mandats de développement financent la recherche, les équipements, les prototypes et la formation de nos membres.'],
+        ['Structure','<em>Équipe</em> de R&D universitaire','Rattachés à l\'École d\'Ingénierie de l\'UFMG, nous menons des projets de recherche et développement avec des partenaires, avec la discipline d\'une startup.'],
+        ['Où cela va','De retour au <em>travail</em>','Subventions, partenariats et mandats avec des partenaires financent la recherche, les équipements, les prototypes et la formation de nos membres.'],
         ['Ce que nous mesurons','La portée, pas le <em>chiffre</em>','La réussite, c\'est un dispositif qui fonctionne sur le terrain et une personne qui a appris à le construire. Voilà notre comptabilité.']] },
     press:{ lb:'Dans la presse', h2:'Vus de l\'extérieur.',
       sub:'Reportages télévisés et articles de presse sur l\'initiative et sur les travaux qui sortent du laboratoire.',
@@ -1265,8 +1296,8 @@ fr:{ label:'FR', htmlLang:'fr',
     ai:{ lb:'Intelligence appliquée', h2:'Une IA à la hauteur du standard clinique.',
       p1:'L\'intelligence artificielle traverse une grande partie de notre travail en santé : dans la façon dont nos dispositifs écoutent, dont nos logiciels raisonnent, et dont le signal devient information.',
       p2:'Nous n\'en détaillerons pas ici les usages ; une partie est encore au laboratoire. Le principe, lui, ne varie pas : l\'IA au service du soin, jamais l\'inverse, et toujours responsable devant les personnes derrière les données.' },
-    beyond:{ lb:'Au-delà de nos projets', h2:'Parfois, nous construisons pour d\'autres.',
-      sub:'L\'essentiel de ce que nous faisons est à nous. De temps à autre, nous acceptons des travaux de développement pour des partenaires en logiciel, firmware et systèmes embarqués, quand le problème en vaut la peine et que l\'accord est juste. Chacun de ces mandats finance la recherche. Si cela ressemble à votre problème, parlons-en.',
+    beyond:{ lb:'Avec des partenaires', h2:'Nous construisons aussi pour d\'autres.',
+      sub:'En plus de nos propres projets, nous menons des travaux de recherche et développement pour des partenaires en logiciel, firmware et systèmes embarqués. Si cela ressemble à votre problème, parlons-en.',
       chans:[
         ['E-mail', null, 'Partenariats, collaborations et mandats de développement.', 'Écrivez-nous', 'mail'],
         ['Où nous sommes','École d\'Ingénierie, UFMG','LABBIO, Laboratoire de Bio-ingénierie. Campus Pampulha, Belo Horizonte, Brésil.', null, null],
@@ -1308,12 +1339,12 @@ fr:{ label:'FR', htmlLang:'fr',
     reasons:[
       ['Collaboration de recherche','Universités, laboratoires et groupes de recherche travaillant sur des problèmes voisins des nôtres.'],
       ['Institutions et partenariats','Hôpitaux, cliniques et organisations intéressés par ce que nous construisons, ou par construire avec nous.'],
-      ['Services de développement','Des mandats choisis en logiciel, firmware et systèmes embarqués. Association à but non lucratif, ce que nous facturons finance la recherche.'],
+      ['Recherche et développement','Des mandats en logiciel, firmware et systèmes embarqués, définis avec chaque partenaire et menés du prototype à la validation.'],
       ['Soutenir le travail','Subventions, dons d\'équipement et parrainage de projets précis. Chaque contribution va au laboratoire.'],
       ['Rejoindre l\'équipe','Nous sélectionnons de nouveaux membres une fois par an, parmi les étudiants de l\'UFMG. Commencez sur <a href="https://selecao.neurodynamics.dev" target="_blank" rel="noopener" style="color:var(--ink);border-bottom:1px solid var(--line2)">selecao.neurodynamics.dev</a>.']],
     chans:[
       ['Où nous sommes','École d\'Ingénierie, UFMG','LABBIO, Laboratoire de Bio-ingénierie. Campus Pampulha, Belo Horizonte, Brésil.'],
-      ['Ce que nous sommes','Initiative à but non lucratif','Une initiative de recherche et développement en technologies de la santé : portée par des étudiants, ancrée dans l\'université, menée avec la discipline d\'une startup.'],
+      ['Ce que nous sommes','Équipe de R&D universitaire','Une équipe de recherche et développement en technologies de la santé : portée par des étudiants, ancrée dans l\'université, menée avec la discipline d\'une startup.'],
       ['Réponse','Sous quelques jours','Nous sommes ingénieurs avant tout : attendez une réponse réfléchie plutôt qu\'immédiate.']]
   },
   status:{ 'In development':'En développement', 'Applied research':'Recherche appliquée',
@@ -2223,7 +2254,7 @@ async function loadPress(){
     PRESS_VIDEOS = videos; PRESS_ARTICLES = articles;
     PRESS_ON = videos.length > 0 || articles.length > 0;
     /* só a seção da imprensa se refaz: o hero da página inicial continua rodando */
-    const slot = !same && route() === 'home' && document.getElementById('press-slot');   /* a home não mostra mais a imprensa; o slot fica para quem quiser trazê-la de volta */
+    const slot = !same && route() === 'home' && document.getElementById('press-slot');   /* a imprensa (vídeos e matérias) fica na home, logo depois da missão */
     if (slot){ pressDestroy(); slot.innerHTML = pressSection('home'); observe(); pressInit(); }
   }catch(_){ /* fallback content stays */ }
 }
@@ -2281,8 +2312,8 @@ function pageHome(){
   <div class="home">
   <section id="hero" class="hv">
     <div class="hv-fundo" aria-hidden="true">
-      <video class="hv-v" muted playsinline preload="none" disablepictureinpicture></video>
-      <video class="hv-v" muted playsinline preload="none" disablepictureinpicture></video>
+      <div class="hv-v"><video class="hv-tx" muted playsinline preload="none" disablepictureinpicture></video><img class="hv-q" alt="" decoding="async"></div>
+      <div class="hv-v"><video class="hv-tx" muted playsinline preload="none" disablepictureinpicture></video><img class="hv-q" alt="" decoding="async"></div>
     </div>
     <div class="hero-txt">
       <h1>${t.h1}</h1>
@@ -2299,6 +2330,8 @@ function pageHome(){
       <figure><img src="assets/conceitos/53-eeg.webp" alt="${esc(g.cap.eeg)}" loading="lazy" decoding="async"></figure>
     </div>
   </section>
+
+  <div id="press-slot">${pressSection('home')}</div>
 
   <section class="home-proj" id="home-proj">${homeProjHTML()}</section>
 
@@ -2333,23 +2366,28 @@ function homeProjHTML(){
 }
 function homeProj(){ const el = document.getElementById('home-proj'); if (el) el.innerHTML = homeProjHTML(); }
 
-/* ---------------- hero: os clipes em laço, como um gif, sem WebGL ----------------
-   Dois <video> se revezam com uma dissolução. Os arquivos ficam fora do git
-   (media/hero/v2/ no localhost, ou o R2 em produção); sem eles fica o pôster. */
-const HV_CLIPES = ['05','01','04a','09a','10','08','11'];
-/* onde está o assunto de cada clipe (fração do quadro) e a parte do quadro que pode aparecer
-   [x0, x1, y0, y1]: o 11 tem uma faixa escura à esquerda que não pode virar borda */
+/* ---------------- hero: quadros em 2K com movimento lento; o clipe só como textura ----------------
+   Cada cena é um quadro nítido (media/hero/v3/<id>.webp, 2560 px, e <id>-m.webp para telas pequenas)
+   que se aproxima devagar a partir do assunto. Os clipes de 854 px (media/hero/v2/) ficam atrás,
+   muito desfocados e escuros, só como luz em movimento. O 10 (microscópio) é cena nova e não tem clipe. */
+const HV_CLIPES = ['05','01','04a','09a','13','08','09b','11','04b','07'];
+const HV_SEM_CLIPE = [];                         // cenas só com o quadro, sem clipe atrás (a do microscópio saiu até o uso do rosto ser autorizado)
+const HV_SO_CLIPE = ['13','09b','04b','07'];     // só o clipe, com o desfoque já gravado no arquivo (sem filtro em tempo real, que pesa no celular)
+/* onde está o assunto de cada clipe (fração do quadro), a parte do quadro que pode aparecer
+   [x0, x1, y0, y1] (o 11 tem uma faixa escura à esquerda que não pode virar borda) e m, até onde
+   a esquerda do quadro se dissolve na textura (0 = não se dissolve) */
 const HV_FOCO = {
-  '05':{p:[.66,.40]}, '01':{p:[.60,.42]}, '04a':{p:[.56,.50]}, '09a':{p:[.68,.50]},
-  '10':{p:[.46,.36]}, '08':{p:[.70,.32]}, '11':{p:[.72,.55], r:[.37,1,0,1]} };
-/* o <video> corta o quadro na própria caixa: a borda que não pode entrar é a do elemento (ou a do recorte r) */
-/* todo clipe leva o assunto ao ponto onde fica a cabeça da mulher do 05; o corredor (01) um pouco mais à direita */
+  '05':{p:[.66,.40],m:.34}, '01':{p:[.60,.42],m:.34}, '04a':{p:[.56,.50],m:.16}, '09a':{p:[.68,.50],m:0},
+  '08':{p:[.70,.32],m:.26}, '11':{p:[.72,.55],r:[.37,1,0,1],m:.42},
+  '13':{p:[.72,.50]}, '09b':{p:[.73,.55]}, '04b':{p:[.72,.50]}, '07':{p:[.70,.36]} };
+/* a caixa corta o quadro: a borda que não pode entrar é a da própria caixa (ou a do recorte r) */
+/* todo quadro leva o assunto ao ponto onde fica a cabeça da mulher do 05; o corredor (01) um pouco mais à direita */
 function hvEnquadra(v, semRecorte){
   const k = v.dataset.id, f = HV_FOCO[k]; if (!f) return;
   const W = v.clientWidth, H = v.clientHeight; if (!W || !H) return;
-  const vw = v.videoWidth || 16, vh = v.videoHeight || 9, c = Math.max(W / vw, H / vh);
+  const vw = 16, vh = 9, c = Math.max(W / vw, H / vh);
   const dw = vw * c, dh = vh * c, ox = (W - dw) / 2, oy = (H - dh) / 2;
-  const estreito = W < 720;
+  const estreito = W < 720, pp = f.p;
   const alvo = estreito ? [.6, .3] : [k === '01' ? .78 : .68, k === '01' ? .46 : .42];
   const r = (!semRecorte && f.r) || [0, 1, 0, 1], m = 14;
   const eixo = (s, P, T, C, lo, hi, L) => {        // deslocamento ideal, preso para a borda do quadro não entrar
@@ -2358,7 +2396,7 @@ function hvEnquadra(v, semRecorte){
   };
   let best = null;
   for (let s = 1.02; s <= 1.5; s += .01){
-    const Px = ox + f.p[0] * dw, Py = oy + f.p[1] * dh;
+    const Px = ox + pp[0] * dw, Py = oy + pp[1] * dh;
     const ex = eixo(s, Px, alvo[0] * W, W / 2, Math.max(0, ox + r[0] * dw) + m, Math.min(W, ox + r[1] * dw) - m, W);
     const ey = eixo(s, Py, alvo[1] * H, H / 2, Math.max(0, oy + r[2] * dh) + m, Math.min(H, oy + r[3] * dh) - m, H);
     if (ex === null || ey === null) continue;
@@ -2369,48 +2407,65 @@ function hvEnquadra(v, semRecorte){
   if (!best) return semRecorte ? void (v.style.transform = 'scale(1.1)') : hvEnquadra(v, true);
   const s = best.s;
   const lim = (P, T, C, lo, hi, L) => { const ideal = T - C - s * (P - C), max = s * (C - lo) - C, min = L - C - s * (hi - C); return Math.min(max, Math.max(min, ideal)); };
-  const dx = lim(ox + f.p[0] * dw, alvo[0] * W, W / 2, Math.max(0, ox + r[0] * dw) + m, Math.min(W, ox + r[1] * dw) - m, W);
-  const dy = lim(oy + f.p[1] * dh, alvo[1] * H, H / 2, Math.max(0, oy + r[2] * dh) + m, Math.min(H, oy + r[3] * dh) - m, H);
+  const dx = lim(ox + pp[0] * dw, alvo[0] * W, W / 2, Math.max(0, ox + r[0] * dw) + m, Math.min(W, ox + r[1] * dw) - m, W);
+  const dy = lim(oy + pp[1] * dh, alvo[1] * H, H / 2, Math.max(0, oy + r[2] * dh) + m, Math.min(H, oy + r[3] * dh) - m, H);
   v.style.transform = `translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) scale(${s.toFixed(3)})`;
 }
-/* os clipes moram no próprio site (media/hero/v2/, 3,3 MB no total); ND_HERO_MEDIA_V2 troca o endereço se um dia for preciso */
+/* quadros e clipes moram no próprio site; ND_HERO_MEDIA_V3 e ND_HERO_MEDIA_V2 trocam o endereço se um dia for preciso */
+function hvQuadros(){ return window.ND_HERO_MEDIA_V3 || 'media/hero/v3/'; }
 function hvBase(){ return window.ND_HERO_MEDIA_V2 || 'media/hero/v2/'; }
 let hvParar = null;
 function heroInit(){
   hvParar?.(); hvParar = null;
   const sec = document.getElementById('hero'); if (!sec) return;
   const vs = [...sec.querySelectorAll('.hv-v')];
+  const tx = v => v.querySelector('.hv-tx'), im = v => v.querySelector('.hv-q');
   const rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const ext = vs[0].canPlayType('video/webm; codecs="vp9"') ? '.webm' : '.mp4';
-  const n = HV_CLIPES.length, pedeClipe = HV_CLIPES.indexOf(new URLSearchParams(location.search).get('clipe'));
+  /* celular, toque, economia de dados: só o quadro; o clipe de textura (desfoque sobre vídeo) pesa demais lá */
+  const leve = matchMedia('(max-width:720px), (pointer:coarse)').matches || navigator.connection?.saveData;
+  const ext = tx(vs[0]).canPlayType('video/webm; codecs="vp9"') ? '.webm' : '.mp4';
+  const lista = HV_CLIPES.filter(c => !HV_SO_CLIPE.includes(c) || !(rm || navigator.connection?.saveData));   // sem movimento ou com economia de dados: só os quadros
+  const n = lista.length, pedeClipe = lista.indexOf(new URLSearchParams(location.search).get('clipe'));
   const ini = pedeClipe >= 0 ? pedeClipe : Math.floor(Math.random() * n);   // ?clipe=05 fixa o primeiro
-  let i = 0, ativo = 0, visivel = true, trocando = false, vivo = true;
-  const id = k => HV_CLIPES[(ini + k) % n];
-  const carregar = (v, k) => { v.poster = 'hero/posters/' + id(k) + '.webp'; v.dataset.k = k; v.dataset.id = id(k);
-    hvEnquadra(v); v.src = hvBase() + id(k) + ext; v.preload = 'auto'; };
-  function tocar(){ const v = vs[ativo]; if (rm || !visivel) v.pause(); else v.play().catch(() => {}); }
+  let i = 0, ativo = 0, visivel = true, trocando = false, vivo = true, rel = null;
+  const id = k => lista[(ini + k) % n];
+  const carregar = (v, k) => {
+    const c = id(k), f = HV_FOCO[c], q = im(v), t = tx(v), b = hvQuadros();
+    v.dataset.k = k; v.dataset.id = c;
+    v.style.setProperty('--mk', f.m ?? 0); v.style.setProperty('--fx', f.p[0] * 100 + '%'); v.style.setProperty('--fy', f.p[1] * 100 + '%');
+    const solo = HV_SO_CLIPE.includes(c);
+    v.classList.toggle('solo', solo); q.hidden = solo;
+    if (solo){ q.removeAttribute('srcset'); q.removeAttribute('src'); }
+    else { q.srcset = `${b}${c}-m.webp 1280w, ${b}${c}.webp 2560w`; q.sizes = '100vw'; q.src = `${b}${c}.webp`; q.decode?.().catch(() => {}); }
+    if (!solo && (leve || HV_SEM_CLIPE.includes(c))){ t.removeAttribute('src'); t.load(); t.hidden = true; }
+    else { t.hidden = false; t.loop = true; t.src = hvBase() + c + ext; t.preload = 'auto'; }
+    hvEnquadra(v);
+  };
+  function tocar(){
+    vs.forEach((v, k) => { const t = tx(v); if (!t.getAttribute('src')) return;
+      if (rm || !visivel || k !== ativo) t.pause(); else t.play().catch(() => {}); });
+    sec.classList.toggle('hv-pausa', !visivel); agenda();
+  }
+  function agenda(){ clearTimeout(rel); rel = null; if (!rm && visivel && vivo) rel = setTimeout(troca, 7500); }
   function troca(){
     if (trocando || !vivo || rm) return; trocando = true;
     const a = vs[ativo], b = vs[1 - ativo];
     i++; if (+b.dataset.k !== i) carregar(b, i);
-    b.currentTime = 0; b.classList.add('on'); a.classList.remove('on'); ativo = 1 - ativo; tocar();
-    setTimeout(() => { if (!vivo) return; a.pause(); carregar(a, i + 1); trocando = false; }, 1300);
+    const t = tx(b); if (t.getAttribute('src')) t.currentTime = 0;
+    b.classList.add('on'); a.classList.remove('on'); ativo = 1 - ativo; tocar();
+    setTimeout(() => { if (!vivo) return; tx(a).pause(); carregar(a, i + 1); trocando = false; }, 1300);
   }
-  vs.forEach(v => {
-    v.addEventListener('loadedmetadata', () => hvEnquadra(v));
-    v.addEventListener('timeupdate', () => { if (v === vs[ativo] && v.duration && v.currentTime > v.duration - 1.2) troca(); });
-    v.addEventListener('ended', () => { if (v === vs[ativo]) troca(); });
-  });
-  carregar(vs[0], 0); vs[0].classList.add('on');
-  vs[0].addEventListener('playing', () => { if (vs[1].dataset.k === undefined) carregar(vs[1], 1); }, { once: true });
+  carregar(vs[0], 0); vs[0].classList.add('on'); im(vs[0]).fetchPriority = 'high';
+  const pronto = () => { if (vs[1].dataset.k === undefined) carregar(vs[1], 1); };
+  if (im(vs[0]).complete && im(vs[0]).naturalWidth) pronto(); else im(vs[0]).addEventListener('load', pronto, { once: true });
   const io = new IntersectionObserver(([en]) => { visivel = en.isIntersecting && !document.hidden; tocar(); });
   io.observe(sec);
   const vis = () => { visivel = !document.hidden; tocar(); };
   const rs = () => vs.forEach(hvEnquadra);
   document.addEventListener('visibilitychange', vis); addEventListener('resize', rs);
   tocar();
-  hvParar = () => { vivo = false; io.disconnect(); document.removeEventListener('visibilitychange', vis); removeEventListener('resize', rs);
-    vs.forEach(v => { v.pause(); v.removeAttribute('src'); v.load(); }); };
+  hvParar = () => { vivo = false; clearTimeout(rel); io.disconnect(); document.removeEventListener('visibilitychange', vis); removeEventListener('resize', rs);
+    vs.forEach(v => { const t = tx(v); t.pause(); t.removeAttribute('src'); t.load(); }); };
 }
 
 /* ---------------- ND-01: o dispositivo que abre na diagonal ----------------
@@ -2428,8 +2483,8 @@ function nd01Secao(t){
   <section class="nd01" id="nd01" aria-label="${esc(t.s2.h2)}">
     <div class="nd01-palco">
       <div class="nd01-cena" aria-hidden="true">${ND01.map((c,i)=>{ const [x,y,w,h]=c[1];
-        return `<div class="nd01-cam${c[0]==='luz-guia'?' luz':''}" style="z-index:${20-i}"><img src="assets/nd01/${c[0]}.webp" alt="" decoding="async" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${c[0]==='tampa'?[[503.8,392.6],[531,408.2],[558.3,423.9]].map(([a,b])=>`<span class="nd01-led" style="left:${a}px;top:${b}px"></span>`).join(''):''}</div>`; }).join('')}
-        <div class="nd01-cam luz nd01-junta" style="z-index:19"><img src="assets/nd01/luz-junta.webp" alt="" decoding="async" style="left:219px;top:1822px;width:842px;height:526px"></div>
+        return `<div class="nd01-cam${c[0]==='luz-guia'?' luz':''}" style="z-index:${20-i};left:${x}px;top:${y}px;width:${w}px;height:${h}px"><img src="assets/nd01/${c[0]}.webp" alt="" decoding="async">${c[0]==='tampa'?[[503.8,392.6],[531,408.2],[558.3,423.9]].map(([a,b])=>`<span class="nd01-led" style="left:${(a-x).toFixed(1)}px;top:${(b-y).toFixed(1)}px"></span>`).join(''):''}</div>`; }).join('')}
+        <div class="nd01-cam luz nd01-junta" style="z-index:19;left:219px;top:1822px;width:842px;height:526px"><img src="assets/nd01/luz-junta.webp" alt="" decoding="async"></div>
       </div>
       <div class="nd01-txt">
         <h2>${esc(t.s2.h2)}</h2>
@@ -2512,7 +2567,9 @@ function chanCard(c){
 }
 
 function pageAbout(){
-  const t = T().about;
+  const t = T().about, g = GALERIA_L[state.lang] || GALERIA_L.en;
+  const um = x => (String(x).match(/^.*?[.!?](?=\s|$)/) || [x])[0];      /* a página fala pouco e mostra mais: só a primeira frase */
+  const foto = (f, a) => `<figure><img src="assets/conceitos/${f}.webp" alt="${esc(a)}" loading="lazy" decoding="async"></figure>`;
   return `
   <div class="pg-head">
     <h1>${t.h1}</h1>
@@ -2523,7 +2580,6 @@ function pageAbout(){
     <div class="statement reveal">
       <div>
         <p class="big">${t.s1.big}</p>
-        <p class="after">${t.s1.after}</p>
       </div>
     </div>
   </section>
@@ -2539,10 +2595,12 @@ function pageAbout(){
       <div class="how reveal">
         <span class="no">0${i+1}</span>
         <h3>${x[0]}</h3>
-        <p>${x[1]}</p>
+        <p>${um(x[1])}</p>
       </div>`).join('')}
     </div>
   </section>
+
+  <section class="pg-trio">${foto('53-eeg', g.cap.eeg)}${foto('42-modelo-escuro', g.cap.ortese)}${foto('33-ortese-branca', g.cap.ortese)}</section>
 
   <section>
     <div class="sec-head reveal">
@@ -2553,7 +2611,7 @@ function pageAbout(){
       <div class="cell">
         <span class="k">${c[0]}</span>
         <p class="v">${c[1]}</p>
-        <p>${c[2]}</p>
+        <p>${um(c[2])}</p>
       </div>`).join('')}
     </div>
   </section>
@@ -2564,9 +2622,10 @@ function pageAbout(){
     </div>
     <div class="quiet reveal">
       <p>${t.ai.p1}</p>
-      <p class="fine">${t.ai.p2}</p>
     </div>
   </section>
+
+  <section class="pg-duo">${foto('54-tdcs', g.cap.tdcs)}${foto('55-gvs', g.cap.gvs)}</section>
 
   <section>
     <div class="sec-head reveal">
@@ -3111,12 +3170,17 @@ async function homeNews(){
   try{
     const { data, error } = await sb.rpc('noticias_publicas', { p_limite:3 });
     if (error || !Array.isArray(data) || !data.length || vez !== news.vez || !el.isConnected) return;
-    const t = T().news;
-    el.innerHTML = `<h2 class="hn-tit">${esc(t.home)}</h2>
-      <div class="home-news">${data.map(it => {
-        const link = it.tipo === 'noticia' && SLUG_OK.test(it.slug || '') ? '#/news/' + it.slug : '#/news';
-        return `<a href="${link}"><div class="news-meta">${tagTipo(it.tipo)}<span>${esc(dataLonga(it.publicado_em))}</span></div><h3>${esc(it.titulo)}</h3></a>`; }).join('')}</div>
-      <div class="pgrid-foot"><a class="btn ghost" href="#/news">${esc(t.todas)} <span class="ar">${IC.arrow}</span></a></div>`;
+    const t = T().news, [a, ...r] = data, im = imgPublica(a.imagem);
+    const href = it => it.tipo === 'noticia' && SLUG_OK.test(it.slug || '') ? '#/news/' + it.slug : '#/news';
+    const meta = it => `<div class="news-meta">${tagTipo(it.tipo)}<span>${esc(dataLonga(it.publicado_em))}</span></div>`;
+    el.innerHTML = `<div class="hn-cab"><h2 class="hn-tit">${esc(t.home)}</h2>
+      <a class="btn ghost" href="#/news">${esc(t.todas)} <span class="ar">${IC.arrow}</span></a></div>
+      <div class="hn-grade${r.length ? '' : ' so'}">
+        <a class="hn-main${im ? ' com-img' : ''}" href="${href(a)}">
+          <div class="hn-txt">${meta(a)}<h3>${esc(a.titulo)}</h3>${a.resumo ? `<p>${esc(a.resumo)}</p>` : ''}<span class="ar">${IC.arrow}</span></div>
+          ${im ? `<img src="${esc(im)}" alt="" loading="lazy" decoding="async">` : ''}</a>
+        ${r.length ? `<div class="hn-lado">${r.map(it => `<a href="${href(it)}">${meta(it)}<h3>${esc(it.titulo)}</h3></a>`).join('')}</div>` : ''}
+      </div>`;
     el.hidden = false;
   }catch(_){}
 }
