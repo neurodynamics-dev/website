@@ -1,0 +1,4755 @@
+{
+ "slug": "henrique-martins",
+ "nome": "Henrique Resende Martins",
+ "citacao": "MARTINS, H. R.",
+ "foto": "henrique-martins.jpg",
+ "cargo": {
+  "pt": "Diretor da Escola de Engenharia da UFMG · Professor Associado do Departamento de Engenharia Elétrica",
+  "en": "Dean of the School of Engineering, UFMG · Associate Professor, Department of Electrical Engineering",
+  "fr": "Directeur de l'École d'ingénieurs de l'UFMG · Professeur associé, Département de génie électrique"
+ },
+ "papel": null,
+ "bio": {
+  "pt": "Sou Engenheiro Eletricista (2005), Mestre (2008) e Doutor (2013) em Engenharia Elétrica pela UFMG, com formação em Engenharia Biomédica e Neurociência Aplicada. Atualmente, sou Diretor da Escola de Engenharia da UFMG (2026–2030), Professor Associado do Departamento de Engenharia Elétrica e pesquisador dos laboratórios LEB e LABBIO.\n\nMinha trajetória integra pesquisa científica, desenvolvimento tecnológico, empreendedorismo de base tecnológica e gestão acadêmica. Mantenho cooperação científica internacional com a NHL Stenden University of Applied Sciences (Países Baixos) e com o grupo CAMIN-INRIA (França), tendo sido pesquisador visitante na Université de Montpellier (França), entre 2018 e 2019.\n\nFui sócio-fundador da Visuri Equipamentos Eletromédicos S/A, onde atualmente atuo como Scientific Advisor, com experiência em desenvolvimento de produtos, propriedade intelectual e transferência de tecnologia. Presido a Comissão da Formação Transversal em Empreendedorismo e Inovação da UFMG e atuo no fortalecimento de ecossistemas de inovação e na promoção da interação entre a universidade e os diferentes segmentos da sociedade, incluindo instituições públicas e privadas.\n\nDesenvolvo pesquisas em Engenharia Biomédica, Neuroengenharia e Engenharia de Reabilitação, com ênfase em tecnologias assistivas, estimulação elétrica neuromuscular e sensorial, interfaces cérebro-computador e aplicações de IA e IoT na saúde. Meu trabalho é orientado à integração entre ciência, engenharia e inovação tecnológica para a recuperação e ampliação das capacidades humanas, com foco na geração de impacto clínico e social.",
+  "en": "Bachelor's degree (2005), Master's degree (2008), and Ph.D. (2013) in Electrical Engineering at the Federal University of Minas Gerais (UFMG), Brazil, with a background in Biomedical Engineering and Applied Neuroscience. I currently serve as Dean of the School of Engineering at UFMG (2026–2030), Associate Professor in the Department of Electrical Engineering, and researcher at the LEB and LABBIO laboratories.\n\nMy career integrates scientific research, technological development, technology-based entrepreneurship, and academic management. I maintain international research collaborations with NHL Stenden University of Applied Sciences (the Netherlands) and the CAMIN-INRIA research group (France), and was a visiting researcher at the University of Montpellier (France) from 2018 to 2019. Visuri Inc. Co-founder, where I currently serve as Scientific Advisor, with experience in product development, intellectual property, and technology transfer. I chair the Committee for the Cross-Disciplinary Education Program in Entrepreneurship and Innovation at UFMG and actively contribute to strengthening innovation ecosystems and fostering collaboration between the university and different sectors of society, including public and private institutions.\n\nMy research focuses on Biomedical Engineering, Neuroengineering, and Rehabilitation Engineering, with particular emphasis on assistive technologies, neuromuscular and sensory electrical stimulation, brain-computer interfaces, and applications of artificial intelligence (AI) and the Internet of Things (IoT) in healthcare. My work is driven by the integration of science, engineering, and technological innovation to restore and enhance human capabilities, with a focus on generating clinical and social impact."
+ },
+ "links": {
+  "lattes": "https://lattes.cnpq.br/3365695090552840",
+  "orcid": "https://orcid.org/0000-0002-4879-1345",
+  "researcherid": "https://www.researcherid.com/rid/AAD-8644-2022",
+  "scholar": "https://scholar.google.com.br/citations?user=WToBHxkAAAAJ",
+  "email": "henriquerm@ufmg.br"
+ },
+ "areas": [
+  {
+   "pt": "Engenharia biomédica",
+   "area": "Engenharia Elétrica",
+   "en": null
+  },
+  {
+   "pt": "Instrumentação Odontológica e Médico-Hospitalar",
+   "area": "Engenharia Biomédica",
+   "en": "Dental and Medical-Hospital Instrumentation"
+  },
+  {
+   "pt": "Tecnologia Assistiva",
+   "area": "Engenharia Biomédica",
+   "en": null
+  },
+  {
+   "pt": "Neurociência",
+   "area": "Medicina",
+   "en": null
+  },
+  {
+   "pt": "Sistemas Processadores e Microcontroladores",
+   "area": "Engenharia Elétrica",
+   "en": null
+  },
+  {
+   "pt": "Processamento de Sinais Biológicos",
+   "area": "Engenharia Biomédica",
+   "en": "Biological Signal Processing"
+  }
+ ],
+ "linhas": [
+  {
+   "titulo": "Instrumentação Biomédica",
+   "ativa": false,
+   "objetivo": null
+  },
+  {
+   "titulo": "Reabilitação Neuromuscular",
+   "ativa": false,
+   "objetivo": null
+  },
+  {
+   "titulo": "Avaliação Somassensorial",
+   "ativa": false,
+   "objetivo": null
+  },
+  {
+   "titulo": "Sistemas Embarcados",
+   "ativa": false,
+   "objetivo": null
+  },
+  {
+   "titulo": "Saúde 4.0",
+   "ativa": false,
+   "objetivo": null
+  },
+  {
+   "titulo": "Fuctional Electrical Estimulation - FES",
+   "ativa": false,
+   "objetivo": null
+  },
+  {
+   "titulo": "Órteses e Próteses",
+   "ativa": false,
+   "objetivo": null
+  },
+  {
+   "titulo": "FES Assited Cycling Applied to Stroke Patients",
+   "ativa": true,
+   "objetivo": null
+  }
+ ],
+ "idiomas": [
+  {
+   "idioma": "ES",
+   "nome": "Espanhol",
+   "fala": "BEM",
+   "leitura": "BEM",
+   "escrita": "POUCO"
+  },
+  {
+   "idioma": "EN",
+   "nome": "Inglês",
+   "fala": "BEM",
+   "leitura": "BEM",
+   "escrita": "BEM"
+  }
+ ],
+ "premios": [
+  {
+   "ano": 2022,
+   "nome": "Prêmio de Menção Honrosa na categoria Artigos em Andamento durante o XXII Simpósio Brasileiro de Computação Aplicada à Saúde",
+   "entidade": "Sociedade Brasileira de Computação (SBC)"
+  },
+  {
+   "ano": 2020,
+   "nome": "Prêmio Abril & Dasa de Inovação Médica",
+   "entidade": "grupo Abril e Empresa Dasa"
+  },
+  {
+   "ano": 2020,
+   "nome": "Prêmio de Relevância Acadêmica na XXIX Semana de Iniciação Científica da UFMG",
+   "entidade": "PRPq - UFMG"
+  },
+  {
+   "ano": 2018,
+   "nome": "1o Lugar no Prêmio de Inovação Tecnológica no XIX Simpósio Internacional de Fisioterapia em Terapia Intensiva SIFR 2018",
+   "entidade": "ASSOBRAFIR"
+  },
+  {
+   "ano": 2018,
+   "nome": "1o Lugar no Biostartup Lab de 2018",
+   "entidade": "BIOMINAS Brasil & SEBRAE"
+  }
+ ],
+ "formacao": [
+  {
+   "nivel": "DOUTORADO",
+   "curso": "Engenharia Elétrica",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2008,
+   "fim": 2013,
+   "titulo": "Sistema para avaliação de fibras nervosas periféricas utilizando corrente elétrica senoidal: estudo de caso em hanseníase",
+   "orientador": "Carlos Júlio Tierra Crioolo",
+   "agencia": "Conselho Nacional de Desenvolvimento Científico e Tecnológico"
+  },
+  {
+   "nivel": "MESTRADO",
+   "curso": "Engenharia Biomédica",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2006,
+   "fim": 2008,
+   "titulo": "Sistema para o Estudo do Limiar de Percepção de Corrente Elétrica com Forma de Onda Arbitrária",
+   "orientador": "Carlos Julio Tierra Criollo",
+   "agencia": "Conselho Nacional de Desenvolvimento Científico e Tecnológico"
+  },
+  {
+   "nivel": "GRADUACAO",
+   "curso": "Engenharia Elétrica",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2000,
+   "fim": 2005,
+   "titulo": null,
+   "orientador": null,
+   "agencia": null
+  }
+ ],
+ "complementar": [
+  {
+   "nome": "The Berkeley Method of Entrepreneurship Bootcamp",
+   "inst": "UC Berkeley's Sutardja Center for Entrepreneurship and Technolgy",
+   "inicio": 2019,
+   "fim": 2019,
+   "horas": 36
+  },
+  {
+   "nome": "The MUSE International Mobility Program",
+   "inst": "Laboratoire d'Informatique, Robotique et Microélectronique de Montpellier",
+   "inicio": 2018,
+   "fim": 2019,
+   "horas": 540
+  },
+  {
+   "nome": "Como criar uma start-up de sucesso",
+   "inst": "Incubadora de Empresas da UFMG",
+   "inicio": 2011,
+   "fim": 2011,
+   "horas": 8
+  },
+  {
+   "nome": "COMO ELABORAR E GERENCIAR A MARCA DE SUA EMPRESA",
+   "inst": "Incubadora de Empresas da UFMG",
+   "inicio": 2011,
+   "fim": 2011,
+   "horas": 3
+  },
+  {
+   "nome": "ESFORÇOS E FATORES QUE INFLUENCIAM A CAPTAÇÃO DE R",
+   "inst": "Incubadora de Empresas da UFMG",
+   "inicio": 2011,
+   "fim": 2011,
+   "horas": 2
+  },
+  {
+   "nome": "Introdução ao Mapeamento de Processos",
+   "inst": "Incubadora de Empresas da UFMG",
+   "inicio": 2010,
+   "fim": 2010,
+   "horas": 6
+  },
+  {
+   "nome": "The EAE Model: is it still relevant to investigato",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2010,
+   "fim": 2010,
+   "horas": 15
+  },
+  {
+   "nome": "Técnicas de Apresentação e Oratória",
+   "inst": "Incubadora de Empresas da UFMG",
+   "inicio": 2009,
+   "fim": 2009,
+   "horas": 3
+  },
+  {
+   "nome": "Desenvolvimento da Ciência e Tecnologia",
+   "inst": "Incubadora de Empresas da UFMG",
+   "inicio": 2009,
+   "fim": 2009,
+   "horas": 3
+  },
+  {
+   "nome": "Logística como Estratégia de Empresarial",
+   "inst": "Incubadora de Empresas da UFMG",
+   "inicio": 2009,
+   "fim": 2009,
+   "horas": 3
+  },
+  {
+   "nome": "Estratégia em Designer, Prototipagem e Testes",
+   "inst": "Incubadora de Empresas da UFMG",
+   "inicio": 2009,
+   "fim": 2009,
+   "horas": 2
+  },
+  {
+   "nome": "Gestão de Operação e Processos",
+   "inst": "Incubadora de Empresas da UFMG",
+   "inicio": 2009,
+   "fim": 2009,
+   "horas": 3
+  },
+  {
+   "nome": "Elaboração de Plano de Negócios",
+   "inst": "Incubadora de Empresas da UFMG",
+   "inicio": 2008,
+   "fim": 2008,
+   "horas": 3
+  },
+  {
+   "nome": "INSTRUMENTAÇÃO BIOMÉDICA APLICADA EM FISIOTERAPIA",
+   "inst": "Sociedade Brasileira de Engenharia Biomédica",
+   "inicio": 2006,
+   "fim": 2006,
+   "horas": 4
+  },
+  {
+   "nome": "Projetos com Processador Blackfin da AD",
+   "inst": "Alphatech LTDA",
+   "inicio": 2005,
+   "fim": 2005,
+   "horas": 30
+  },
+  {
+   "nome": "Proteção Intelectual",
+   "inst": "Coordenação de Transferência e Inovação Tecnológica",
+   "inicio": 2004,
+   "fim": 2004,
+   "horas": 20
+  }
+ ],
+ "vinculos": [
+  {
+   "inst": "Universidade de São Paulo",
+   "cargo": "",
+   "inicio": 2022,
+   "fim": null,
+   "info": null
+  },
+  {
+   "inst": "Research on Biomedical Engineering",
+   "cargo": "Revisor de periódico",
+   "inicio": 2021,
+   "fim": null,
+   "info": null,
+   "revisor": true
+  },
+  {
+   "inst": "Universidade Federal do Ceará",
+   "cargo": "",
+   "inicio": 2020,
+   "fim": null,
+   "info": null
+  },
+  {
+   "inst": "European Journal of Translational Myology",
+   "cargo": "Revisor de periódico",
+   "inicio": 2017,
+   "fim": null,
+   "info": "eISSN 2037-7460",
+   "revisor": true
+  },
+  {
+   "inst": "Universidade Federal de Minas Gerais",
+   "cargo": "Professor Adjunto",
+   "inicio": 2015,
+   "fim": null,
+   "info": null
+  },
+  {
+   "inst": "Universidade de Brasília",
+   "cargo": "",
+   "inicio": 2015,
+   "fim": null,
+   "info": null
+  },
+  {
+   "inst": "Núcleo de Estudos e Pesquisa em Engenharia Biomédica",
+   "cargo": "Pesquisador",
+   "inicio": 2006,
+   "fim": null,
+   "info": "Coordenador de projetos financiados por órgãos federais e estaduais para o desenvolvimento de dispositivos microprocessados e microcontrolados aplicados as diversas áreas da saúde, como, por exemplo, fisioterapia, fonoaudiologia, otorrinolaringologia, terapia ocupacional, ortopedia e neurofisiologia."
+  },
+  {
+   "inst": "Laboratoire d'Informatique, Robotique et Microélectronique de Montpellier",
+   "cargo": "Pesquisador Visitante",
+   "inicio": 2018,
+   "fim": 2019,
+   "info": "Atuação desenvolvida no âmbito do The MUSE International Mobility Program, como pesquisador visitante, junto ao Laboratoire dInformatique, Robotique et Microélectronique de Montpellier (LIRMM), com foco em pesquisa aplicada em reabilitação de indivíduos com lesão medular. As atividades envolveram o desenvolvimento e a validação de abordagens de Estimulação Elétrica Funcional assistida por ciclismo (FES-assisted cycling), incluindo coleta e análise de dados experimentais, desenvolvimento de algoritmos de controle e processamento, e integração entre hardware e software para sistemas de reabilitação. Essa atuação contribuiu para o fortalecimento da cooperação científica internacional e para o desenvolvimento de tecnologias aplicadas com impacto em pesquisa, inovação e transferência de conhecimento."
+  },
+  {
+   "inst": "Pontifícia Universidade Católica de Minas Gerais",
+   "cargo": "Professor Adjunto I",
+   "inicio": 2014,
+   "fim": 2015,
+   "info": "Aprovado em concurso para Professor Adjunto do Departamento de Controle e Automação da PUC-Minas para ministrar as disciplinas: Automação de Sistemas Mecânicos, Automação e Controle e Laboratório de Automação de Processos 1."
+  },
+  {
+   "inst": "Universidade Federal de Minas Gerais",
+   "cargo": "Professor",
+   "inicio": 2013,
+   "fim": 2014,
+   "info": "Professor do departamento de engenharia elétrica."
+  },
+  {
+   "inst": "Faculdade Pitágoras",
+   "cargo": "Professor",
+   "inicio": 2013,
+   "fim": 2014,
+   "info": "Professor das Disciplinas: Microcontroladores e Programação de Computadores I."
+  },
+  {
+   "inst": "PUC Minas IEC",
+   "cargo": "Professor Assistente I",
+   "inicio": 2012,
+   "fim": 2014,
+   "info": "Professor da disciplina \"Arquitetura de Memórias e PLDs\" do curso de pós-graduação em sistemas embarcados ministrados na PUC-Minas Contagem. Linguagem VHDL e Verilog. Desenvolvimento de projetos com FPGAs. Conceitos de processamento de sinais de áudio e vídeos."
+  },
+  {
+   "inst": "Axoon Soluções Tecnológicas",
+   "cargo": "Diretor",
+   "inicio": 2009,
+   "fim": 2014,
+   "info": "Sou sócio fundador e atualmente venho exercendo atividades em desenvolvimento de projeto de P&D para a criação de um sistema médico-hospitalar para diagnóstico fisiológico de perdas auditivas."
+  },
+  {
+   "inst": "Pontifícia Universidade Católica de Minas Gerais",
+   "cargo": "Professor Temporário",
+   "inicio": 2013,
+   "fim": 2013,
+   "info": "Professor das disciplinas: Eletrônica Digital (Engenharia Mecatrônica), Algoritmo e Estrutura de Dados II (Programação II) (Sistemas da Informação), Sistemas Operacionais (Sistemas da Informação), Tópicos I: Desenvolvimento de Aplicativos Android para comunicação wireless com sistemas embarcados (Engenharia da Computação)."
+  },
+  {
+   "inst": "Pontifícia Universidade Católica de Minas Gerais",
+   "cargo": "Professor Temporário",
+   "inicio": 2010,
+   "fim": 2011,
+   "info": "Professor das disciplinas: Sistemas Digitais II (Arquitetura de Computadores e Microcontroladores), Laboratório de Sistemas Digitais II, Sistemas Digitais I, Laboratório de Sistemas Computacionais Dedicados."
+  },
+  {
+   "inst": "Secretaria de Saúde de Estado de Minas Gerais",
+   "cargo": "Consultor Técnico",
+   "inicio": 2009,
+   "fim": 2010,
+   "info": null
+  },
+  {
+   "inst": "Pontifícia Universidade Católica de Minas Gerais",
+   "cargo": "Professor Temporário",
+   "inicio": 2008,
+   "fim": 2009,
+   "info": "Professor das disciplinas de INSTRUMENTAÇÃO e AUTOMAÇÃO DE SISTEMAS MECÂNICOS do curso de graduação em engenharia mecânica da PUC-Contagem."
+  },
+  {
+   "inst": "Universidade Presidente Antônio Carlos - Lafaiete",
+   "cargo": "Prof. do curso de pós-graduação em Automação",
+   "inicio": 2008,
+   "fim": 2008,
+   "info": "Professor da disciplina de Aplicações Práticas Industriais utilizando CPLs da Rockwell, para alunos do cuso de pós-graduação em automação."
+  },
+  {
+   "inst": "Universidade Federal de Minas Gerais",
+   "cargo": "Professor",
+   "inicio": 2006,
+   "fim": 2008,
+   "info": "Professor das disciplinas de SISTEMAS DIGITAIS e SISTEMAS DE PROCESSADORES E PERIFÉRICOS para as turmas de engenharia elétrica, engenharia de controle e automação e engenharia de produção. A disciplina de Sistemas Processadores e Periféricos aborda basicamente a arquitetura interna e a programação (em linguagem Assembly) de microprocessadores."
+  },
+  {
+   "inst": "HPE Engenharia",
+   "cargo": "Engenheiro",
+   "inicio": 2006,
+   "fim": 2006,
+   "info": "Atribuições: Programação de Processadores Digitais de Sinais (DSPs da Texas Instrument) aplicados em soluções industriais na área de eletrônica de potência e acionamentos elétricos."
+  },
+  {
+   "inst": "Maxtrack LTDA",
+   "cargo": "Engenheiro",
+   "inicio": 2005,
+   "fim": 2006,
+   "info": "Desenvolvimento de software e hardware de uma nova linha de produtos baseada no microprocessador da Analog Devices o ADSP-BF533. Implementação de drives para firmwares, como por exemplo, driver para cartões Compact Flash e driver para comunicação RS-232."
+  },
+  {
+   "inst": "Cmos Drake LTDA",
+   "cargo": "Estagiário do departamento de engenharia",
+   "inicio": 2005,
+   "fim": 2005,
+   "info": "Participei do desenvolvimento de um sistema microprocessado de um equipamentos médico-hospitalar aplicado em cardioversão e desfibrilação. Realizava testes de validação em equipamentos eletromédicos segundo normas ANVISA."
+  }
+ ],
+ "gestao": [
+  {
+   "cargo": "Presidente da Comissão da Formação Transversal em Empreendedorismo e Inovação da PROGRAD",
+   "unidade": "Pró-Reitoria de Graduação",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2025,
+   "fim": null
+  },
+  {
+   "cargo": "Vice-Diretor da Escola de Engenharia da UFMG",
+   "unidade": "Escola de Engenharia",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2022,
+   "fim": null
+  },
+  {
+   "cargo": "Membro Titular da Congregação da Escola de Engenharia da UFMG",
+   "unidade": "Escola de Engenharia",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2019,
+   "fim": null
+  },
+  {
+   "cargo": "Membro suplente representante do DEE junto ao colegiado do curso de controle e automação.",
+   "unidade": "Departamento de Engenharia Elétrica",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2017,
+   "fim": null
+  },
+  {
+   "cargo": "Emissão de parecer substanciado e com voto de mérito sobre o pedido de reconhecimento da Empresa Junior Minas Jr no âmbito da UFMG, com vistas à correspondente análise e aprovação pela Congregação da Escola de Engenharia em sua próxima reunião.",
+   "unidade": "Escola de Engenharia",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2022,
+   "fim": 2022,
+   "menor": true
+  },
+  {
+   "cargo": "Parecerista designado pela Congregação da Escola de Engenharia da UFMG",
+   "unidade": "Escola de Engenharia",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2022,
+   "fim": 2022,
+   "menor": true
+  },
+  {
+   "cargo": "Parecerista designado pela Congregação da Escola de Engenharia da UFMG",
+   "unidade": "Escola de Engenharia",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2021,
+   "fim": 2021,
+   "menor": true
+  },
+  {
+   "cargo": "Emissão de parecer substanciado e com voto de mérito sobre o pedido de reconhecimento da Empresa Junior EJ Mult Consultoria e Projetos no âmbito da UFMG, com vistas à correspondente análise e aprovação pela Congregação da Escola de Engenharia em sua próxi",
+   "unidade": "Escola de Engenharia",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2021,
+   "fim": 2021,
+   "menor": true
+  },
+  {
+   "cargo": "Emissão de parecer substanciado e com voto de mérito sobre o pedido de reconhecimento da Empresa Junior CPEJr no âmbito da UFMG, com vistas à correspondente análise e aprovação pela Congregação da Escola de Engenharia em sua próxima reunião",
+   "unidade": "Escola de Engenharia",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2021,
+   "fim": 2021,
+   "menor": true
+  },
+  {
+   "cargo": "Membro da Comissão para Análise do Planos de Trabalho dos Docentes para o ano de 2020 e dos Relatórios Docentes do DEE do ano de 2019.",
+   "unidade": "Departamento de Engenharia Elétrica",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2020,
+   "fim": 2021,
+   "menor": true
+  },
+  {
+   "cargo": "Membro da Comissão de Encargos Didáticos do DEE, para 1o e 2o semestres letivos de 2020.",
+   "unidade": "Departamento de Engenharia Elétrica",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2020,
+   "fim": 2021
+  },
+  {
+   "cargo": "Coordenador da Formação Transversal em Empreendedorismo e Inovação",
+   "unidade": "Pró-Reitoria de Graduação",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2019,
+   "fim": 2021
+  },
+  {
+   "cargo": "Membro do Comitê Gestor da Formação Transversal da UFMG",
+   "unidade": "Pró-Reitoria de Graduação",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2018,
+   "fim": 2021
+  },
+  {
+   "cargo": "Membro da Comissão para Análise do Planos de Trabalho dos Docentes para o ano de 2019 e dos Relatórios Docentes do DEE do ano de 2018.",
+   "unidade": "Departamento de Engenharia Elétrica",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2019,
+   "fim": 2019,
+   "menor": true
+  },
+  {
+   "cargo": "Parecerista de Projeto de Pesquisa. OF/DEE/069/2019 de 19/06/2019",
+   "unidade": "Departamento de Engenharia Elétrica",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2019,
+   "fim": 2019,
+   "menor": true
+  },
+  {
+   "cargo": "Membro da Comissão de Encargos Didáticos do DEE, para 1o e 2o semestres letivos de 2019.",
+   "unidade": "Departamento de Engenharia Elétrica",
+   "inst": "Universidade Federal de Minas Gerais",
+   "inicio": 2018,
+   "fim": 2019
+  }
+ ],
+ "projetos": [
+  {
+   "nome": "ErgoFES Cycling Bicicleta Ergométrica Horizontal adaptada para Aplicação de FES-Cycling em Reabilitação Neuromuscular",
+   "inicio": 2025,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "DESENVOLVIMENTO",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "O Projeto ErgoFES-Cycling propõe o desenvolvimento e validação de um sistema de FES-Cycling integrado a uma bicicleta ergométrica horizontal, visando a reabilitação neuromuscular de indivíduos com limitações motoras. O sistema combina eletroestimulação funcional (FES), sensores inerciais e um cicloergômetro adaptado, permitindo que pacientes realizem pedaladas assistidas por estimulação elétrica. A tecnologia desenvolvida possibilita o ajuste dinâmico dos parâmetros de estimulação em tempo real, otimizando a ativação muscular conforme a necessidade de cada usuário.A validação do sistema será conduzida por meio de testes clínicos em voluntários, analisando aspectos biomecânicos e fisiológicos da pedalada assistida. Serão avaliados parâmetros como cadência, torque, resistência, desempenho cardiorrespiratório e fadiga muscular, além de impactos psicossociais e de qualidade de vida. O estudo será estruturado em duas fases: adaptação neuromuscular prévia (pré-cycling) e treinamento progressivo com FES-Cycling, permitindo uma análise detalhada dos efeitos da tecnologia na recuperação funcional dos participantes.",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "PowerTrike - Equipe de Competição Freewheels",
+   "inicio": 2024,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "EXTENSAO",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "O projeto tem como objetivo participar na Cybathlon 2024, competição promovida pelo ETH Zürich, e trazer maior visibilidade para a tecnologia de FES (Estímulo Elétrico Funcional), trabalhada nos laboratórios LabBio e LEB da EEUFMG em projetos passados.O projeto envolve a melhoria da tecnologia, adequação às especificidades do evento, estabelecimento de métricas para avaliação do rendimento e otimização da performance do sistema como um todo",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "INCLUIR - PROGRAMA DE INCLUSÃO SOCIAL E CIDADANIA",
+   "inicio": 2024,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "EXTENSAO",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "O projeto social Incluir é um programa com atuação diversificada, que envolve as habilidades e conhecimentos dos voluntários, e que possui o objetivo de oferecer conhecimento e orientação profissional, psicológica e pedagógica àspessoas que se encontram em situações socioeconômicas mais vulneráveis e aproximá-las da realidade de estudar em um campus de uma universidade federal. Para tal, são ofertadas atividades de extensão e cursos de idiomas, empreendedorismo, finanças pessoais, noções de direito, computação, dança, orientação profissional e desenvolvimento pessoal. Todas as funções, desde a de professor até a de gestor, são desempenhadas por pessoas dispostas",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "CEI - Centro de Empreendedorismo e Inovação da UFMG",
+   "inicio": 2024,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "EXTENSAO",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "A proposta visa a criação do Centro de Empreendedorismo e Inovação (CEI) na UFMG, consolidando um espaço estruturado no prédio do CPDEE/Inova para integrar e fortalecer iniciativas de inovação e empreendedorismo da universidade. O CEI será gerido de forma colaborativa pela Escola de Engenharia e pela INOVA-UFMG, garantindo governança compartilhada e alinhamento estratégico das ações. O projeto prevê obras estruturantes para requalificação do espaço, incluindo a criação do Hub de HardScience da INOVA, coworkings para startups e Empresas Juniores e um ambiente colaborativo para projetos de extensão voltados ao empreendedorismo. Além disso, serão implantados um auditório multiuso e um FabLab de última geração, equipados com mais de R$ 1,5 milhão em tecnologia fornecida pela Escola de Engenharia. O CEI fomentará a interação entre alunos, pesquisadores e o setor produtivo, impulsionando a formação de empreendedores, o desenvolvimento de spin-offs acadêmicas e a criação de soluções inovadoras, consolidando a UFMG como referência em HardScience Innovation.",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "Desenvolvimento e validação de sistema de FES-Assisted Device acionado por interface cérebro-máquina",
+   "inicio": 2024,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "DESENVOLVIMENTO",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Este projeto propõe o desenvolvimento e validação de um sistema inovador que combina Estimulação Elétrica Funcional (FES) e Interface Cérebro-Máquina (BCI) para reabilitação de indivíduos com lesão medular e outras disfunções neuromotoras. O objetivo é integrar sinais corticais ao controle da eletroestimulação, permitindo a ativação de músculos paralisados de forma mais natural e eficiente, favorecendo a neuroplasticidade e promovendo maior independência funcional.Espera-se que o projeto contribua significativamente para a reabilitação motora e qualidade de vida de pacientes, além de fomentar avanços na tecnologia assistiva e neuroengenharia. A iniciativa visa transferência tecnológica para a indústria, promovendo a produção nacional de dispositivos inovadores e acessíveis, reduzindo a dependência de equipamentos importados. Com colaborações nacionais e internacionais, o projeto se posiciona como um marco na integração de BCI e FES para reabilitação neurofuncional.",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": [
+    "Conselho Nacional de Desenvolvimento Científico e Tecnológico"
+   ]
+  },
+  {
+   "nome": "Sisassistiva - Desenvolvimento De Sistemas Para Melhoria Da Usabilidade E Incorporação De Próteses De Membro Superior",
+   "inicio": 2024,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "DESENVOLVIMENTO",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Este projeto se aplica na área de próteses de membros superiores com intuito de desenvolver tecnologias que reduzam as taxas de rejeição da prótese pelo usuário ao longo de sua vida. O objetivo é consolidar uma rede de laboratórios de pesquisa, com grande experiencia na área de Tecnologias Assistivas, que em conjunto irão propor novos sistemas para melhoria da usabilidade e incorporação de próteses de membro superior, por meio de modelos inovadores para otimização dos sistemas estruturais de movimentação das articulações, implementação de feedback sensorial e treinamento dos usuários, reduzindo a rejeição e abandono do dispositivo. Os modelos de controle serão baseados em aprendizado de máquina, para retroalimentação sensorial (tátil, nociceptiva e proprioceptiva). Serão usados sistemas de apoio ao treinamento baseado em realidade aumentada (imersiva e não imersiva) e realidade virtual. Posteriormente, serão implementados protocolos de testes clínicos para validar e comparar o desempenho dos sistemas propostos. Finalizados os experimentos, espera-se obter medidas para avaliar a capacidade do sistema de transmitir informações táteis significativas ao amputado.",
+   "coordenador": "Claysson Bruno Santos Vimieiro",
+   "financiadores": [
+    "Financiadora de Estudos e Projetos"
+   ]
+  },
+  {
+   "nome": "GOIABA - Optimization of Hybrid Mechatronic Devices for Rehabilitation",
+   "inicio": 2023,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Our teams are involved in research that combines mechatronic systems and functional electrical stimulation (FES). Thus, the use of FES in interaction with an instrumented tricycle for instance allows people with spinal cord injuries to pedal. The coordination of the activation of muscle contractions according to measures concerning the induced movement is a field of research on which we will continue work initiated jointly within the framework of the thesis of Tiago Coelho (Coelho-Magalhães et al., 2022). FES can also be combined with orthoses, for the upper limb, and we have also initiated joint work in this direction, within the framework of a former UFMG PhD student co-supervised by Lucas Fonseca (CAMIN). Our aim is to develop a collaboration to optimize the outcomes of hybrid mechatronic devices in the context of functional rehabilitation. Joining our efforts would lead to the possibility to have access to a greater number of participants to our clinical protocols and therefore our results have a greater impact.",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": [
+    "Institut National de Recherche en Informatique et en Automatique"
+   ]
+  },
+  {
+   "nome": "CEGRAD.net Sistema de Gestão Acadêmica Automatizado",
+   "inicio": 2022,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "DESENVOLVIMENTO",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "A redução contínua da força de trabalho técnico-administrativa na Escola de Engenharia da UFMG tem gerado impactos diretos na capacidade de atendimento da unidade, resultando em sobrecarga dos servidores, maior tempo de resposta para solicitações acadêmicas e dificuldades na execução de processos administrativos. Essa situação se tornou crítica devido à impossibilidade de reposição de servidores na mesma proporção das aposentadorias e remanejamentos internos, tornando insustentável a manutenção dos processos administrativos nos formatos atuais.Para enfrentar esse desafio, este projeto propõe o desenvolvimento do Sistema CEGRAD.net, uma plataforma web de gestão acadêmica projetada para automatizar e digitalizar os principais processos administrativos da Escola de Engenharia. O sistema será estruturado para otimizar fluxos de trabalho, reduzir a necessidade de intervenção manual e oferecer maior autonomia aos alunos e servidores na tramitação de processos acadêmicos.",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "Atualização, Ampliação e Qualificação da Infraestrutura de Tecnologia da Informação da Escola de Engenharia para Promoção de Pesquisas e Projetos na Área Computacional",
+   "inicio": 2022,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "DESENVOLVIMENTO",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "O projeto busca atualizar, ampliar e qualificar a infraestrutura de Tecnologia da Informação da Escola de Engenharia para possibilitar que os laboratórios de pesquisas científicas possam ter acesso, de forma compartilhada, à recursos computacionais hiperconvergentes de alto desempenho, com resiliência e segurança compatíveis com as necessidades inerentes aos desafios de pesquisas e projetos inovadores e disruptivos nas áreas de Inteligência Artificial, Processamento de Elementos Finitos, IoT (Internet of Things), Big Data, Industria 4.0, Medicina 4.0 e Blockchain. O projeto dotará a EE de condições adequadas para atender às demandas impostas pelo potencial técnico-científico altamente qualificado do seu quadro de pesquisadores",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": [
+    "Universidade Federal de Minas Gerais"
+   ]
+  },
+  {
+   "nome": "Oficina de Inovação em Tecnologia Assistiva (OITA)",
+   "inicio": 2021,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "EXTENSAO",
+   "inst": "Universidade de Brasília",
+   "descricao": "O projeto cria uma oficina de soluções tecnológicas para assistência de longa permanência comduas divisões: (1) a Divisão de Produção de Baixo Custo DPBC e (2) a Divisão de Produção deAlto Custo DPAC, estabelecendo parcerias entre Universidade (UnB), Comunidade (CETEFE)e Empresa (VISURI) para formalizar um sistema de vigilância cujo levantamento dos enfrentamentos vividos por pessoas com deficiência que praticam esporte inicia um fluxo que segue a rota de desenvolvimento tecnológico iniciada pela detecção de ocorrências durante práticas habituais desse público que proporciona informação contínua de necessidade e problemas que poderiam ser solucionados por Tecnologia Assistiva (TA), inspirando ideias que serão materializadas em dispositivos cuja concepção estará centrada nas percepções do potencial usuário acerca sobre os seus enfrentamentos cotidianos. A presente proposta insere estudantes de graduação e pós-graduação que serão bolsistas de pesquisa, extensão e desenvolvimento tecnológicos já vinculados em projetos coordenados pelos pesquisadores colaboradores na proposta, implementando a Oficina de Inovação em Tecnologia Assistiva OITA com a DPBC implementada em espaço físico e virtual disponibilizados pela CETEFE e a DPAC em espaço físico e virtual disponibilizados pelo Parque Científico e Tecnológico PCTec da UnB, criando um ecossistema de inovação tecnológica iniciada nas necessidades e problemas que seriam o ponto de partida da modelagem, prototipagem, testagem, prescrição e treinamento com dispositivos de assistência de longa permanência para o público-alvo das ações do NTAAI-CETEFE-VISURI (parceria Universidade, Comunidade e Empresa). Espera-se nesse plano de trabalho materializar ideias para produtos e planos de negócios que promovam o bem-estar da pessoa com deficiência.",
+   "coordenador": "Fachin-Martins, Emerson",
+   "financiadores": []
+  },
+  {
+   "nome": "Power-Trike: inovação tecnológica inspirada em interfaces corpo-máquina de eletroestimulação para mobilidade e transporte de pessoas com deficiência",
+   "inicio": 2021,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "DESENVOLVIMENTO",
+   "inst": "Universidade de Brasília",
+   "descricao": "Incorporar ao mercado e à tabela de órteses, próteses e meios auxiliares de locomoçãoconcedidos pelo SUS um sistema com um conjunto de serviços inovadores para diagnóstico,intervenção profilática e terapêutica, bem como assistência de longa permanência relacionados àpromoção do bem-estar por meio da mobilidade e transporte pessoal capaz de promoverindependência, autonomia, inclusão social, lazer e melhoria da qualidade de vida de pessoas comdeficiência ou mobilidade reduzida, facilitando a atuação dessas pessoas no seu cotidiano",
+   "coordenador": "Emerson Fachin-Martins",
+   "financiadores": [
+    "Financiadora de Estudos e Projetos"
+   ]
+  },
+  {
+   "nome": "Impacto de técnicas de controle aplicados a sistemas híbridos de ciclismo no condicionamento físico de sujeitos com lesão medular.",
+   "inicio": 2018,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "A paraplegia e a tetraplegia, devido aos efeitos da imobilidade e do estilo de vida sedentário, trazem uma série de consequências fisiológicas, que incluem, porém, não estão limitados ao comprometimento motor, desmineralização óssea, perda de massa muscular, agravamento dos fatores de risco cardiovascular e ferimentos de pele. É essencial, portanto, oferecer aos sujeitos com insuficiência motora meios que os possibilitem conciliar a retomada de atividades físicas. Uma das maneiras para promover os exercícios terapêuticos e restaurar a funcionalidade motora é através do ciclismo assistido por FES (do inglês, FES-assisted cycling), ou FESCycling. A Estimulação Elétrica Funcional associada aos mecanismos de pedalada, ao contrário de soluções como exoesqueletos, desencadeia contração muscular metabolicamente ativa que é coordenada em uma associação dos controles natural (acionado voluntariamente pelos músculos da zona de preservação) e artificial (acionado pelo dispositivo assistivo por eletroestimulação dos músculos paralisados na zona de perda) em uma unidade corpo-máquina e em uma atividade-fim que podem ser exploradas na reabilitação, no lazer e no esporte. Para tanto, a equipe de engenharia do projeto desenvolveu a tecnologia necessária para permitir a pedalada em triciclos reclinados por meio da estimulação elétrica neuromuscular. Além do sistema de eletroestimulação, um triciclo fora adaptado para tal atividade, bem como o controle necessário para gerar os estímulos coordenados responsáveis pela execução da pedalada.É intenção do projeto avaliar o impacto do ciclismo assistido por eletroestimulação neuromuscular no condicionamento físico de sujeitos com lesão medular tanto em programas de reabilitação convencionais quanto em programas de treinamento de atletas de alto rendimento. Além da análise do condicionamento físico dos voluntários, é de interesse aumentar significativamente o desempenho do treinamento da pedalada em pessoas com lesões na medula espinhal, incluindo atletas de alto rendimento. Esse objetivos só poderão ser alcançados caso sejam empregadas técnicas de controle que maximizem a capacidade da pedalada por tais sujeitos. Nesse sentido, é de interesse, também, avaliar essas técnicas no desempenho desses voluntários. O projeto justifica-se pelas inúmeras possibilidades de melhoria de vida trazidas às pessoas com paraplegia, conseguido através do treinamento da pedalada em um triciclo reclinado impulsionado pelos membros inferiores dos próprios sujeitos, sob o efeito de um programa de eletroestimulação, e que visam minimizar os efeitos da imobilidade mencionados.",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "VIVETEC - Viver sem limites em corpos que interagem com tecnologias",
+   "inicio": 2015,
+   "fim": null,
+   "situacao": "EM_ANDAMENTO",
+   "natureza": "EXTENSAO",
+   "inst": "Universidade de Brasília",
+   "descricao": "O VIVETEC - Viver sem limites em corpos que interagem com tecnologias - parte da premissa que pessoas com deficiência ou mobilidade reduzida podem ampliar suas habilidades e competência a partir da incorporação da tecnologia assistiva em suas vidas. Assimila em suas ações o conceito de que a tecnologia assistiva adequada é aquela que compõe uma unidade com o corpo da pessoa. Populariza a tecnologia assistiva por meio de ações educativas, assistenciais e recreacionais voltadas ao esporte. A presente proposta foi concebida no propósito de racionalizar o uso de recursos humanos, orçamentários e financeiros disponíveis na UnB e captados em órgãos de fomento e políticas indutoras direcionados a temática: TECNOLOGIA ASSISTIVA E ACESSIBILIDADE. Nesta concepção, as ações propostas neste projeto estão voltadas à inclusão social para gestão e implantação de produtos assistivos na vida de pessoas com deficiência e/ou mobilidade reduzida que não se encerram no cumprimento das ações aqui descritas, mas sim estabelece bases para a criação de um centro de referência e uma rede de cooperação nesta temática",
+   "coordenador": "Emerson Fachin-Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "Validação de um conceito de órtese motorizada de punho e mão",
+   "inicio": 2022,
+   "fim": 2024,
+   "situacao": "CONCLUIDO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Sistemas robóticos híbridos são uma tecnologia inovadora que combina as vantagens da prática intensiva e repetitiva fornecida pela terapia robótica (RT) com a experiência sensório-motora proporcionada pela Estimulação Elétrica Funcional (FES). Os equipamentos disponíveis atualmente estão apenas nos estágios iniciais de desenvolvimento e apresentam alta complexidade mecânica impossibilitando ou dificultando a portabilidade, interferindo sobremaneira na capacidade de realizar as atividades de vida diária. Desse modo, foi desenvolvido uma órtese motorizada de punho e mão com vantagens em relação aos equipamentos disponíveis no Brasil e no exterior. Nesse contexto, este projeto visa avaliar a aplicabilidade e funcionalidade desse dispositivo em indivíduos com comprometimento motor de membro superior decorrente de lesão da medula espinhal (tetraplegia). Serão selecionados 10 participantes a fim de realizar testes experimentais para investigar a habilidade de executar com eficiência e segurança a movimentação de punhos e dedos, a preensão palmar repetitiva de diferentes objetos, bem como a contribuição do equipamento em evitar a fadiga muscular em comparação com a FES aplicada isoladamente. Além disso, será verificado a facilidade de instalação e operação do equipamento e o grau de satisfação e aceitação dos usuários, analisando a necessidade de mudanças e adaptações no dispositivo. Espera-se com esse estudo validar o funcionamento da órtese motorizada de punho e mão, permitindo lançar um equipamento com alto diferencial de mercado (inovador, com tecnologia de ponta e com acoplamento de funcionalidades não disponíveis nos sistemas híbridos existentes). Dessa forma, será capaz de auxiliar na realização de tarefas funcionais diárias de indivíduos com tetraplegia, aumentando sua participação social e qualidade de vida.",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": [
+    "Institut National de Recherche en Informatique et en Automatique"
+   ]
+  },
+  {
+   "nome": "Avaliação da eficácia da estimulação elétrica neuromuscular para o tratamento das alterações neuromusculares em pacientes submetidos a ventilação mecânica na UTI: um ensaio clinico aleatorizado e sham controlado",
+   "inicio": 2022,
+   "fim": 2024,
+   "situacao": "CONCLUIDO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade de São Paulo",
+   "descricao": "A reabilitação precoce na UTI é uma alternativa viável para a prevenção e tratamento da FA-UTI e da DEN [15,16]. Este tratamento consiste em um conjunto de técnicas para a manutenção da função muscular, cardiovascular e respiratória por meio de exercícios físicos passivos, ativos e/ou evocados no curso da internação na UTI. Dentre as ferramentas disponíveis para a realização da reabilitação precoce de pacientes na UTI, a estimulação elétrica neuromuscular (EENM) tem sido considerada um tratamento promissor [17]. A EENM consiste na geração de contrações musculares evocadas a partir de estímulos elétricos transcutâneos [18]. São colocados eletrodos na superfície da pele sob o ventre muscular e um gerador de correntes emite pulsos capazes de evocar contrações. Esta é a única técnica de reabilitação precoce capaz de aumentar o metabolismo muscular e assim promover hipertrofia em pacientes sedados e/ou não cooperativos [1921]. De fato, existem lacunas específicas na definição de um protocolo de EENM mais eficaz para pacientes críticos não cooperativos [29,30]. Parece que a estimulação de vários grupos musculares, bem como a produção de contrações evocadas máximas, são cruciais para melhores resultados [16,31,32]. Dessa forma, os objetivos dessa projeto são: Avaliar o efeito da EENM sobre o trofismo muscular; Avaliar o efeito da EENM sobre a condução elétrica dos nervos periféricos; e Avaliar o efeito da EENM sobre o tempo de internação na UTI;",
+   "coordenador": "PAULO EUGÊNIO OLIVEIRA DE SOUZA E SILVA",
+   "financiadores": []
+  },
+  {
+   "nome": "Monitor Digital de Contratilidade Intra-Uterina",
+   "inicio": 2019,
+   "fim": 2024,
+   "situacao": "CONCLUIDO",
+   "natureza": "DESENVOLVIMENTO",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "A avaliação da contratilidade uterina é de suma importância para a caracterização da atividade uterinadurante o trabalho de parto, como também para indicação da fase do mesmo. Dentre os métodos atuais de monitoramento da contratilidade uterina pode-se destacar: a dinâmica uterina,avaliação subjetiva realizado pelo profissional qualificado, e a tocografia (TOCO) podendo esta, ser externa ou interna. No entanto, ambos os métodos possuem desvantagens como a limitação de informações extraída. A avaliação realizada por profissionais apresenta alta subjetividade, e equipamento como o tocógrafo externo ainda apresenta baixa confiabilidade, podendo apresentar alto índice de falso-negativos. Enquanto a tocografia intrauterina, método considerado padrão ouro para avaliação da contratilidade uterina, é pouco disponível no cenário brasileiro, além de ser um método invasivo, apresentando um aumento dos riscos associados a infecção. Nesse contexto, o projeto proposto tem como objetivo desenvolver e avaliar a confiabilidade de um novo equipamento para avaliação de contrações muscular involuntárias durante trabalho de parto utilizando mecanomiografia.",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "Equipe Franco-Brasileira CACAO - Control and Automation for Coordination, Autonomy and Outstanding performance",
+   "inicio": 2019,
+   "fim": 2024,
+   "situacao": "CONCLUIDO",
+   "natureza": "PESQUISA",
+   "inst": "Laboratoire d'Informatique, Robotique et Microélectronique de Montpellier",
+   "descricao": "The CACAO is a research team that gather French and Brazilian efforts to innovate and develop assistive technologies conceived in the concept that natural (voluntary muscle recruitment) and artificial (electrical stimulated recruitment) controls could be combined to restore movement for people dealing with tetra, para and hemiplegia. We also conceive new technologies to assess peripheral fiber sensorial and motor nerve function by electrical diagnosis to break new ground in strategies to define safe stimulation parameters",
+   "coordenador": "Emerson Fachin-Martins",
+   "financiadores": [
+    "Centre de Recherche Inria Sophia Antipolis - Méditerranée"
+   ]
+  },
+  {
+   "nome": "Avaliação das Percepções Sensoriais em Diferentes Dermátomos por meio de Dispositivo Portátil para Teste Sensorial Quantitativo Vibratório",
+   "inicio": 2017,
+   "fim": 2024,
+   "situacao": "DESATIVADO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Os objetivos gerais desse trabalho são:Desenvolver de um sistema computacional dedicado para avaliar quantitativamente o limiar de sensibilidade à vibração;Estabelecer uma métrica de medição para esse sistema;Comparar a eficiência desse medidor com métodos de aferição já estabelecidos.Com esse projeto será possível desenvolver o primeiro dispositivo de avaliação sensorial quantitativa por vibração que será capaz de variar tanto a intensidade quanto a frequência dos estímulos.",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "Equipe Franco-Brasileira CACAO - Combined Automation and Controls for Assisted Outcomes",
+   "inicio": 2019,
+   "fim": 2023,
+   "situacao": "CONCLUIDO",
+   "natureza": "DESENVOLVIMENTO",
+   "inst": "Laboratoire d'Informatique, Robotique et Microélectronique de Montpellier",
+   "descricao": "The CACAO is a research team that gather French and Brazilian efforts to innovate and develop assistive technologies conceived in the concept that natural (voluntary muscle recruitment) and artificial (electrical stimulated recruitment) controls could be combined to restore movement for people dealing with tetra, para and hemiplegia. We also conceive new technologies to assess peripheral fiber sensorial and motor nerve function by electrical diagnosis to break new ground in strategies to define safe stimulation parameters",
+   "coordenador": "Emerson Fachin-Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "Funcionalidade e incapacidade em indivíduos com disfunções neurológicas",
+   "inicio": 2019,
+   "fim": 2022,
+   "situacao": "CONCLUIDO",
+   "natureza": "EXTENSAO",
+   "inst": "Universidade Federal do Ceará",
+   "descricao": null,
+   "coordenador": "Lidiane Andrea Oliveira Lima",
+   "financiadores": []
+  },
+  {
+   "nome": "Desenvolvimento de Sistema para Avaliação das Pressões Respiratórias Máximas em nível de Capacidade Residual Funcional.",
+   "inicio": 2017,
+   "fim": 2021,
+   "situacao": "CONCLUIDO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Atualmente a medicina vem utilizando um instrumento chamado manovacuômetro para avaliar a condição de força dos músculos respiratórios por meio da medida das Pressões Inspiratória e Expiratória Máximas, PImáx e PEmáx, respectivamente. Dessa forma, o equipamento é capaz de aferir as pressões máximas geradas durante essas manobras que, por sua vez, poderão ser associadas às condições musculares e complacência pulmonar do paciente. Um dos problemas de sua execução é que o operador, por não ter informação da dinâmica do fluxo e do volume respiratórios, não sabe o momento ideal para instruir o paciente a expirar ou inspirar maximamente. Na prática clínica atual, a aferição da PEmáx é feita em nível de capacidade pulmonar total (CPT), ou seja, o indivíduo é orientado pelo operador a encher os pulmões maximamente e, em seguida, expirar com força máxima. Já a PImáx é realizada em nível de volume residual (VR), em que o sujeito é orientado a esvaziar os pulmões maximamente antes de realizar a inspiração com força máxima. Porém, nos referidos pontos de avaliação (CPT e VR) existe a interferência das propriedades viscoelásticas do sistema respiratório, o que acaba por impedir a diferenciação entre doenças relacionadas à força muscular respiratória das relacionadas à complacência pulmonar. Outro problema é que os testes atuais dependem da participação ativa do paciente, aumentando a subjetividade do exame e dificultando sua aplicação em crianças e pessoas com deficiências cognitivas. Uma solução seria automatizar a tomada de decisão do inicio da manobra, por meio do monitoramento, em tempo real, do fluxo e volume respiratórios. Essa nova tecnologia, além de facilitar o reconhecimento do momento da oclusão da passagem de ar para medição das pressões máximas em nível de CPT e de VR, também permitirá o registro das pressões em nível de capacidade residual funcional (CRF), que é o ponto de equilíbrio das forças que atuam no sistema respiratório, contribuindo para a redução das interferências das propriedades viscoelásticas e permitindo que o novo equipamento seja capaz de diferenciar doenças que acometem o sistema muscular respiratório daquelas que atingem as estruturas viscoelásticas pulmonares. Dessa forma, o projeto tem por objetivo desenvolver um dispositivo eletromédico capaz de monitorar pressão, fluxo e volume respiratórios e informar, por meio de alarme sonoro, o momento ideal para a realização das manobras de expiração e inspiração máximas.",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": [
+    "Pró-Reitoria de Pesquisa da UFMG"
+   ]
+  },
+  {
+   "nome": "Avaliação das propriedades de medida de um novo manovacuômetro digital para mensuração das pressões respiratórias máximas",
+   "inicio": 2017,
+   "fim": 2021,
+   "situacao": "CONCLUIDO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Existem diversos métodos para a avaliação da força respiratória, entre eles, a mensuração estática das Pressões Respiratórias Máximas (PRM), por meio da realização de manobras que geram esforços inspiratórios (PImáx) e expiratórios máximos (PEmáx) contra uma peça bocal ocluída utilizando um manovacuômetro. A medida das PRM é um teste rápido, simples, não invasivo e bem tolerado pelos sujeitos. Além de ser utilizado na quantificação da força muscular respiratória em indivíduosde diferentes idades, está associado ao diagnóstico e prognóstico de condições de saúde de diversas origens. No entanto, considerando o método em que as PRM estão sendo atualmente mensuradas, elas refletem a força muscular respiratória, mas podem ser influenciadas pelo entendimento e cooperação do sujeito em realizar esforços máximos,assim como podem ser influenciadas pelos volumes pulmonaresno qual as manobras de PImáx e PEmáx são realizadas, apresentando valores superestimados. A pressão medida durante estas manobras reflete a pressão desenvolvida pelos músculos respiratórios mais a pressão de recolhimento elástico do sistema respiratório incluindo o pulmão e a parede torácica. Durante avaliações clínicas, os testes de PRM são normalmente realizados em nível do Volume Residual (VR) para a PImáx e da Capacidade Pulmonar Total (CPT), para a PEmáx. No entanto, em nível do VR a pressão de recolhimento elástico é em torno de -30 cmH2O, o que contribui para um aumento significativo de até 30% desta medida. O mesmo problema ocorre na medida da PEmáx, realizada em nível da CPTem que a pressão de recolhimento elástico pode alcançar até 40 cmH2O. Essas medidas são normalmente realizadas nesses volumes, mas a pressão de recolhimento elástico do sistema respiratório não é subtraída dos valores de PRM obtidos. Em condições fisiológicas, a pressão de recolhimento elástico do sistema respiratório em nível da Capacidade Residual Funcional (CRF) é igual a zero, portanto, as medidas das pressões ao nível da boca se equivalemà pressão muscular respiratória. Por esse motivo, mensurar PImáx e PEmáx em nível da CRFparece ser mais preciso. O Núcleo de Estudos e Pesquisa em Engenharia Biomédica (NEPEB), em parceria com o Laboratório de Avaliação e Pesquisa em Desempenho Cardiorrespiratório (LABCARE) da UFMG, está em processo de finalização de um novo manovacuômetro digital, instrumento que em conjunto com as vantagensoferecidas anteriormente, como a mensuração da pressão média máxima e comunicação com um software, apresentará a função de realizar as manobras de pressões respiratórias máximas em nível da capacidade residual funcional, e, mesmo ainda sendo necessária a compreensão do indivíduo, as medidas serão menosinfluenciadas por esse fator, jáque não será preciso alcançar volumes pulmonares extremos (VR e CPT) para iniciar as manobras. Para que um novo instrumento tenha aplicabilidade clínica, além de simples, acessível, de baixo custo e de fácil entendimento, ele deve ter sua qualidade garantida por meio da avaliação das suas propriedades psicométricas, dentre as quais se destacam a validade e confiabilidade. As propriedades psicométricascaracterizam um instrumento, apontando suas potencialidades e debilidades em medir uma variável. Estas influenciam a qualidade dos resultados apresentados em pesquisas assim como na segurança do profissional ao utilizá-las na prática clínica.Tendo em vista as possíveis vantagens apresentadas pelo novo manovacuômetro digital e a necessidade da utilização de instrumentos válidos e confiáveis na pesquisa em reabilitação e avaliação clínica, o estudo metodológico proposto objetiva descrever as propriedades psicométricas deste novo instrumento desenvolvido na UFMG na mensuração das pressões respiratórias máximas",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "Análise Matemática da Fadiga Muscular em Indivíduos Saudáveis Durante Contrações Voluntárias e Involuntárias Provenientes da Estimulação Elétrica Funcional.",
+   "inicio": 2016,
+   "fim": 2021,
+   "situacao": "CONCLUIDO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "A fadiga muscular é causada pelo esforço extremo e repetitivo dos músculos, ou seja, é definida como qualquer redução na capacidade do sistema neuromuscular de gerar força (WOLEDGE, 1998). Sua ocorrência é relativamente comum, principalmente em esportes de alta resistência e até mesmo em atividades usuais diárias como, por exemplo, uma caminhada (YEUNG; AU; CHOW, 1999). Uma correta medição e análise da fadiga muscular faz-se necessária para proteger o paciente de lesões musculares, e também para fornecer ao profissional de saúde informações acerca do estado muscular do sujeito. A falta de critérios na escolha desses parâmetros e protocolos fazem com que a análise da fadiga também não apresente técnica padrão, forma ou unidade definida. Cada autor define os parâmetros de análise tomando como base critérios nem sempre justificados na literatura. Assim, fica clara a necessidade de se criar uma metodologia bem definida para a avaliação da fadiga muscular e a importância da definição, se possível, de um índice quantitativo que represente esse processo fisiológico, capaz de orientar profissionais da área de saúde. Dessa forma, os objetivos gerais deste trabalho são: Realizar uma análise matemática da fadiga muscular; Definir o método mais eficiente para a medição da fadiga muscular durante contrações voluntárias e involuntárias provenientes de estimulação elétrica funcional (FES), nos membros inferiores de indivíduos saudáveis; e com a análise matemática realizada é esperado que se obtenha um novo parâmetro para a fadiga muscular que possa ser utilizado na área da saúde.",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": []
+  },
+  {
+   "nome": "Sistema portátil para avaliação objetiva do limiar auditivo fisiológico: diagnóstico precoce de deficiência auditiva",
+   "inicio": 2010,
+   "fim": 2017,
+   "situacao": "CONCLUIDO",
+   "natureza": "DESENVOLVIMENTO",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Esta proposta se enquadra em pesquisa e desenvolvimento de tecnologia assistiva para o diagnóstico precoce de deficiência auditiva e tem por objetivo construir um produto de cabeça-de-série de equipamento portatil com a tecnologia de potencial evocado auditivo em regime permanente (ASSR). O equipamento (Portatil AudioStim) será utilizado na avaliação objetiva do limiar auditivo fisiológico visando a sua aplicação na clínica para o diagnóstico de deficiências do sistema auditivo, principalmente para população que são incapazes de responder ao exame convencional da audiométria tonal como neonatos, pacientes anestesiados ou com alguma deficiência cognitiva",
+   "coordenador": "Danilo Barbosa Melges",
+   "financiadores": [
+    "Financiadora de Estudos e Projetos"
+   ]
+  },
+  {
+   "nome": "Processamento de sinais e instrumentação biomédica no estudo das oscilações cerebrais em processos sensoriais, de percepção e cognição",
+   "inicio": 2007,
+   "fim": 2010,
+   "situacao": "CONCLUIDO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Oscilações cerebrais, registradas no couro cabeludo do homem (eletroencefalograma - EEG), têm sido relacionadas com vários mecanismos sensoriais e cognitivos como memória, atenção, comportamento, percepção da dor, controle de movimentos e mesmo imaginação de movimentos. O objetivo deste projeto é a aplicação de técnicas de processamento de sinais e instrumentação biomédica para: investigar os limiares fisiológicos do sistema somatossensorial e auditivo com base nas oscilações cerebrais presentes no EEG; investigar as alterações das oscilações cerebrais no EEG relacionadas a efeitos cognitivos de fármacos; investigar a aplicações das oscilações cerebrais em interface cérebro computador (ICC)",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": [
+    "Conselho Nacional de Desenvolvimento Científico e Tecnológico"
+   ]
+  },
+  {
+   "nome": "Processamento de Sinais Biológicos e Instrumentação Biomédica Aplicados à Neurociência",
+   "inicio": 2007,
+   "fim": 2009,
+   "situacao": "CONCLUIDO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "O objetivo deste projeto é a aplicação de técnicas de processamento de sinais e instrumentação biomédica para investigar as oscilações cerebrais no EEG relacionadas à estimulação somatossensorial (fibra fina e fibra grossa) e auditiva (principalmente resposta em regime permanente).",
+   "coordenador": "Henrique Resende Martins",
+   "financiadores": [
+    "Fundação de Amparo à Pesquisa do Estado de Minas Gerais"
+   ]
+  },
+  {
+   "nome": "Sistema para o estudo da percepção de sensações evocadas por estimulação elétrica",
+   "inicio": 2007,
+   "fim": 2009,
+   "situacao": "CONCLUIDO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "objetivo deste projeto é adequar para estimulação de corrente com forma de onda arbitrária o Sistema Computadorizado para aplicações em Neurotecnologia (SICONEURO). O sistema permitirá investigar o limiar de sensibilidade de fibra fina e fibra grossa por um método pisico-físico.",
+   "coordenador": "Carlos Julio Tierra Criollo",
+   "financiadores": []
+  },
+  {
+   "nome": "Eletrodos Ativos para Coleta de Sinais Biomédicos",
+   "inicio": 2007,
+   "fim": 2009,
+   "situacao": "CONCLUIDO",
+   "natureza": "DESENVOLVIMENTO",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Projetar e construir eletrodos ativos que possam ser utilizados na coleta de sinais biomédicos, como o eletromiograma (EMG) e eletroencefalograma (EEG), com melhor relação sinal-ruído. O projeto utilizará tecnologia moderna de micro-eletrônica considerando o custo/beneficio. Projeto do programa ALBERTO SANTOS DUMONT Projeto para o incentivo da Iniciação Tecnológica da FAPEMIG",
+   "coordenador": "Carlos Julio Tierra Criollo",
+   "financiadores": [
+    "Fundação de Amparo à Pesquisa do Estado de Minas Gerais"
+   ]
+  },
+  {
+   "nome": "Sistema Computadorizado para Aplicações em Neurotecnologia",
+   "inicio": 2005,
+   "fim": 2007,
+   "situacao": "CONCLUIDO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Implementar um Sistema Computadorizado para aplicações em Neurotecnologia (SICONEURO) constituído por um estimulador sensorial; um sistema de coletas de sinais de EEG e os programas necessários para a aquisição, pré-processamento e processamento digital dos sinais",
+   "coordenador": "Carlos Julio Tierra Criollo",
+   "financiadores": [
+    "Fundação de Amparo à Pesquisa do Estado de Minas Gerais"
+   ]
+  },
+  {
+   "nome": "Sistema Computadorizado de Estimulação Sensorial para Aplicações em Neurotecnologia",
+   "inicio": 2005,
+   "fim": 2006,
+   "situacao": "CONCLUIDO",
+   "natureza": "PESQUISA",
+   "inst": "Universidade Federal de Minas Gerais",
+   "descricao": "Será desenvolvido um bio-estimulador de corrente senoidal controlada por computador para o estudo de sensações evocadas de fibra fina e fibra grossa com difente freqüência de estímulo",
+   "coordenador": "Carlos Julio Tierra Criollo",
+   "financiadores": [
+    "Fundação de Amparo à Pesquisa do Estado de Minas Gerais"
+   ]
+  }
+ ],
+ "producao": {
+  "artigos": [
+   {
+    "titulo": "FES-Cycling at the Cybathlon 2024: assessing accuracy of power-pedals for low power output in a virtual race scenario",
+    "ano": 2026,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Schmoll, M."
+     },
+     {
+      "n": "Pataraia, A."
+     },
+     {
+      "n": "Nguyen, Q."
+     },
+     {
+      "n": "Rosenauer, B."
+     },
+     {
+      "n": "Kornfellner, E."
+     },
+     {
+      "n": "de Boer, R. S."
+     },
+     {
+      "n": "Rijnbeek, T. P. A."
+     },
+     {
+      "n": "Ambrosini, E."
+     },
+     {
+      "n": "Sanna, N."
+     },
+     {
+      "n": "Aksöz, E. A."
+     },
+     {
+      "n": "de Souza Baptista, R."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "de Oliveira, M. M."
+     },
+     {
+      "n": "Laczko, J."
+     },
+     {
+      "n": "Fodor, A."
+     },
+     {
+      "n": "Mayr, W."
+     },
+     {
+      "n": "Crevenna, R."
+     }
+    ],
+    "veiculo": "Journal of NeuroEngineering and Rehabilitation",
+    "volume": "1",
+    "paginas": "1–33",
+    "doi": "10.1186/s12984-026-02025-3",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "OmniLAMP® - A Portable Colorimetric LAMP System for Fast and Reliable Clinical Molecular Detection of SARS-CoV-2",
+    "ano": 2026,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "do Monte-Neto, R. L."
+     },
+     {
+      "n": "Franco-Luiz, A. P. M."
+     },
+     {
+      "n": "Almeida, L. T."
+     },
+     {
+      "n": "Gonçalves, A. B."
+     },
+     {
+      "n": "Cavalcante, C. C."
+     },
+     {
+      "n": "de Oliveira, E. G."
+     },
+     {
+      "n": "Távora, P."
+     },
+     {
+      "n": "Santos, L."
+     },
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Alves, P. A."
+     }
+    ],
+    "veiculo": "Talanta",
+    "volume": "1",
+    "paginas": "130768–35",
+    "doi": "10.1016/j.talanta.2026.130768",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "Personalized FES-cycling patterns via optimal control: from musculoskeletal simulation to experimental validation",
+    "ano": 2026,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Coelho-Magalhães, T."
+     },
+     {
+      "n": "Azevedo-Coste, C."
+     },
+     {
+      "n": "Resende-Martins, H.",
+      "eu": true
+     },
+     {
+      "n": "Bailly, F."
+     }
+    ],
+    "veiculo": "Journal of NeuroEngineering and Rehabilitation",
+    "volume": "1",
+    "paginas": "1–25",
+    "doi": "10.1186/s12984-026-02136-x",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "Application of the participatory design in the testing of a baropodometric insole prototype for weight-bearing asymmetry after a stroke: A qualitative study",
+    "ano": 2024,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Galvão, W. R."
+     },
+     {
+      "n": "Castro Silva, L. K."
+     },
+     {
+      "n": "Viana, R. T."
+     },
+     {
+      "n": "Oliveira, P. H. A."
+     },
+     {
+      "n": "Jucá, R. V. B. M."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Rabelo, M."
+     },
+     {
+      "n": "Fachin-Martins, E."
+     },
+     {
+      "n": "Lima, L. A. O."
+     }
+    ],
+    "veiculo": "Hong Kong Journal of Occupational Therapy",
+    "volume": "1",
+    "paginas": "1–10",
+    "doi": "10.1177/15691861241241776",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "Combining Functional Electrical Stimulation (FES) to Elicit Hand Movements and a Mechanical Orthosis to Passively Maintain Wrist and Fingers Position in Individuals With Tetraplegia: A Feasibility Test",
+    "ano": 2024,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Trotobas, C."
+     },
+     {
+      "n": "Ferreira, F. M. R. M."
+     },
+     {
+      "n": "Bonfim, J. P. F."
+     },
+     {
+      "n": "Moraes, M. R. F."
+     },
+     {
+      "n": "Petten, A. M. V. N. V."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fattal, C."
+     },
+     {
+      "n": "Coste, C. A."
+     }
+    ],
+    "veiculo": "IEEE Transactions on Medical Robotics and Bionics",
+    "volume": "6",
+    "paginas": "1–1",
+    "doi": "10.1109/tmrb.2024.3421667",
+    "idioma": "Português",
+    "orcid": true
+   },
+   {
+    "titulo": "Electrodiagnosis for mitigating false-negative non-responsiveness in electrical evoked contractions: A case series exploring probable polyneuromyopathy induced by nonuse",
+    "ano": 2024,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Flamarion'dos'santos, B."
+     },
+     {
+      "n": "Borges, D. L."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fachin'martins, E."
+     }
+    ],
+    "veiculo": "Physiotherapy Research International",
+    "volume": "29",
+    "paginas": "1–9",
+    "doi": "10.1002/pri.2115",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "Maximal respiratory pressures: Measurements at functional residual capacity in individuals with different health conditions using a digital manometer",
+    "ano": 2023,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Silveira, B. M. F."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Ribeiro-Samora, G. A."
+     },
+     {
+      "n": "Oliveira, L. F."
+     },
+     {
+      "n": "Mancuzo, E. V."
+     },
+     {
+      "n": "Velloso, M."
+     },
+     {
+      "n": "Parreira, V. F."
+     }
+    ],
+    "veiculo": "Brazilian Journal of Physical Therapy",
+    "volume": "1",
+    "paginas": "100529",
+    "doi": "10.1016/j.bjpt.2023.100529",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "Towards innovative electrodiagnosis tests to investigate neuromuscular excitability dysfunction in critically ill patients: an agreement study",
+    "ano": 2023,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Silva, P. E."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "de Deus Macedo, J. R."
+     },
+     {
+      "n": "de Queiroz, A. V."
+     },
+     {
+      "n": "Ultra de Aguiar, A."
+     },
+     {
+      "n": "Martins, E. F."
+     }
+    ],
+    "veiculo": "Research on Biomedical Engineering",
+    "volume": "1",
+    "paginas": "1–10",
+    "doi": "10.1007/s42600-023-00318-3",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "A Novel Functional Electrical Stimulation-Induced Cycling Controller Using Reinforcement Learning to Optimize Online Muscle Activation Pattern",
+    "ano": 2022,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Coelho-Magalhães, T."
+     },
+     {
+      "n": "Azevedo Coste, C."
+     },
+     {
+      "n": "Resende-Martins, H.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Sensors",
+    "volume": "22",
+    "paginas": "9126",
+    "doi": "10.3390/s22239126",
+    "idioma": "Inglês",
+    "destaque": true,
+    "orcid": true
+   },
+   {
+    "titulo": "Assessment of neuromuscular electrical stimulation in critically ill patients: physical therapists knowledge and barriers to its use",
+    "ano": 2022,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Fernandes, J. A."
+     },
+     {
+      "n": "Silva, M. L."
+     },
+     {
+      "n": "Trancho, A. C."
+     },
+     {
+      "n": "Macedo, J. R. D."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Silva, P. O. S."
+     }
+    ],
+    "veiculo": "Fisioterapia e Pesquisa",
+    "volume": "29",
+    "paginas": "245–251",
+    "doi": "10.1590/1809-2950/21003529032022en",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "Development of a High-Power Capacity Open Source Electrical Stimulation System to Enhance Research into FES-Assisted Devices: Validation of FES Cycling",
+    "ano": 2022,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Magalhaes, T."
+     },
+     {
+      "n": "Fachin-Martins"
+     },
+     {
+      "n": "Silva, A."
+     },
+     {
+      "n": "Azevedo-Coste, C."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Sensors",
+    "volume": "22(2)",
+    "paginas": "1–16",
+    "doi": "10.3390/s22020531",
+    "idioma": "Inglês",
+    "destaque": true,
+    "orcid": true
+   },
+   {
+    "titulo": "A Novel Framework for Quantifying Accuracy and Precision of Event Detection Algorithms in FES-Cycling",
+    "ano": 2021,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Guillou, R. L."
+     },
+     {
+      "n": "Schmoll, M."
+     },
+     {
+      "n": "Sijobert, B."
+     },
+     {
+      "n": "Borges, D. L."
+     },
+     {
+      "n": "Martins, E. F."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Pissard-Gibollet, R."
+     },
+     {
+      "n": "Fattal, C."
+     },
+     {
+      "n": "Azevedo-Coste, C."
+     }
+    ],
+    "veiculo": "Sensors",
+    "volume": "21",
+    "paginas": "4571–4584",
+    "doi": "10.3390/s21134571",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "New method for evaluating maximal respiratory pressures: Concurrent validity, test-retest, and inter-rater reliability",
+    "ano": 2021,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Silveira, B. M. F."
+     },
+     {
+      "n": "Pereira, M. C. B."
+     },
+     {
+      "n": "Cardoso, D. R."
+     },
+     {
+      "n": "Ribeiro-Samora, G. A."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Parreira, V. F."
+     }
+    ],
+    "veiculo": "Brazilian Journal of Physical Therapy",
+    "volume": "25",
+    "paginas": "741–748",
+    "doi": "10.1016/j.bjpt.2021.04.012",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "Optimization and Clinical Validation of Colorimetric Reverse Transcription Loop-Mediated Isothermal Amplification, a Fast, Highly Sensitive and Specific COVID-19 Molecular Diagnostic Tool That Is Robust to Detect SARS-CoV-2 Variants of Concern",
+    "ano": 2021,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Alves, P. A."
+     },
+     {
+      "n": "Franco-Luiz, A. P. M."
+     },
+     {
+      "n": "Almeida, L. T."
+     },
+     {
+      "n": "Goncalves, A. B."
+     },
+     {
+      "n": "Capanema, F. D."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Wallau, G. L."
+     },
+     {
+      "n": "Monte Neto, R. L."
+     }
+    ],
+    "veiculo": "Frontiers in Microbiology",
+    "volume": "12",
+    "paginas": "1–20",
+    "doi": "10.3389/fmicb.2021.713713",
+    "idioma": "Inglês",
+    "destaque": true,
+    "orcid": true
+   },
+   {
+    "titulo": "TrueForce: a new digital manometer to measure maximal respiratory pressures at functional residual capacity",
+    "ano": 2021,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Pereira, M. C. B."
+     },
+     {
+      "n": "Silveira, B. M. F."
+     },
+     {
+      "n": "Pereira, H. L. A."
+     },
+     {
+      "n": "Parreira, V. F."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Research on Biomedical Engineering",
+    "volume": "37",
+    "paginas": "181–191",
+    "doi": "10.1007/s42600-021-00139-2",
+    "idioma": "Inglês",
+    "destaque": true,
+    "orcid": true
+   },
+   {
+    "titulo": "Reliability of upright weight-bearing distribution measures obtained by computed baropodometry for participants with and without post-stroke hemiparesis",
+    "ano": 2019,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "de Araujo Barbosa, P. H. F."
+     },
+     {
+      "n": "de Menezes, L. T."
+     },
+     {
+      "n": "Costa, A. S."
+     },
+     {
+      "n": "Paz, C. C. S. C."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fachin-Martins, E."
+     }
+    ],
+    "veiculo": "International Journal of Therapy and Rehabilitation",
+    "volume": "26",
+    "paginas": "1–12",
+    "doi": "10.12968/ijtr.2018.0026",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "Contribution of Galvanic Vestibular Stimulation for the Diagnosis of HTLV-1-Associated Myelopathy/Tropical Spastic Paraparesis",
+    "ano": 2013,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Matos Cunha, L. C."
+     },
+     {
+      "n": "Campelo Tavares, M."
+     },
+     {
+      "n": "Tierra Criollo, C. J."
+     },
+     {
+      "n": "Labanca, L."
+     },
+     {
+      "n": "Cardoso dos Santos Couto Paz, C."
+     },
+     {
+      "n": "Resende Martins, H.",
+      "eu": true
+     },
+     {
+      "n": "de Freitas Carneiro-Proietti, A. B."
+     },
+     {
+      "n": "Utsch Goncalves, D."
+     }
+    ],
+    "veiculo": "Journal of Clinical Neurology",
+    "volume": "9",
+    "paginas": "252–259",
+    "doi": "10.3988/jcn.2013.9.4.252",
+    "idioma": "Inglês",
+    "orcid": true
+   },
+   {
+    "titulo": "Current perception threshold and reaction time in the assessment of sensory peripheral nerve fibers through sinusoidal electrical stimulation at different frequencies",
+    "ano": 2013,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Zanetti, R."
+     },
+     {
+      "n": "Santos, C. C."
+     },
+     {
+      "n": "Manzano, G. M."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "Revista brasileira de engenharia biomédica",
+    "volume": "29",
+    "paginas": "278–285",
+    "doi": "10.4322/rbeb.2013.028",
+    "idioma": "Português",
+    "orcid": true
+   },
+   {
+    "titulo": "Stimulator with arbitrary waveform for auditory evoked potentials",
+    "ano": 2007,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Romão, M."
+     },
+     {
+      "n": "Plácido, D."
+     },
+     {
+      "n": "Provenzano, F."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "Journal of Physics. Conference Series (Online)",
+    "volume": "90",
+    "paginas": "012031",
+    "doi": "10.1088/1742-6596/90/1/012031",
+    "idioma": "Inglês",
+    "orcid": true
+   }
+  ],
+  "livros": [
+   {
+    "titulo": "Finite element analysis of the mechanical structure of an hybrid orthosis",
+    "ano": 2026,
+    "tipo": "Capítulo de livro publicado",
+    "autores": [
+     {
+      "n": "Aparecida da Paz, F."
+     },
+     {
+      "n": "Torres Caetano, A."
+     },
+     {
+      "n": "Carvalho Barbosa Costa, M."
+     },
+     {
+      "n": "Paulo Fernandes Bonfim, J."
+     },
+     {
+      "n": "de Paula Rúbio, G."
+     },
+     {
+      "n": "Marcia Rodrigues Martins Ferreira, F."
+     },
+     {
+      "n": "Oliveira da Fonseca, L."
+     },
+     {
+      "n": "Resende Martins, H.",
+      "eu": true
+     },
+     {
+      "n": "Bruno Santos Vimieiro, C."
+     }
+    ],
+    "veiculo": "Pesquisas Multidisciplinares em Saúde, Ciências Agrárias e Ciências Humanas e Sociais - Volume 3. 1ed.: Synapse Editora, 2026, v. 3, p. 55-",
+    "volume": "3",
+    "paginas": "55",
+    "doi": "10.63951/synapse978-65-88890-66-0_4",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Formação Transversal em Empreendedorismo e Inovação",
+    "ano": 2025,
+    "tipo": "Capítulo de livro publicado",
+    "autores": [
+     {
+      "n": "Magalhães, H. A."
+     },
+     {
+      "n": "Pereira, A. C. M."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Almeida, V."
+     },
+     {
+      "n": "Andrade, M. V."
+     }
+    ],
+    "veiculo": "In: Terezinha Cristina da Costa. (Org.). Formações transversais. 1ed. Belo Horizonte: Editora UFMG, 2025, v. 1, p. 97-112",
+    "volume": "1",
+    "paginas": "97–112",
+    "doi": "10.7476/9786588592649.0009",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "A Feasibility Study of a Hybrid Approach Using FES and a Mechanical Orthosis to Restore Hand Movements in Individuals with Tetraplegia",
+    "ano": 2024,
+    "tipo": "Capítulo de livro publicado",
+    "autores": [
+     {
+      "n": "Bonfim, J. P. F."
+     },
+     {
+      "n": "Coste, C. A."
+     },
+     {
+      "n": "Fattal, C."
+     },
+     {
+      "n": "Ferreira, F. M. R. M."
+     },
+     {
+      "n": "Trotobas, C."
+     },
+     {
+      "n": "van Petten, A. M. V. N."
+     },
+     {
+      "n": "de Faria Moraes, M. R."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Biosystems & Biorobotics. 1ed.: Springer Nature Switzerland, 2024, v. 32, p. 147-150",
+    "volume": "32",
+    "paginas": "147–150",
+    "doi": "10.1007/978-3-031-77584-0_29",
+    "idioma": "Português",
+    "orcid": true
+   },
+   {
+    "titulo": "Programmable Multichannel Neuromuscular Electrostimulation System: A Universal Platform for Functional Electrical Stimulation",
+    "ano": 2022,
+    "tipo": "Capítulo de livro publicado",
+    "autores": [
+     {
+      "n": "Magalhaes, T."
+     },
+     {
+      "n": "Martins, A. F. V."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "In: Ratko Magjarevic. (Org.). IFMBE Proceedings Book Series. 1ed.: 2022, v. 83, p. 1371-1377",
+    "volume": "83",
+    "paginas": "1371–1377",
+    "doi": "10.1007/978-3-030-70601-2_203",
+    "idioma": "Português",
+    "orcid": true
+   },
+   {
+    "titulo": "A Educação Interprofissional e o Trabalho Colaborativo na Busca de Inovação Tecnológica em Diagnósticos por meio de Correntes Elétricas para o Enfrentamento da Neuropatia do Pé Diabético",
+    "ano": 2021,
+    "tipo": "Capítulo de livro publicado",
+    "autores": [
+     {
+      "n": "Fachin-Martins"
+     },
+     {
+      "n": "Maciel, M."
+     },
+     {
+      "n": "Borges, D. L."
+     },
+     {
+      "n": "Carvalho, H. S."
+     },
+     {
+      "n": "Pinho, D. L. M."
+     },
+     {
+      "n": "Silva, P."
+     },
+     {
+      "n": "Paula, W. A."
+     },
+     {
+      "n": "Alcantara, F. G."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "In: Cicília Raquel Maia Leite, Maria Cândida Ribeiro Parisi, Mário Fabrício Fleury Rosa. (Org.). Interdisciplinaridade no contexto das doenças dos pés no diabetes: tratamentos clínicos, políticas públicas e tecnologia em saúde. 1ed. Mossoró, RN: EDUERN, 2021, v. 1, p. 387-420",
+    "volume": "1",
+    "paginas": "387–420",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "A COVID-19 NO BRASIL: ciência, inovação tecnológica e políticas públicas - Volume 1",
+    "ano": 2020,
+    "tipo": "Livro publicado",
+    "autores": [
+     {
+      "n": "Domínguez, A. G. D."
+     },
+     {
+      "n": "Santos, A. R."
+     },
+     {
+      "n": "Valladares, A. C. A."
+     },
+     {
+      "n": "Dias, B. N."
+     },
+     {
+      "n": "Areda, C. A."
+     },
+     {
+      "n": "Gillo, C."
+     },
+     {
+      "n": "Souza, C. D. F."
+     },
+     {
+      "n": "Avila, C. F. D."
+     },
+     {
+      "n": "Amorim, C."
+     },
+     {
+      "n": "Galato, D."
+     },
+     {
+      "n": "Carvalho, D. B. B."
+     },
+     {
+      "n": "Lago, D. M. S. K."
+     },
+     {
+      "n": "Merchan-, H."
+     },
+     {
+      "n": "Martins, E. F."
+     },
+     {
+      "n": "Silva, E. V."
+     },
+     {
+      "n": "Reis, F. C. M."
+     },
+     {
+      "n": "Chaves, G."
+     },
+     {
+      "n": "Silva, G. V."
+     },
+     {
+      "n": "Joanitti, G. A."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Et.al"
+     }
+    ],
+    "doi": "10.24824/978655578433.6",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Development of Equipment for Automatic Diagnosis of the Neuromuscular Condition",
+    "ano": 2019,
+    "tipo": "Capítulo de livro publicado",
+    "autores": [
+     {
+      "n": "Bispo, J."
+     },
+     {
+      "n": "Silva, P. O. S."
+     },
+     {
+      "n": "Durigan, J. L. Q."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "In: CostaFelix, R (CostaFelix, R); Machado, JC (Machado, JC); Alvarenga, AV (Alvarenga, AV). (Org.). IFMBE Proceedings. 1ed.: Springer Singapore, 2019, v. 70, p. 439-444",
+    "volume": "70",
+    "paginas": "439–444",
+    "doi": "10.1007/978-981-13-2119-1_67",
+    "idioma": "Português",
+    "orcid": true
+   },
+   {
+    "titulo": "Overview of FES-Assisted Cycling Approaches and Their Benefits on Functional Rehabilitation and Muscle Atrophy",
+    "ano": 2018,
+    "tipo": "Capítulo de livro publicado",
+    "autores": [
+     {
+      "n": "Rabelo, M."
+     },
+     {
+      "n": "de Moura Jucá, R. V. B."
+     },
+     {
+      "n": "Lima, L. A. O."
+     },
+     {
+      "n": "Resende-Martins, H.",
+      "eu": true
+     },
+     {
+      "n": "Bó, A. P. L."
+     },
+     {
+      "n": "Fattal, C."
+     },
+     {
+      "n": "Azevedo-Coste, C."
+     },
+     {
+      "n": "Fachin-Martins, E."
+     }
+    ],
+    "veiculo": "Advances in Experimental Medicine and Biology. 1ed.: Springer Singapore, 2018, v. 1088, p. 561-583",
+    "volume": "1088",
+    "paginas": "561–583",
+    "doi": "10.1007/978-981-13-1435-3_26",
+    "idioma": "Português",
+    "orcid": true
+   },
+   {
+    "titulo": "Soluções Tecnológicas que incorporam estimulação elétrica funcional de músculos paralisados como mecanismo propulsor de produtos assistivos para pessoas com paraplegia",
+    "ano": 2018,
+    "tipo": "Capítulo de livro publicado",
+    "autores": [
+     {
+      "n": "Fachin-Martins"
+     },
+     {
+      "n": "Guimaraes, J. A."
+     },
+     {
+      "n": "Lopes, A. C. G."
+     },
+     {
+      "n": "Ramalho, S. H."
+     },
+     {
+      "n": "Fonseca, L. O."
+     },
+     {
+      "n": "Bo, A. P. L."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Durigan, J. L. Q."
+     },
+     {
+      "n": "Coste, C. A."
+     }
+    ],
+    "veiculo": "In: Cristiane Souza Garcia; Lívia Dumont Facchinetti. (Org.). PROFISIO Fisioterapia Neurofuncional. 1ed. Porto Alegre: Artmed/Panamericana Editora Ltda, 2018, v. 2, p. 33-90",
+    "volume": "2",
+    "paginas": "33–90",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Tecnologia - Aplicação de Músculos Artificiais pneumáticos em uma órtese para quadril",
+    "ano": 2004,
+    "tipo": "Capítulo de livro publicado",
+    "autores": [
+     {
+      "n": "Vimieiro, C. B. S."
+     },
+     {
+      "n": "Nascimento, B. G."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Nagem, D. A. P."
+     },
+     {
+      "n": "Pinotti, M."
+     }
+    ],
+    "veiculo": "In: Werthein; Cecilia Braslavsky; Juan Carlos Tedesco; Adama Ouane; Celio da Cunha. (Org.). Reconhecer Diferenças - Construir Resultados. 1ed. Brasília-DF: UNESCO - Organização das Nações Unidas para a Educação, a Ciência e a Cultura, 2004, v. único, p. 515-522",
+    "volume": "único",
+    "paginas": "515–522",
+    "idioma": "Português"
+   }
+  ],
+  "anais": [
+   {
+    "titulo": "Evolução de fatores psicológicos de um indivíduo com lesão medular durante a preparação para competir no CYBATHLON 2024: Um estudo de caso único",
+    "ano": 2025,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Boson, K. M."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Polese, J. C."
+     }
+    ],
+    "veiculo": "Anais do VIII Congresso Brasileiro de Fisioterapia Neurofuncional",
+    "volume": "18",
+    "paginas": "44–44",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Evolução do controle de tronco de um indivíduo com lesão medular durante a preparação para competir no CYBATHLON 2024: Um estudo de caso único",
+    "ano": 2025,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Boson, K. M."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Polese, J. C."
+     }
+    ],
+    "veiculo": "Anais do VIII Congresso Brasileiro de Fisioterapia Neurofuncional",
+    "volume": "18",
+    "paginas": "45–45",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Finite element analysis of the mechanical structure of an hybrid orthosis",
+    "ano": 2023,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Paz, F."
+     },
+     {
+      "n": "Caetano, A."
+     },
+     {
+      "n": "Carvalho Barbosa Costa, M."
+     },
+     {
+      "n": "Fernandes Bonfim, J. P."
+     },
+     {
+      "n": "de Paula Rúbio, G."
+     },
+     {
+      "n": "Ferreira, F. M. R. M."
+     },
+     {
+      "n": "Oliveira da Fonseca, L."
+     },
+     {
+      "n": "Martins, H.",
+      "eu": true
+     },
+     {
+      "n": "Vimieiro, C."
+     }
+    ],
+    "veiculo": "Proceedings of the 27th International Congress of Mechanical Engineering",
+    "volume": "1",
+    "doi": "10.26678/abcm.cobem2023.cob2023-1326",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Development and Validation of a New Hardware for a Somatosensorial Electrical Stimulator Based on Howland Current-Source Topology",
+    "ano": 2022,
+    "veiculo": "IFMBE Proceedings",
+    "doi": "10.1007/978-3-030-70601-2_151",
+    "orcid": true,
+    "fonte": "orcid",
+    "autores": [
+     {
+      "n": "Almeida, L. V."
+     },
+     {
+      "n": "de Paula, W. A."
+     },
+     {
+      "n": "Zanetti, R."
+     },
+     {
+      "n": "Beda, A."
+     },
+     {
+      "n": "Martins, H. R."
+     }
+    ]
+   },
+   {
+    "titulo": "Development of a portable labor-contraction monitor based on mechanomyography",
+    "ano": 2022,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Chaves, J. N."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Yehia, H. C."
+     }
+    ],
+    "veiculo": "Anais do XXII Simpósio Brasileiro de Computação Aplicada à Saúde",
+    "volume": "1",
+    "paginas": "1–6",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Development and Validation of a New Hardware for a Somatossensorial Electrical Stimulator Based on Howland Current-Source Topology",
+    "ano": 2020,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Almeida, L. V."
+     },
+     {
+      "n": "de Paula, W. A."
+     },
+     {
+      "n": "Zanetti, R."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anais do XXVII Congresso Brasileiro de Engenharia Biomédica",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Intermittent Suctioning For Patients Under Artificial Ventilation: A Digital Model Study",
+    "ano": 2020,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Medice, F. V."
+     },
+     {
+      "n": "Pereira, M. C. B."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Neto, A."
+     }
+    ],
+    "veiculo": "Anais do XXVII Congresso Brasileiro de Engenharia Biomédica",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Programmable Multichannel Neuromuscular Electrostimulation System: A Universal Platform for Functional Electrical Stimulation",
+    "ano": 2020,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Magalhaes, T."
+     },
+     {
+      "n": "Martins, A. F. V."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anais do XXVII Congresso Brasileiro de Engenharia Biomédica",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Could electrical impedance myography predict muscle contraction to make FES-assisted task safer?",
+    "ano": 2019,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Milanez, M."
+     },
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "Bessa, M."
+     },
+     {
+      "n": "Fachin-Martins"
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "International Functional Electrical Stimulation Society",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Could the Electrical Diagnosis predict electrical current intensity to contract quadriceps during FES-assisted cycling for individuals with Spinal Cord Injury?",
+    "ano": 2019,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Lobato, D."
+     },
+     {
+      "n": "Rocha, K. P."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fattal, C."
+     },
+     {
+      "n": "Coste, C. A."
+     },
+     {
+      "n": "Fachin-Martins"
+     }
+    ],
+    "veiculo": "9th International IEEE EMBS Conference on Neural Engineering (NER 19)",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Immediate Effect of the FES-Assisted Cycling on the Responsiveness of the Quadriceps Assessed by Electrical Diagnosis for Individual with Spinal Cord Injury: A Non-Randomized Clinical Trial",
+    "ano": 2019,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Santos, B. F."
+     },
+     {
+      "n": "Borges, D. L."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fattal, C."
+     },
+     {
+      "n": "Azevedo-Coste, C."
+     },
+     {
+      "n": "Fachin-Martins"
+     }
+    ],
+    "veiculo": "9th International IEEE EMBS Conference on Neural Engineering (NER 19)",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Insights from FES-assisted cycling with contraction detected by electrical im-pedance myography",
+    "ano": 2019,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Magalhaes, T."
+     },
+     {
+      "n": "de Paula, W. A."
+     },
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "Lobato, D."
+     },
+     {
+      "n": "Coste, C. A."
+     },
+     {
+      "n": "Fachin-Martins"
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "International Functional Electrical Stimulation Society",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Maximal respiratory pressures at functional residual capacity-FRC: test-retest and inter-rater reliability, and comparison to total lung capacity-TLC and residual volume-RV",
+    "ano": 2019,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Silveira, B."
+     },
+     {
+      "n": "Pereira, M."
+     },
+     {
+      "n": "Cardoso, D."
+     },
+     {
+      "n": "Pereira, H."
+     },
+     {
+      "n": "Martins, H.",
+      "eu": true
+     },
+     {
+      "n": "Parreira, V."
+     }
+    ],
+    "veiculo": "Physiotherapists",
+    "volume": "54",
+    "paginas": "PA1155",
+    "doi": "10.1183/13993003.congress-2019.pa1155",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Percepções de acadêmicos e potenciais usuários de palmilha inovadora para condição hemiparética",
+    "ano": 2019,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Silva, L. K. C."
+     },
+     {
+      "n": "Rabelo, M."
+     },
+     {
+      "n": "Lima, L. A. O."
+     },
+     {
+      "n": "de Moura Jucá, R. V. B."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fachin-Martins"
+     }
+    ],
+    "veiculo": "Anais do V Congresso Brasileiro de Fisioterapia Neurofuncional",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Pressões respiratórias máximas em nível de capacidade residual funcional: Avaliação das propriedades de medida e comparação entre as medidas realizadas em capacidade pulmonar total e em volume residual",
+    "ano": 2019,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Cardoso, D. R."
+     },
+     {
+      "n": "Parreira, V. F."
+     },
+     {
+      "n": "Silveira, B. M."
+     },
+     {
+      "n": "Pereira, M. C. B."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anais do XXVIII Semana de Iniciação Científica",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Somatosensory Electrical Stimulator for Assessment of Current Perception Threshold at Different Frequencies",
+    "ano": 2019,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Paula, W. A."
+     },
+     {
+      "n": "Almeida, L. V."
+     },
+     {
+      "n": "Fachin-Martins, E."
+     },
+     {
+      "n": "Zanetti, R."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "The 5th World Congress on Electrical Engineering and Computer Systems and Science",
+    "doi": "10.11159/icbes19.112",
+    "idioma": "Português",
+    "orcid": true
+   },
+   {
+    "titulo": "Towards FES-assisted cycling as a therapeutic device to restore paralyzed muscles post-stroke hemiparesis",
+    "ano": 2019,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "de Paula, W. A."
+     },
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "Silveira, J."
+     },
+     {
+      "n": "Fachin-Martins"
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "International Functional Electrical Stimulation Society",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Desenvolvimento de estimulador elétrico neuromuscular automático e específico para pacientes criticamente enfermos",
+    "ano": 2018,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Silva, P."
+     },
+     {
+      "n": "Bispo, J."
+     },
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "Durigan, J. L. Q."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anais do XIX Simpósio Internacional de Fisioterapia em Terapia Intensiva",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Development of Equipment for Automatic Diagnosis of the Neuromuscular Condition",
+    "ano": 2018,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Bispo, J."
+     },
+     {
+      "n": "Durigan, J. L. Q."
+     },
+     {
+      "n": "Silva, P."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anais do XXVI Congresso Brasileiro de Engenharia Biomédica",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Efeitos metabólicos, ventilatórios e cardiovasculares de um novo equipamento de cicloergometria com estimulação elétrica funcional: MOBITRONICS FES-cycling®",
+    "ano": 2018,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Costa, M. F. L."
+     },
+     {
+      "n": "Silva, P."
+     },
+     {
+      "n": "Werlang, L. A."
+     },
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anais do XIX Simpósio Internacional de Fisioterapia em Terapia Intensiva",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Análise matemática da fadiga muscular em indivíduos saudáveis durante contrações voluntárias",
+    "ano": 2017,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Martins, A. F."
+     },
+     {
+      "n": "Lana, F. M."
+     },
+     {
+      "n": "Torres, F."
+     },
+     {
+      "n": "Takahashi, C. C."
+     },
+     {
+      "n": "Amaral, G. M."
+     },
+     {
+      "n": "Kozan, R."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anais do V Congresso Brasileiro de Eletromiografia e Cinesiologia | X Simpósio de Engenharia Biomédica",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Desenvolvimento de um Estimulador Elétrico Funcional Portátil para Auxílio da Marcha de Sujeitos Hemiplégicos",
+    "ano": 2017,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Magalhaes, T."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Torres, F."
+     },
+     {
+      "n": "Silva, D. R."
+     },
+     {
+      "n": "Moura, S."
+     }
+    ],
+    "veiculo": "Anais do VIII Simpósio de Instrumentação e Imagens Médicas (SIIM) / VII Simpósio de Processamento de Sinais (SPS)",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Development of a computational system for monitoring respiratory airflow, pressure, and volume estimation",
+    "ano": 2017,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Oliveira, B."
+     },
+     {
+      "n": "Pereira, M."
+     },
+     {
+      "n": "Latorre, H."
+     },
+     {
+      "n": "Noce, I."
+     },
+     {
+      "n": "Beda, A."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anales Del Xxi Congreso Argentino de Bioingeniería - Sabi 2017",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Development of Maximal Respiratory Pressures Measurement System at Functional Residual Capacity Level",
+    "ano": 2017,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Pereira, M."
+     },
+     {
+      "n": "Lana, F. M."
+     },
+     {
+      "n": "Latorre, H."
+     },
+     {
+      "n": "Silveira, B."
+     },
+     {
+      "n": "Torres, F."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anales Del Xxi Congreso Argentino de Bioingeniería - Sabi 2017",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Wireless data acquisition system of electromyography using PSoC",
+    "ano": 2017,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Caliari, D. O."
+     },
+     {
+      "n": "Lana, F. M."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Kozan, R."
+     }
+    ],
+    "veiculo": "Anales Del Xx Congreso Argentino de Bioingeniería - Sabi 2017",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Estudo de diferentes topologias de fontes de corrente para aplicações em eletroestimulação",
+    "ano": 2016,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Mitraud, T."
+     },
+     {
+      "n": "Silva, D. R."
+     },
+     {
+      "n": "Gomes, T."
+     },
+     {
+      "n": "Carvalho, L. F."
+     },
+     {
+      "n": "Zanetti, R."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Ananis do XXV Congresso Brasileiro de Engenharia Biomédica CBEB 2016",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Proposta de avaliação da capacidade de discriminação sensorial a diferentes estímulos elétricos senoidais",
+    "ano": 2016,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Bispo, J."
+     },
+     {
+      "n": "de Paula, W. A."
+     },
+     {
+      "n": "Santos, C. C."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anais do XXV Congresso Brasileiro de Engenharia Biomédica CBEB 2016",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Current perception threshold through sinusoidal electrical stimulation at different frequencies in a comparative assessment for subjects affected and non-affected by diabetes mellitus",
+    "ano": 2015,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Oliveira, F. B."
+     },
+     {
+      "n": "Fachin-Martins, E."
+     },
+     {
+      "n": "Couto-Paz, C. C. S."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     },
+     {
+      "n": "Coste, C. A."
+     }
+    ],
+    "veiculo": "2015 7th International IEEE/EMBS Conference on Neural Engineering (NER)",
+    "paginas": "906",
+    "doi": "10.1109/ner.2015.7146772",
+    "idioma": "Português",
+    "orcid": true
+   },
+   {
+    "titulo": "Aquisição de potencial evocado somatossensitivo eliciado por corrente com forma de onda arbitrária",
+    "ano": 2012,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Zanetti, R."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Provenzano, F."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "Anais do XXIII Congresso de Engenharia Biomédica.",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Curva do Limiar de sensibilidade a Corrente Elétrica Senoidal entre 1 e 3000Hz",
+    "ano": 2011,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     },
+     {
+      "n": "Santos, C. C."
+     }
+    ],
+    "veiculo": "Anais del VI Congreso del CLA-IFCN; Congreso da SBNC y Reuniao Anual da LBE",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Sistema computadorizado de estimulação térmica",
+    "ano": 2011,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Collina, D. D."
+     },
+     {
+      "n": "Rodrigues, T. V."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anais del VI Congreso del CLA-IFCN; Congreso da SBNC y Reuniao Anual da LBE",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Tempo de Varredura para Monitorar Múltiplas Respostas Auditivas em Regime Permanente Utilizando o Teste F Espectral",
+    "ano": 2011,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Santos, T."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Abdo, F."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "Anais do XXIII Congresso da SBNC e LBE",
+    "paginas": "31–31",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Comparação dos Potenciais Evocados Miogênicos Vestibulares Auditivo e Galvânico em Sujeitos Normais",
+    "ano": 2010,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Warnert"
+     },
+     {
+      "n": "Goncalves, D. U."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Provenzano, F."
+     },
+     {
+      "n": "Cunha, L. C. M."
+     },
+     {
+      "n": "Villarroel, M. F."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "Anais do 40o Congresso Brasileiro de Otorrinolaringologia",
+    "volume": "76",
+    "paginas": "5–5",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Desenvolvimento de sistema para neuroestimulação elétrica com forma de onda arbitrária",
+    "ano": 2008,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Provenzano, F."
+     },
+     {
+      "n": "Romao, M. W."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     },
+     {
+      "n": "Massessini, M."
+     }
+    ],
+    "veiculo": "Anais do XXI Congresso Brasileiro de Engenharia Biomédica",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Kit didático para aquisição de sinais biológicos em laboratórios de ensino",
+    "ano": 2008,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Zanetti, R."
+     },
+     {
+      "n": "Machado Filho, T. Q."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "Anais do 1º Congresso Nacional de Saúde da Faculdade de Medicina da UFMG.",
+    "volume": "18",
+    "paginas": "36–36",
+    "idioma": "Bretão"
+   },
+   {
+    "titulo": "Sistema para estudo do potencial evocado auditivo em regime permanente",
+    "ano": 2008,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Romao, M. W."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Provenzano, F."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     },
+     {
+      "n": "Souza, D. P. M."
+     }
+    ],
+    "veiculo": "Anais do XXI Congresso Brasileiro de Engenharia Biomédica",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Sistema portátil para sinais biomédicos de baixa resolução",
+    "ano": 2008,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Machado Filho, T. Q."
+     },
+     {
+      "n": "Zanetti, R."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "Anais do XXI Congresso Brasileiro de Engenharia Biomédica",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Desenvolvimento de um sistema medidor de bioimpedância",
+    "ano": 2007,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Ferreira, G. S."
+     },
+     {
+      "n": "Mendes, M."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "Anais da XVI SEMANA DE INICIAÇÃO CIENTÍFICA DA UFMG",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Estimulador com forma de onda arbitrária para estudo do potencial evocado auditivo",
+    "ano": 2007,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Romao, M. W."
+     },
+     {
+      "n": "Provenzano, F."
+     },
+     {
+      "n": "Souza, D. P. M."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "XVI Congreso Argentino de Bioingeniería y V Jornadas de Ingeniería Clínica",
+    "volume": "1",
+    "paginas": "1–5",
+    "idioma": "Inglês"
+   },
+   {
+    "titulo": "Sistema embutido para aquisição de sinais biológicos utilizando um microcontrolador",
+    "ano": 2007,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Oliveira-Junior, M."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "Anais da Xvi Semana de Iniciação Científica da UFMG",
+    "volume": "1",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Formação Complementar em Engenharia Biomédica da Universidade Federal de Minas Gerais",
+    "ano": 2006,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Tierra-Criollo, C. J."
+     },
+     {
+      "n": "Gomes, M. D."
+     },
+     {
+      "n": "Guimaraes, H. N."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Camelo, P. M."
+     },
+     {
+      "n": "Moreira, A. F."
+     }
+    ],
+    "veiculo": "Anais do XX Congresso Brasileiro de Engenharia Biomédica",
+    "paginas": "5–8",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Neuro-estimulador com forma de onda senoidal",
+    "ano": 2006,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Ladeira, S. H. V."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Schultz, O. F. L."
+     },
+     {
+      "n": "Manzano, G. M."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "Anais do IV Congresso Ibero-americano sobre tecnologias de apoio a portadores de deficiência",
+    "volume": "1",
+    "paginas": "AH251–AH253",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Neuro-Estimulador de Corrente com Forma de Onda Arbitrária",
+    "ano": 2006,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Ladeira, S. H. V."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     },
+     {
+      "n": "Oliveira-Junior, M."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "veiculo": "Anais da XV Semana de Iniciação Científica da Universidade Federal de Minas Gerais",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Characteristic curves of pneumatic muscle for the use in the UFMG exoskeleton",
+    "ano": 2005,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Nagem, D. A. P."
+     },
+     {
+      "n": "Nascimento, B. G."
+     },
+     {
+      "n": "Vimieiro, C. B. S."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Schultz, O. F. L."
+     },
+     {
+      "n": "Pinotti, M."
+     }
+    ],
+    "veiculo": "Proceedings of the 18th International Congress of Mechanical Engineering",
+    "volume": "1",
+    "paginas": "1–8",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Desenvolvimento de uma órtese funcional para mão",
+    "ano": 2005,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Meneses, K. V. P."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Pinotti, M."
+     },
+     {
+      "n": "Santos, M. F."
+     },
+     {
+      "n": "Rocha, D. N."
+     },
+     {
+      "n": "Schultz, O. F. L."
+     }
+    ],
+    "veiculo": "Anais do IX Congresso Brasileiro de Terapia Ocupacional",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Development of a functional hand orthosis",
+    "ano": 2005,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Meneses, K. V. P."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Rocha, D. N."
+     },
+     {
+      "n": "Santos, M. F."
+     },
+     {
+      "n": "Schultz, O. F. L."
+     },
+     {
+      "n": "Pinotti, M."
+     }
+    ],
+    "veiculo": "Proceedings of the 18th International Congress of Mechanical Engineering",
+    "volume": "1",
+    "paginas": "1–8",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Development of a hip orthosis using pneumatic artificial muscles to control the joint rotation",
+    "ano": 2005,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Vimieiro, C. B. S."
+     },
+     {
+      "n": "Nascimento, B. G."
+     },
+     {
+      "n": "Nagem, D. A. P."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Amaral, G. M."
+     },
+     {
+      "n": "Pinotti, M."
+     }
+    ],
+    "veiculo": "Proceedings of the 18th International Congress of Mechanical Engineering",
+    "volume": "1",
+    "paginas": "1–8",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Development of the joint position system for controlling the exoeskeleton based on pneumatic muscles",
+    "ano": 2005,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Nascimento, B. G."
+     },
+     {
+      "n": "Nagem, D. A. P."
+     },
+     {
+      "n": "Vimieiro, C. B. S."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Pinotti, M."
+     },
+     {
+      "n": "Santos, M. F."
+     }
+    ],
+    "veiculo": "Proceedings of the 18th International Congress of Mechanical Engineering",
+    "volume": "1",
+    "paginas": "1–8",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Uso do DSP para a construção de um Neuro-Estimulador",
+    "ano": 2005,
+    "tipo": "Resumo",
+    "autores": [
+     {
+      "n": "Ladeira, S. H. V."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "veiculo": "Anais da XIV Semana de Iniciação Científica da Universidade Federal de Minas Gerais",
+    "volume": "1",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Aplicação de Músculos Artificiais Pneumáticos em uma Órtese Para Quadril",
+    "ano": 2004,
+    "tipo": "Completo",
+    "autores": [
+     {
+      "n": "Vimieiro, C. B. S."
+     },
+     {
+      "n": "Nascimento, B. G."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Nagem, D. A. P."
+     },
+     {
+      "n": "Pinotti, M."
+     }
+    ],
+    "veiculo": "Anais do II Congresso Brasileiro de Extensão Universitária",
+    "idioma": "Português"
+   }
+  ],
+  "apresentacoes": [
+   {
+    "titulo": "A alteração da espessura ultrassonográfica do tibial anterior e do bíceps braquial acompanha as alterações do eletrodiagnóstico de estímulo (TEDE) em pacientes ventilados mecanicamente?",
+    "ano": 2024,
+    "tipo": "Simpósio",
+    "autores": [
+     {
+      "n": "Rosa, N. A. B."
+     },
+     {
+      "n": "Santos, N. S. D."
+     },
+     {
+      "n": "Santos, A. A."
+     },
+     {
+      "n": "Duarte"
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fachin-Martins"
+     },
+     {
+      "n": "Tonella, R. M."
+     },
+     {
+      "n": "Cisneros, L. L."
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Palestra sobre Novas Tecnologias em Estimulação Elétrica Neuromuscular",
+    "ano": 2022,
+    "tipo": "Conferência ou palestra",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Capacitação em novas tecnologias para eletrodiagnóstico sensorial e motor para direcionamento terapêutico e assistencial nas deficiências neurofuncionais centrais e periféricas do adulto",
+    "ano": 2019,
+    "tipo": "Conferência ou palestra",
+    "autores": [
+     {
+      "n": "Fachin-Martins"
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Could the Electrical Diagnosis predict electrical current intensity to contract quadriceps during FES-assisted cycling for individuals with Spinal Cord Injury?",
+    "ano": 2019,
+    "tipo": "Conferência ou palestra",
+    "autores": [
+     {
+      "n": "Fattal, C."
+     },
+     {
+      "n": "Santos, B. F."
+     },
+     {
+      "n": "Lobato, D."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Coste, C. A."
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Estimulação Elétrica Transcutânea: Vantagens e Riscos em sua aplicação em pacientes criticamente enfermos",
+    "ano": 2019,
+    "tipo": "Conferência ou palestra",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fachin-Martins"
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Immediate effect of the FES-assisted cycling on the responsiveness of the quadriceps assessed by Electrical Diagnosis for individual with Spinal Cord Injury: a non-randomized clinical trial",
+    "ano": 2019,
+    "tipo": "Conferência ou palestra",
+    "autores": [
+     {
+      "n": "Borges, D. L."
+     },
+     {
+      "n": "Fattal, C."
+     },
+     {
+      "n": "Coste, C. A."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fachin-Martins, E."
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Insights from FES-assisted cycling with contraction detected by electrical impedance myography",
+    "ano": 2019,
+    "tipo": "Conferência ou palestra",
+    "autores": [
+     {
+      "n": "Magalhaes, T."
+     },
+     {
+      "n": "de Paula, W. A."
+     },
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "Lobato, D."
+     },
+     {
+      "n": "Coste, C. A."
+     },
+     {
+      "n": "Fachin-Martins"
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Towards FES-assisted cycling as a therapeutic device to restore paralyzed muscles post-stroke hemiparesis",
+    "ano": 2019,
+    "tipo": "Conferência ou palestra",
+    "autores": [
+     {
+      "n": "de Paula, W. A."
+     },
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "Fachin-Martins"
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Os Desafios do Empreendedorismo Tecnológico",
+    "ano": 2014,
+    "tipo": "Seminário",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Bretão"
+   },
+   {
+    "titulo": "Microcontroladores - Introdução, Aplicação e Mercado",
+    "ano": 2013,
+    "tipo": "Seminário",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Bretão"
+   },
+   {
+    "titulo": "Introdução aos sistemas microcontrolados",
+    "ano": 2012,
+    "tipo": "Outra",
+    "autores": [
+     {
+      "n": "H. R. Martins",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Sistemas microcontrolados, aplicações e áreas do mercado",
+    "ano": 2012,
+    "tipo": "Outra",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Curva do limiar de sensibilidade a corrente elétrica senoidal entre 1 e 3000hz",
+    "ano": 2011,
+    "tipo": "Congresso",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Santos, C. C."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "idioma": "Espanhol"
+   },
+   {
+    "titulo": "Sistemas microcontrolados: Introdução, aplicação e mercado de trabalho",
+    "ano": 2011,
+    "tipo": "Seminário",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Estimulador com forma de onda arbitrária para estudo do potencial evocado auditivo",
+    "ano": 2007,
+    "tipo": "Congresso",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Romao, M. W."
+     },
+     {
+      "n": "Provenzano, F."
+     },
+     {
+      "n": "Souza, D. P. M."
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Aplicação de Músculos Artificiais Pneumáticos em uma Órteses para Quadril",
+    "ano": 2004,
+    "tipo": "Congresso",
+    "autores": [
+     {
+      "n": "Vimieiro, C. B. S."
+     },
+     {
+      "n": "Nascimento, B. G."
+     },
+     {
+      "n": "Nagem, D. A. P."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Schultz, O. F. L."
+     },
+     {
+      "n": "Pinotti, M."
+     }
+    ],
+    "idioma": "Português"
+   }
+  ],
+  "midia": [
+   {
+    "titulo": "Atleta paraplégico que treina na UFMG vai às 'olimpíadas biônicas', na Suíça",
+    "ano": 2024,
+    "tipo": "Entrevista",
+    "autores": [
+     {
+      "n": "H. R. Martins",
+      "eu": true
+     },
+     {
+      "n": "Oliveira, M. M."
+     }
+    ],
+    "url": "https://ufmg.br/comunicacao/noticias/atleta-paraplegico-que-treina-na-ufmg-vai-as-olimpiadas-bionicas-na-suica",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "PAINEL: O ecossistema empreendedor da universidade como apoiador de novos negócios de base tecnológica",
+    "ano": 2024,
+    "tipo": "Mesa redonda",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Crepalde, J. C."
+     },
+     {
+      "n": "Ribeiro, G. M."
+     }
+    ],
+    "url": "https://www.ufmg.br/inovalab/ciclo-2/",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Tecnologia desenvolvida pela UFMG leva atleta paraplégico à competição internacional",
+    "ano": 2024,
+    "tipo": "Entrevista",
+    "autores": [
+     {
+      "n": "H. R. Martins",
+      "eu": true
+     },
+     {
+      "n": "Magalhães, T. C."
+     }
+    ],
+    "url": "https://ge.globo.com/mg/noticia/2024/10/21/tecnologia-desenvolvida-pela-ufmg-leva-atleta-paraplegico-a-competicao-internacional.ghtml",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Triciclo feito por alunos da UFMG faz jovem tetraplégico pedalar",
+    "ano": 2024,
+    "tipo": "Programa",
+    "autores": [
+     {
+      "n": "H. R. Martins",
+      "eu": true
+     },
+     {
+      "n": "Boson, K. M."
+     },
+     {
+      "n": "Oliveira, M. M."
+     }
+    ],
+    "url": "https://noticias.r7.com/minas-gerais/balanco-geral-mg/video/triciclo-feito-por-alunos-da-ufmg-faz-jovem-tetraplegico-pedalar-01112024/",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Tecnologia brasileira que auxilia na recuperação de pacientes com COVID",
+    "ano": 2021,
+    "tipo": "Entrevista",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "url": "https://www.youtube.com/watch?v=Fi6vx_Yf8EY&t=9s",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "DF1 - PEDALANDO: Pesquisa une bicicleta e tecnologia na reabilitação muscular",
+    "ano": 2018,
+    "tipo": "Entrevista",
+    "autores": [
+     {
+      "n": "Fachin-Martins, E."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "url": "https://globoplay.globo.com/v/7213932/",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Fatores letais da descarga elétrica - Minuto 12:05",
+    "ano": 2016,
+    "tipo": "Entrevista",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "url": "https://www.youtube.com/watch?v=iwjLWzH57H0",
+    "idioma": "Português"
+   }
+  ],
+  "software": [
+   {
+    "titulo": "Sistema de Mapeamento de Competências da Escola de Engenharia",
+    "ano": 2024,
+    "tipo": "Programa de computador",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ]
+   },
+   {
+    "titulo": "Sistema para realização de Ciclismo Assistido por Estimulação Elétrica Funcional para sujeito Hemiplégicos/Hemiparéticos",
+    "ano": 2019,
+    "tipo": "Programa de computador",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fachin-Martins, E."
+     },
+     {
+      "n": "Rabelo, M."
+     },
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "de Paula, W. A."
+     }
+    ]
+   },
+   {
+    "titulo": "Software de controle de tecnologia assistiva para monitoramento das pressões plantares com feedback vibratório para controle postural Palmilhas Inteligentes",
+    "ano": 2019,
+    "tipo": "Programa de computador",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fachin-Martins, E."
+     },
+     {
+      "n": "Rabelo, M."
+     },
+     {
+      "n": "Magalhaes, T."
+     },
+     {
+      "n": "de Paula, W. A."
+     }
+    ]
+   },
+   {
+    "titulo": "Software de sistema para determinação do descriminante sensorial por meio de estimulação elétrica senoidal",
+    "ano": 2019,
+    "tipo": "Programa de computador",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fachin-Martins, E."
+     },
+     {
+      "n": "de Paula, W. A."
+     },
+     {
+      "n": "Santos, C. C."
+     },
+     {
+      "n": "Bispo, J."
+     },
+     {
+      "n": "Maciel, M."
+     }
+    ]
+   },
+   {
+    "titulo": "Software para controle de triciclo híbrido assistido por estimulação elétrica funcional e dotado de motor elétrico para sujeitos paraplégicos e tetraplégicos - Power Trike",
+    "ano": 2019,
+    "tipo": "Programa de computador",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fachin-Martins, E."
+     },
+     {
+      "n": "Rabelo, M."
+     },
+     {
+      "n": "Lobato, D."
+     },
+     {
+      "n": "Avelar, B. S."
+     }
+    ]
+   }
+  ],
+  "produtos": [
+   {
+    "titulo": "Dispositivo e Processo para detecção e monitoramento de contração muscular uterina baseados em mecanomiografia",
+    "ano": 2023,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Chaves, J. N."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "url": "https://ppgee.ufmg.br/diss_defesas_detalhes.php?aluno=1941",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Estimulador Neuromuscular de Alta Potência controlado por IA",
+    "ano": 2022,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Magalhaes, T. C."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "url": "https://ppgee.ufmg.br/tese_defesas_detalhes.php?aluno=1581",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Dispositivo e método de ensaios LAMP que promove a amplificação isotérmica de RNA/DNA aplicada a identificação de patógenos",
+    "ano": 2020,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "Monte-Neto, R. L."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Estimulador Somatossensorial para Avaliação da Capacidade de Discriminação Sensorial de Corrente Elétrica Senoidal em Diferentes Frequências",
+    "ano": 2019,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "de Paula, W. A."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Sistema e método para mensurar as pressões respiratórias máximas a nível de capacidade residual funcional",
+    "ano": 2019,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Pereira, M. C. B."
+     },
+     {
+      "n": "Parreira, V. F."
+     }
+    ],
+    "url": "https://ppgee.ufmg.br/diss_defesas_detalhes.php?aluno=1676",
+    "idioma": "Bretão"
+   },
+   {
+    "titulo": "Bicicleta Ergométrica para mobilização precoce de pacientes em recuperação neuromuscular por meio de ciclismo assistido",
+    "ano": 2018,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "Fachin-Martins"
+     }
+    ],
+    "idioma": "Bretão"
+   },
+   {
+    "titulo": "Eletroestimulador Neuromuscular Multicanais Programável para o Auxílio da Marcha de Pacientes Portadores de Deficiência Motora",
+    "ano": 2018,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Magalhaes, T. C."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "url": "https://ppgee.ufmg.br/diss_defesas_detalhes.php?aluno=1581",
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Sistema automatizado para diagnóstico eletrofisiológico neuromuscular não invasivo",
+    "ano": 2018,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Bispo, J."
+     }
+    ],
+    "idioma": "Bretão"
+   },
+   {
+    "titulo": "Triciclo motorizado e assistido por estimulador elétrico neuromuscular para Cicloergometria e FES-Cycling",
+    "ano": 2018,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Avelar, B. S."
+     },
+     {
+      "n": "Fachin-Martins"
+     },
+     {
+      "n": "Lobato, D."
+     }
+    ],
+    "idioma": "Bretão"
+   },
+   {
+    "titulo": "Dispositivo terapêutico para avaliação da capacidade de discriminação sensorial por meio de estimulação elétrica senoidal neurosseletiva - EELS",
+    "ano": 2017,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Zanetti, R."
+     },
+     {
+      "n": "Santos, C. C."
+     },
+     {
+      "n": "Bispo, J."
+     },
+     {
+      "n": "Fachin-Martins"
+     }
+    ],
+    "idioma": "Bretão"
+   },
+   {
+    "titulo": "AudioStim - Sistema Para e Detecção e Potenciais Evocados Somatosensitivo em Regime Permanente",
+    "ano": 2012,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Romao, M. W."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Dispositivo e Processo para a Detecção de Limiares Auditivos de Forma Objetiva com Base no Potencial Evocado em Regime Permanente",
+    "ano": 2011,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Tierra-Criollo, C. J."
+     },
+     {
+      "n": "Romao, M. W."
+     },
+     {
+      "n": "H. R. Martins",
+      "eu": true
+     },
+     {
+      "n": "Cruz Neto, A. A. S."
+     },
+     {
+      "n": "Souza, D. P. M."
+     },
+     {
+      "n": "Provenzano, F."
+     }
+    ],
+    "idioma": "Bretão"
+   },
+   {
+    "titulo": "Equipamento para avaliação pisico-física do limiar de sensibilidade de fibras nervosas",
+    "ano": 2008,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Tierra-Criollo, C. J."
+     },
+     {
+      "n": "H. R. Martins",
+      "eu": true
+     },
+     {
+      "n": "Provenzano, F."
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Estimulador Auditivo com Forma de Onda Arbitrária",
+    "ano": 2008,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Tierra-Criollo, C. J."
+     },
+     {
+      "n": "Romao, M. W."
+     },
+     {
+      "n": "Cruz Neto, A. A. S."
+     },
+     {
+      "n": "H. R. Martins",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Neuro-estimulador de Corrente com forma de onda arbitrária",
+    "ano": 2007,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Tierra-Criollo, C. J."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Provenzano, F."
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Ortese Funcional para mao acionada por dispositivo eletrico",
+    "ano": 2005,
+    "tipo": "Protótipo",
+    "autores": [
+     {
+      "n": "Meneses, K. V. P."
+     },
+     {
+      "n": "Pinotti, M."
+     },
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Santos, M. F."
+     },
+     {
+      "n": "Schultz, O. F. L."
+     },
+     {
+      "n": "Rocha, D. N."
+     }
+    ],
+    "idioma": "Português"
+   }
+  ],
+  "cursos": [
+   {
+    "titulo": "MINICURSO - Uso da Estimulação Elétrica Neuromuscular para Ganho de Força e suas aplicações em Tecnologias Assistivas",
+    "ano": 2020,
+    "tipo": "Aperfeiçoamento",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Malgaxe"
+   },
+   {
+    "titulo": "Aplicação prática de estimulação elétrica neuromuscular em pacientes criticamente enfermos",
+    "ano": 2019,
+    "tipo": "Aperfeiçoamento",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Fachin-Martins"
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Sistemas microcontrolados",
+    "ano": 2011,
+    "tipo": "Aperfeiçoamento",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Sistemas microcontrolados",
+    "ano": 2010,
+    "tipo": "Aperfeiçoamento",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Curso: Sistemas microcontrolados baseados no pic18f4550",
+    "ano": 2009,
+    "tipo": "Aperfeiçoamento",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   },
+   {
+    "titulo": "Mini-curso: Sistemas Embebidos Aplicados en Instrumentación",
+    "ano": 2008,
+    "tipo": "Outro",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     }
+    ],
+    "idioma": "Espanhol"
+   },
+   {
+    "titulo": "Mini-curso de Instrumentação Microprocessada",
+    "ano": 2007,
+    "tipo": "Outro",
+    "autores": [
+     {
+      "n": "Henrique Resende Martins",
+      "eu": true
+     }
+    ],
+    "idioma": "Português"
+   }
+  ],
+  "outras": [
+   {
+    "titulo": "Dispositivo e processo para a detecção de potenciais evocados somato-sensitivos em regime permanente",
+    "ano": 2012,
+    "tipo": "Depósito de Patente",
+    "autores": [
+     {
+      "n": "Martins, H. R.",
+      "eu": true
+     },
+     {
+      "n": "Tierra-Criollo, C. J."
+     },
+     {
+      "n": "Zanetti, R."
+     }
+    ],
+    "idioma": "Português"
+   }
+  ]
+ },
+ "patentes": [
+  {
+   "titulo": "Cegradee 2.0",
+   "tipo": "Marca",
+   "ano": 2025,
+   "numero": "938966979",
+   "instituto": "INPI",
+   "situacao": null,
+   "concessao": null
+  },
+  {
+   "titulo": "ConectEE - Mapeamento de competências da escola de Engenharia UFMG",
+   "tipo": "Marca",
+   "ano": 2025,
+   "numero": "939134209",
+   "instituto": "INPI",
+   "situacao": null,
+   "concessao": null
+  },
+  {
+   "titulo": "Coworking EE-UFMG",
+   "tipo": "Marca",
+   "ano": 2025,
+   "numero": "939109417",
+   "instituto": "INPI",
+   "situacao": null,
+   "concessao": null
+  },
+  {
+   "titulo": "Logomarca Escola de Engenharia UFMG",
+   "tipo": "Marca",
+   "ano": 2025,
+   "numero": "938969099",
+   "instituto": "INPI",
+   "situacao": null,
+   "concessao": null
+  },
+  {
+   "titulo": "NEUROFIT - Sistema para Aplicação Remota de Protocolos de Treinamento de Eletrofitness com Monitoramento Inteligente e Segurança Integrada, Usando Veste de Tecido Condutivo Dryfit e Estímulos Elétricos por Campo Elétrico Circular",
+   "tipo": "Patente",
+   "ano": 2025,
+   "numero": "BR20202500313",
+   "instituto": "INPI",
+   "situacao": "Depósito",
+   "concessao": null
+  },
+  {
+   "titulo": "SIMCC - Sistema de Mapeamento de Competências Científicas da Bahia",
+   "tipo": "Marca",
+   "ano": 2025,
+   "numero": "939484560",
+   "instituto": "INPI",
+   "situacao": null,
+   "concessao": null
+  },
+  {
+   "titulo": "Vitrine Patrimônio - EEUFMG",
+   "tipo": "Marca",
+   "ano": 2025,
+   "numero": "939118467",
+   "instituto": "INPI",
+   "situacao": null,
+   "concessao": null
+  },
+  {
+   "titulo": "Sistema de Mapeamento de Competências da Escola de Engenharia",
+   "tipo": "Programa de computador",
+   "ano": 2024,
+   "numero": "PC20250025-4",
+   "instituto": "INPI",
+   "situacao": "Concessão",
+   "concessao": "2025-08-14"
+  },
+  {
+   "titulo": "Dispositivo e Processo para detecção e monitoramento de contração muscular uterina baseados em mecanomiografia",
+   "tipo": "Patente",
+   "ano": 2023,
+   "numero": "BR1020230110380",
+   "instituto": "INPI",
+   "situacao": "Pedido do Exame",
+   "concessao": null
+  },
+  {
+   "titulo": "Dispositivo e método de ensaios LAMP que promove a amplificação isotérmica de RNA/DNA aplicada a identificação de patógenos",
+   "tipo": "Patente",
+   "ano": 2020,
+   "numero": "BR1020200166620",
+   "instituto": "INPI",
+   "situacao": "Depósito",
+   "concessao": null
+  },
+  {
+   "titulo": "Sistema para realização de Ciclismo Assistido por Estimulação Elétrica Funcional para sujeito Hemiplégicos/Hemiparéticos",
+   "tipo": "Programa de computador",
+   "ano": 2019,
+   "numero": "BR512019002870-8",
+   "instituto": "INPI",
+   "situacao": "Concessão",
+   "concessao": "2019-12-17"
+  },
+  {
+   "titulo": "Software de controle de tecnologia assistiva para monitoramento das pressões plantares com feedback vibratório para controle postural Palmilhas Inteligentes",
+   "tipo": "Programa de computador",
+   "ano": 2019,
+   "numero": "BR512019002867-8",
+   "instituto": "INPI",
+   "situacao": "Concessão",
+   "concessao": "2019-12-17"
+  },
+  {
+   "titulo": "Software de sistema para determinação do descriminante sensorial por meio de estimulação elétrica senoidal",
+   "tipo": "Programa de computador",
+   "ano": 2019,
+   "numero": "BR512019002869-4",
+   "instituto": "INPI",
+   "situacao": "Concessão",
+   "concessao": "2019-12-17"
+  },
+  {
+   "titulo": "Software para controle de triciclo híbrido assistido por estimulação elétrica funcional e dotado de motor elétrico para sujeitos paraplégicos e tetraplégicos - Power Trike",
+   "tipo": "Programa de computador",
+   "ano": 2019,
+   "numero": "BR512019002808-2",
+   "instituto": "INPI",
+   "situacao": "Concessão",
+   "concessao": "2019-12-10"
+  },
+  {
+   "titulo": "Turbina Eólica de Eixo Vertical para Impulso Mecânico e Geração de Energia",
+   "tipo": "Patente",
+   "ano": 2019,
+   "numero": "BR1020190275243",
+   "instituto": "INPI",
+   "situacao": "Concessão",
+   "concessao": "2025-02-18"
+  },
+  {
+   "titulo": "Dispositivo para eletroestimulação neuromuscular de longa duração multicanais com recalibração por meio de biofeedback",
+   "tipo": "Patente",
+   "ano": 2017,
+   "numero": "BR102017026510",
+   "instituto": "inpi",
+   "situacao": "Depósito",
+   "concessao": null
+  },
+  {
+   "titulo": "Dispositivo e Processo Para e Detecção e Potenciais Evocados Somatosensitivo em Regime Permanente",
+   "tipo": "Patente",
+   "ano": 2012,
+   "numero": "BR1020120172321",
+   "instituto": "INPI",
+   "situacao": "Depósito",
+   "concessao": null
+  },
+  {
+   "titulo": "Dispositivo e Processo para a Detecção de Limiares Auditivos de Forma Objetiva com Base no Potencial Evocado em Regime Permanente",
+   "tipo": "Patente",
+   "ano": 2011,
+   "numero": "PI014110003618",
+   "instituto": "INPI",
+   "situacao": "Depósito",
+   "concessao": null
+  },
+  {
+   "titulo": "Ortese Funcional para mao acionada por dispositivo eletrico",
+   "tipo": "Patente",
+   "ano": 2005,
+   "numero": "PI05047048",
+   "instituto": "INPI",
+   "situacao": "Concessão",
+   "concessao": "2017-08-29"
+  }
+ ],
+ "orientacoes": [
+  {
+   "nome": "Melyssa Júlia Neres Faria",
+   "titulo": "Desenvolvimento de Sistema de Reabilitação Neurofuncional Baseado em FES-BCI",
+   "ano": 2025,
+   "nivel": "mestrado",
+   "andamento": true,
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "Raphael Henrique Braga Leivas",
+   "titulo": "Desenvolvimento de um atomizador para microdosimetria de fármacos",
+   "ano": 2024,
+   "nivel": "tcc",
+   "andamento": true,
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Sistemas"
+  },
+  {
+   "nome": "David Zanuncio Protil",
+   "titulo": "Desenvolvimento e validação de sistema de FES-Assisted Device acionado por interface cérebro-máquina.",
+   "ano": 2024,
+   "nivel": "ic",
+   "andamento": true,
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia Elétrica"
+  },
+  {
+   "nome": "Gustavo Augusto Pires",
+   "titulo": "Exploring Autoencoder-Based Techniques for Enhancing Brain-Computer Interface Performance",
+   "ano": 2024,
+   "nivel": "ic",
+   "andamento": true,
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Sistemas"
+  },
+  {
+   "nome": "Nicole Alves Conte Costa",
+   "titulo": "Desenvolvimento de testes eletrodiagnósticos inovadores para investigar a disfunção da excitabilidade neuromuscular em pacientes críticos: um estudo de concordância",
+   "ano": 2023,
+   "nivel": "mestrado",
+   "andamento": true,
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "Matheus Marcondes de Oliveira",
+   "titulo": "Desenvolvimento e validação de sistema de FES-Assisted Device acionado por interface cérebro-máquina",
+   "ano": 2023,
+   "nivel": "ic",
+   "andamento": true,
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "João Paulo Fernandes Bonfim",
+   "titulo": "Desenvolvimento de Órtese Híbrida de Mão e Cotovelo para Reabilitação de Pacientes Acometidos por Acidente Vascular Encefálico",
+   "ano": 2022,
+   "nivel": "mestrado",
+   "andamento": true,
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "Matheus Milanez",
+   "titulo": "Efeito da FES-cycling acoplada a um motor elétrico por um sistema de malha fechada sobre as respostas fisiológias de voluntários com lesão medular",
+   "ano": 2022,
+   "nivel": "doutorado",
+   "andamento": true,
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "Mariana Mulelos Reis Soares",
+   "titulo": "Aprimoramento De um Dispositivo De Diagnóstico Molecular De Detecção de Diferentes Patógenos",
+   "ano": 2024,
+   "nivel": "tcc",
+   "inst": "UNIVERSIDADE FEDERAL DE CIENCIA E INOVACAO DE MINAS GERAIS-U",
+   "curso": "Engenharia Elétrica"
+  },
+  {
+   "nome": "Arthur Araújo Comarelli Salles",
+   "titulo": "Desenvolvimento de Sistema para FES-Cycling controlado por sensor inercial",
+   "ano": 2024,
+   "nivel": "tcc",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia Elétrica"
+  },
+  {
+   "nome": "BRUNO LAGES MOSELLI",
+   "titulo": "Estudo retrospectivo da aplicabilidade direta dos trabalhos do programa de pós gradução em engenharia elétrica da UFMG em demandas empresariais, sociais ou governamentais",
+   "ano": 2022,
+   "nivel": "tcc",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "Nathan Carvalhais Siqueira",
+   "titulo": "Estudo e diagnóstico das competências comportamentais desenvolvidas no ensino de engenharia da UFMG",
+   "ano": 2022,
+   "nivel": "tcc",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "Bernardo Andrade",
+   "titulo": "Projeto de automatização e integração da prova de cafés especiais com sua disponibilização para venda",
+   "ano": 2022,
+   "nivel": "tcc",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "Mariana Mulelos Reis Soares",
+   "titulo": "Sistema portátil de eletroestimulação neuromuscular controlado por aplicativo de celular",
+   "ano": 2022,
+   "nivel": "ic",
+   "inst": "UNIVERSIDADE FEDERAL DE CIENCIA E INOVACAO DE MINAS GERAIS-U",
+   "curso": "Engenharia Elétrica"
+  },
+  {
+   "nome": "RAPHAEL HENRIQUE BRAGA LEIVAS",
+   "titulo": "Software de dispositivo portátil de eletroestimulação neuromuscular controlado por aplicativo de celular",
+   "ano": 2022,
+   "nivel": "ic",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia Elétrica"
+  },
+  {
+   "nome": "Felipe Vaz de Melo Telles",
+   "titulo": "Supervisão de Estágio - Engenharia Elétrica - UFMG",
+   "ano": 2022,
+   "nivel": "outra",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia Elétrica"
+  },
+  {
+   "nome": "Breno Miguel dos Santos Soares",
+   "titulo": "Supervisão de Estágio - Engenharia de Controle e Automação - UFMG",
+   "ano": 2022,
+   "nivel": "outra",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "Stéphany Roberta de Moura",
+   "titulo": "Supervisão de Estágio - Engenharia Elétrica - UFMG",
+   "ano": 2021,
+   "nivel": "outra",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia Elétrica"
+  },
+  {
+   "nome": "Juliana Neves Chaves",
+   "titulo": "Desenvolvimento e validação de sistema de detecção e monitoramento de contração uterina durante trabalho de parto",
+   "ano": 2020,
+   "nivel": "mestrado",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "BRUNO LAGES MOSELLI",
+   "titulo": "Supervisão de Estágio - Engenharia de Controle e Automação - UFMG",
+   "ano": 2020,
+   "nivel": "outra",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "Mariana da Silva Leite",
+   "titulo": "Desenvolvimento de Sistema para Ventilação Pulmonar para pequenos animais",
+   "ano": 2019,
+   "nivel": "ic",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Sistemas"
+  },
+  {
+   "nome": "ARTUR APARECIDO DA SILVA",
+   "titulo": "Estruturação e validação de modelo de negócio para tecnologia IOT de reabilitação neuromuscular à distância",
+   "ano": 2019,
+   "nivel": "tcc",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Sistemas"
+  },
+  {
+   "nome": "Artur Aparecido da Silva",
+   "titulo": "Supervisão de Estágio - Engenharia de Sistemas - UFMG",
+   "ano": 2019,
+   "nivel": "outra",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Sistemas"
+  },
+  {
+   "nome": "Alexandre de Oliveira Silva",
+   "titulo": "Validação de modelo de negócios baseado em economia colaborativa, aplicada ao uso de equipamentos cicloergométricos assistidos por estimulação elétrica",
+   "ano": 2019,
+   "nivel": "tcc",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "TIAGO COELHO MAGALHÃES",
+   "titulo": "Development and Validation of a High-Capacity Functional Electrical Stimulation System and a Reinforcement Learning Algorithm Applied to the FES-assisted Cycling Modality for a Participant with Paraplegia",
+   "ano": 2018,
+   "nivel": "doutorado",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "Laísla Almeida",
+   "titulo": "Nova topologia para sistema de eletroestimulação somatossensorial com Corrente Senoidal",
+   "ano": 2018,
+   "nivel": "mestrado",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "Jonathan Ferreira Bispo",
+   "titulo": "Desenvolvimento de Sistema para Avaliação Automática da Excitabilidade Neuromuscular em Indivíduos com Neuropatia Diabética",
+   "ano": 2017,
+   "nivel": "mestrado",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "William Azevedo de Paula",
+   "titulo": "Desenvolvimento de Sistema para Avaliação da Capacidade de Discriminação Sensorial a Estímulos Elétricos Senoidais a Diferentes Frequências",
+   "ano": 2017,
+   "nivel": "mestrado",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "Gabriel Meneses Vieira",
+   "titulo": "Desenvolvimento de Sistema portátil para monitorização remota da pressão da região plantar de pés de pacientes diabéticos",
+   "ano": 2017,
+   "nivel": "tcc",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia Elétrica"
+  },
+  {
+   "nome": "Henrique Pires Franco Latorre",
+   "titulo": "Desenvolvimento de um novo hardware e firmware para realização de manovacuometria compatível com o software MANOVAC 3.0 do LABCARE",
+   "ano": 2017,
+   "nivel": "ic",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "Manoel Carlos Barbosa Pereira",
+   "titulo": "Desenvolvimento de um sistema de medição das pressões respiratórias máximas em nível de capacidade residual funcional",
+   "ano": 2017,
+   "nivel": "mestrado",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "Igor Luiz dos Santos Noce",
+   "titulo": "Desenvolvimento e teste de uma nova versão de Hardware para Monitoramento de Parâmetros Respiratórios",
+   "ano": 2017,
+   "nivel": "ic",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "Henrique Pires Franco Latorre",
+   "titulo": "Gamificação de Sistema para Manovacuometria em Nível de Capacidade Residual Funcional para Crianças",
+   "ano": 2017,
+   "nivel": "tcc",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "Amanda Fernandes Vilaça Martins",
+   "titulo": "Avaliação da Fadiga Muscular Proveniente da Estimulação Elétrica Transcutânea com Diferentes Formas de Onda",
+   "ano": 2016,
+   "nivel": "mestrado",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "Bernardo Costa Bastos de Oliveira",
+   "titulo": "Desenvolvimento de Sistema Computacional Dedicado Portátil para Monitoração de Pressão, Vazão e Volume Respiratórios",
+   "ano": 2016,
+   "nivel": "tcc",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "Victor Eduardo Pinto",
+   "titulo": "Nova topologia de fonte de corrente Microcontrolada para Estimulação Elétrica Neuromuscular Bifásica.",
+   "ano": 2016,
+   "nivel": "tcc",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia de Controle e Automação"
+  },
+  {
+   "nome": "TIAGO COELHO MAGALHÃES",
+   "titulo": "Sistema de eletroestimulação neuromuscular multicanais programável para o auxílio da marcha de pacientes portadores de neuropatias em membros inferiores",
+   "ano": 2016,
+   "nivel": "mestrado",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Programa de Pós-Graduação em Engenharia Elétrica"
+  },
+  {
+   "nome": "Júlia Pinheiro Oliveira",
+   "titulo": "Construção e Calibração de um sistema embarcado para medição de Pressão Invasiva",
+   "ano": 2015,
+   "nivel": "ic",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia Elétrica"
+  },
+  {
+   "nome": "Guilherme Castro",
+   "titulo": "Construção e Calibração de um sistema embarcado para medição de Pressão Invasiva",
+   "ano": 2015,
+   "nivel": "ic",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia Elétrica"
+  },
+  {
+   "nome": "Tiago Almeida Mitraud",
+   "titulo": "Fonte De Corrente De Estimulador Elétrico Transcutâneo Para Avaliação Do Sistema Nervoso Periférico.",
+   "ano": 2015,
+   "nivel": "ic",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia Elétrica"
+  },
+  {
+   "nome": "Luís Francisco Castro Carvalho",
+   "titulo": "Fonte De Corrente De Estimulador Elétrico Transcutâneo Para Avaliação Do Sistema Nervoso Periférico.",
+   "ano": 2015,
+   "nivel": "tcc",
+   "inst": "Universidade Federal de Minas Gerais",
+   "curso": "Engenharia Elétrica"
+  }
+ ],
+ "metricas": [
+  {
+   "base": "Google Scholar",
+   "citacoes": 243,
+   "h": null,
+   "trabalhos": 22,
+   "data": "2026-12-07"
+  },
+  {
+   "base": "ResearchGate",
+   "citacoes": 202,
+   "h": null,
+   "trabalhos": 21,
+   "data": "2026-12-07"
+  },
+  {
+   "base": "SCOPUS",
+   "citacoes": 151,
+   "h": null,
+   "trabalhos": 23,
+   "data": "2026-12-07"
+  },
+  {
+   "base": "Web of Science",
+   "citacoes": 134,
+   "h": 9,
+   "trabalhos": 22,
+   "data": "2026-12-07"
+  }
+ ],
+ "totais": {
+  "artigos": 19,
+  "anais": 50,
+  "livros": 10,
+  "patentes": 19,
+  "orientacoes": 41,
+  "projetos": 30
+ },
+ "fontes": {
+  "lattes": {
+   "id": "3365695090552840",
+   "atualizado": "2026-12-07"
+  },
+  "orcid": {
+   "id": "0000-0002-4879-1345",
+   "atualizado": "2026-12-05",
+   "obras": 31,
+   "soOrcid": 1
+  },
+  "importado": "2026-12-08"
+ }
+}

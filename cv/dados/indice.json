@@ -1,0 +1,37 @@
+{
+ "pessoas": [
+  {
+   "slug": "henrique-martins",
+   "nome": "Henrique Resende Martins",
+   "foto": "henrique-martins.jpg",
+   "cargo": {
+    "pt": "Diretor da Escola de Engenharia da UFMG · Professor Associado do Departamento de Engenharia Elétrica",
+    "en": "Dean of the School of Engineering, UFMG · Associate Professor, Department of Electrical Engineering",
+    "fr": "Directeur de l'École d'ingénieurs de l'UFMG · Professeur associé, Département de génie électrique"
+   },
+   "papel": null,
+   "areas": [
+    {
+     "pt": "Engenharia biomédica",
+     "en": null
+    },
+    {
+     "pt": "Instrumentação Odontológica e Médico-Hospitalar",
+     "en": "Dental and Medical-Hospital Instrumentation"
+    },
+    {
+     "pt": "Tecnologia Assistiva",
+     "en": null
+    }
+   ],
+   "totais": {
+    "artigos": 19,
+    "anais": 50,
+    "livros": 10,
+    "patentes": 19,
+    "orientacoes": 41,
+    "projetos": 30
+   }
+  }
+ ]
+}
