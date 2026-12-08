@@ -5,3 +5,4 @@ media/*
 media/hero/*
 !media/hero/v2/
 !media/hero/v3/
+!media/hero/v4/

@@ -2,9 +2,9 @@
 
 Site principal da NeuroDynamics em **três idiomas** (inglês, português e
 francês, com seletor no cabeçalho): home, **Quem somos**, **Projetos** (com
-uma página para cada projeto) e **Contato**. Apresenta a equipe como uma **equipe universitária de pesquisa e desenvolvimento**
-de pesquisa e desenvolvimento em health-tech, nascida na Escola de Engenharia
-da UFMG e sediada no LABBIO. Arquivo único (`index.html`), no mesmo padrão dos
+uma página para cada projeto) e **Contato**. Apresenta a equipe como um **grupo universitário de pesquisa em tecnologia para a
+saúde**, nascido na Escola de Engenharia da UFMG e sediado no LABBIO, com tom
+acadêmico: linhas de pesquisa, método, evidência e parcerias. Arquivo único (`index.html`), no mesmo padrão dos
 demais apps do SOMA, com a base visual do site do processo seletivo (paleta,
 vidro, fundo animado) em versão mais sóbria.
 
