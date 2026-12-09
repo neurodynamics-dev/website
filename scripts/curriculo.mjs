@@ -315,8 +315,9 @@ async function gerar(cfg){
     if (/scholar\.google/.test(c.txtArgumento || '')) links.scholar = c.txtArgumento.replace(/&hl=[^&]*/, '');
   }
   if (cfg.github) links.github = `https://github.com/${cfg.github.replace(/^.*github\.com\//, '').replace(/\/$/, '')}`;
-  const email = (L.enderecos || '').match(/E-MAIL="([^"]+)"/)?.[1];
-  if (email) links.email = email;
+  /* o e-mail da NeuroDynamics (pessoas.json) vem primeiro; o do Lattes, depois */
+  const emails = [...new Set([cfg.email, (L.enderecos || '').match(/E-MAIL="([^"]+)"/)?.[1]].filter(Boolean))];
+  if (emails.length){ links.email = emails[0]; links.emails = emails; }
 
   const premios = tags(L.premios, 'PREMIO-TITULO').map(p => ({ ano: ano(p['ANO-DA-PREMIACAO']),
     nome: limpa(p['NOME-DO-PREMIO-OU-TITULO']).replace(/\s{2,}/g, ' '), entidade: limpa(p['NOME-DA-ENTIDADE-PROMOTORA']) || null }))

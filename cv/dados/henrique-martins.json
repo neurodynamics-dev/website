@@ -18,7 +18,11 @@
   "orcid": "https://orcid.org/0000-0002-4879-1345",
   "researcherid": "https://www.researcherid.com/rid/AAD-8644-2022",
   "scholar": "https://scholar.google.com.br/citations?user=WToBHxkAAAAJ",
-  "email": "henriquerm@ufmg.br"
+  "email": "henrique.martins@neurodynamics.dev",
+  "emails": [
+   "henrique.martins@neurodynamics.dev",
+   "henriquerm@ufmg.br"
+  ]
  },
  "areas": [
   {
@@ -4750,6 +4754,6 @@
    "obras": 31,
    "soOrcid": 1
   },
-  "importado": "2026-12-08"
+  "importado": "2026-12-09"
  }
 }
