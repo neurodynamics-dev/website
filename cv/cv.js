@@ -125,7 +125,7 @@
     document.documentElement.lang = t.htmlLang;
     const links = Object.entries(c.links).filter(([k]) => k !== 'email' && k !== 'emails').map(([k, u]) =>
       `<a href="${esc(u)}" target="_blank" rel="noopener">${IC[k] || ''}${ROTULO[k] || k}${SAI}</a>`).join('')
-      + (c.links.emails || (c.links.email ? [c.links.email] : [])).map(m => `<a href="mailto:${esc(m)}">${IC.email}${esc(m)}</a>`).join('');
+      + (c.links.emails || (c.links.email ? [c.links.email] : [])).map(m => `<span class="mail">${IC.email}${esc(m)}</span>`).join('');
 
     const bio = (lang === 'pt' ? c.bio.pt : c.bio.en || c.bio.pt) || '';
     const areas = [...new Set(c.areas.map(a => lang === 'pt' ? a.pt : (a.en || a.pt)))];
