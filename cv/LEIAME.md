@@ -24,7 +24,7 @@ na NeuroDynamics.
 ## Acrescentar uma pessoa ou atualizar
 
 1. Em `dados/pessoas.json`, acrescente um objeto com `slug` (ex.: `maria-souza`),
-   `lattes` (os 16 dígitos), `orcid` (opcional), `github` (usuário, opcional), `email` (o da NeuroDynamics, opcional; aparece antes do e-mail do Lattes),
+   `lattes` (os 16 dígitos), `orcid` (opcional), `github` (usuário, opcional), `email` (o da NeuroDynamics, opcional; quando preenchido, substitui o e-mail do Lattes),
    `cargo` e `papel` em `pt`/`en`/`fr` (opcionais).
 2. Rode, na raiz do repositório:
 
