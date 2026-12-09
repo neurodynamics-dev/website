@@ -376,6 +376,32 @@ async function gerar(cfg){
   return cv;
 }
 
+/* o cabeçalho já vem escrito no HTML: quem lê a página sem rodar
+   JavaScript (verificadores de e-mail, buscadores) vê nome, cargo, links e
+   e-mail. O cv.js desenha a página inteira por cima. <!--email_off--> impede
+   o Cloudflare de trocar o e-mail por um código. */
+function estatico(cv, esc){
+  const phd = cv.formacao.some(f => f.nivel === 'DOUTORADO' && f.fim) ? ', Ph.D.' : '';
+  const ROT = { lattes:'Lattes', orcid:'ORCID', researcherid:'ResearcherID', scholar:'Google Scholar', github:'GitHub' };
+  const links = Object.entries(cv.links).filter(([k]) => ROT[k])
+    .map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${ROT[k]}</a>`).join('\n      ');
+  const emails = (cv.links.emails || []).map(m => `<span class="mail"><!--email_off-->${esc(m)}<!--/email_off--></span>`).join('\n      ');
+  const cargo = (cv.cargo?.pt || '').split('\n').map(esc).join('<br>');
+  return `
+  <header class="pessoa">
+    ${cv.foto ? `<img class="foto" src="../dados/${esc(cv.foto)}" alt="${esc(cv.nome)}">` : ''}
+    <div>
+      <h1>${esc(cv.nome + phd)}</h1>
+      ${cargo ? `<p class="cargo">${cargo}</p>` : ''}
+      <div class="links">
+      ${links}
+      ${emails}
+      </div>
+    </div>
+  </header>
+  `;
+}
+
 /* cada pessoa ganha uma pasta: neurodynamics.dev/cv/<slug>/ */
 /* cv.js e cv.css ganham ?v=<hash> nas páginas: o Cloudflare guarda os
    arquivos por horas, e um endereço novo a cada mudança fura esse cache */
@@ -408,7 +434,7 @@ ${cv.foto ? `<meta property="og:image" content="https://neurodynamics.dev/cv/dad
 <link rel="stylesheet" href="../cv.css?v=${versao()}">
 </head>
 <body data-pessoa="${esc(cv.slug)}">
-<main id="cv"><noscript>${esc(cv.nome)} — <a href="https://lattes.cnpq.br/${esc(cv.fontes.lattes.id)}">Currículo Lattes</a></noscript></main>
+<main id="cv">${estatico(cv, esc)}</main>
 <script src="../cv.js?v=${versao()}"></script>
 </body>
 </html>
