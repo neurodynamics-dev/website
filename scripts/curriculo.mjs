@@ -50,11 +50,11 @@ const periodos = s => s.replace(/\b((?:19|20)\d\d)((?:19|20)\d\d)\b/g, '$1–$2'
 /* frases coladas no Lattes ("laboratórios.Minha carreira") ganham parágrafo */
 const paragrafos = s => periodos(limpa(s)).replace(/\s*\(Texto informado pelo autor\)|\s*\(Text provided by the author\)/i, '')
   .replace(/([A-Za-zà-ú0-9)]{2})\.([A-ZÀ-Ú][a-zà-ú])/g, '$1.\n\n$2');
-/* bioPrimeiro (pessoas.json): o parágrafo n da biografia vai para o começo */
-function primeiro(texto, n){
-  const ps = texto.split('\n\n');
-  if (!n || n < 2 || n > ps.length) return texto;
-  return [ps[n - 1], ...ps.filter((_, i) => i !== n - 1)].join('\n\n');
+/* bioPrimeiro (pessoas.json): o parágrafo da biografia que casa com essa
+   expressão vai para o começo (uma expressão vale para os dois idiomas) */
+function primeiro(texto, padrao){
+  const ps = texto.split('\n\n'), i = padrao ? ps.findIndex(p => new RegExp(padrao).test(p)) : -1;
+  return i > 0 ? [ps[i], ...ps.filter((_, j) => j !== i)].join('\n\n') : texto;
 }
 /* TÍTULO EM CAIXA ALTA → caixa de frase, preservando siglas curtas */
 function caixa(s){

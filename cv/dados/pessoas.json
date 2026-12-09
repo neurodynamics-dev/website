@@ -54,7 +54,7 @@
           "fr": "Traitement des signaux biomédicaux"
         }
       ],
-      "bioPrimeiro": 3
+      "bioPrimeiro": "^(Desenvolvo pesquisas|My research)"
     }
   ]
 }
