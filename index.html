@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta id="meta-desc" name="description" content="NeuroDynamics is a health-technology research group at the School of Engineering of UFMG, based at LABBIO, the Bioengineering Laboratory. We study, build and validate embedded, signal-processing and AI systems for health, with academic and clinical partners.">
-<meta name="theme-color" content="#050807"> <!-- auditar: ok, theme-color exige valor literal -->
+ <!-- auditar: ok, theme-color exige valor literal -->
 <title>NeuroDynamics | Health-Technology Research Group, UFMG</title>
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="favicon.png">
+
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -812,6 +812,12 @@ main:has(>.pg-head) + .nd-rod,.pg-fecho + *{margin-top:0}
 }
 @media (prefers-reduced-motion:reduce){.pj-l-ic svg,.pj-l-ir svg,.pj-linhas a{transition:none}}
 </style>
+<link rel="icon" href="/identidade/v1/favicon.ico" sizes="any">
+<link rel="icon" href="/identidade/v1/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/identidade/v1/apple-touch-icon.png">
+<link rel="manifest" href="/identidade/v1/manifest.webmanifest">
+<meta name="theme-color" content="#050807">
+<link rel="stylesheet" href="/identidade/v1/identity.css">
 </head>
 <body>
 
@@ -3222,7 +3228,7 @@ window.addEventListener('hashchange', ()=>{ render(route()); window.scrollTo({to
 function paintChrome(){
   const t = T(), r = route();
   NDCasca.montar({
-    site:'site', lang:state.lang, idiomas:LANGS, inicio:'#/', email:CONTACT_EMAIL,
+    site:'site', logo:'/identidade/v1/logo-claro.svg', lang:state.lang, idiomas:LANGS, inicio:'#/', email:CONTACT_EMAIL,
     links:['home','about','projects','news','contact'].map(k =>
       ({ href: k === 'home' ? '#/' : '#/' + k, rotulo:t.nav[k], chave:k, atual:k === r,
          ...(k === 'projects' && window.NDMarca ? {
