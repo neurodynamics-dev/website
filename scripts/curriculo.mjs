@@ -9,6 +9,7 @@
    do Lattes), cv/dados/indice.json (o que cv/ lista) e cv/<slug>/index.html,
    a página com endereço próprio: neurodynamics.dev/cv/<slug>/ */
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 
 const RAIZ = new URL('../cv/dados/', import.meta.url);
 const API = 'https://busca-cv-lattes-api.cnpq.br/busca-textual-api/v1/';
@@ -376,6 +377,15 @@ async function gerar(cfg){
 }
 
 /* cada pessoa ganha uma pasta: neurodynamics.dev/cv/<slug>/ */
+/* cv.js e cv.css ganham ?v=<hash> nas páginas: o Cloudflare guarda os
+   arquivos por horas, e um endereço novo a cada mudança fura esse cache */
+const versao = () => createHash('sha1').update(readFileSync(new URL('../cv.js', RAIZ)))
+  .update(readFileSync(new URL('../cv.css', RAIZ))).digest('hex').slice(0, 10);
+function versionar(arq){
+  const v = versao();
+  writeFileSync(arq, readFileSync(arq, 'utf8').replace(/(cv\.(?:js|css))(\?v=[0-9a-f]+)?"/g, `$1?v=${v}"`));
+}
+
 function pagina(cv){
   const pasta = new URL(`../${cv.slug}/`, RAIZ);
   mkdirSync(pasta, { recursive: true });
@@ -395,11 +405,11 @@ ${cv.foto ? `<meta property="og:image" content="https://neurodynamics.dev/cv/dad
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../cv.css">
+<link rel="stylesheet" href="../cv.css?v=${versao()}">
 </head>
 <body data-pessoa="${esc(cv.slug)}">
 <main id="cv"><noscript>${esc(cv.nome)} — <a href="https://lattes.cnpq.br/${esc(cv.fontes.lattes.id)}">Currículo Lattes</a></noscript></main>
-<script src="../cv.js"></script>
+<script src="../cv.js?v=${versao()}"></script>
 </body>
 </html>
 `);
@@ -424,3 +434,4 @@ const quem = alvo ? cfg.filter(c => c.slug === alvo) : cfg;
 if (!quem.length){ console.error(`"${alvo}" não está em pessoas/pessoas.json`); process.exit(1); }
 for (const c of quem) await gerar(c);
 indice(cfg);
+versionar(new URL('../index.html', RAIZ));

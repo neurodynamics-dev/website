@@ -123,7 +123,7 @@
   function pagina(){
     const t = T(), c = cv, nums = c.totais;
     document.documentElement.lang = t.htmlLang;
-    const links = Object.entries(c.links).filter(([k]) => k !== 'email' && k !== 'emails').map(([k, u]) =>
+    const links = Object.entries(c.links).filter(([k]) => ROTULO[k]).map(([k, u]) =>
       `<a href="${esc(u)}" target="_blank" rel="noopener">${IC[k] || ''}${ROTULO[k] || k}${SAI}</a>`).join('')
       + (c.links.emails || (c.links.email ? [c.links.email] : [])).map(m => `<span class="mail">${IC.email}${esc(m)}</span>`).join('');
 

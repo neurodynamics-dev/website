@@ -32,7 +32,7 @@ na NeuroDynamics.
    node scripts/curriculo.mjs maria-souza   # ou sem argumento, para todos
    ```
 
-3. Faça commit de `cv/` e publique. Para atualizar quando o Lattes mudar,
+3. Faça commit de `cv/` e publique. O script também põe `?v=<hash>` em `cv.js` e `cv.css` nas páginas; depois de mexer nesses dois arquivos, rode-o de novo, senão o Cloudflare continua servindo a versão antiga por horas. Para atualizar quando o Lattes mudar,
    basta rodar o script de novo.
 
 O script precisa só de Node 18+ e de acesso a `busca-cv-lattes-api.cnpq.br` e
