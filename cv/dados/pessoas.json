@@ -7,12 +7,54 @@
       "orcid": "0000-0002-4879-1345",
       "github": "",
       "email": "henrique.martins@neurodynamics.dev",
-      "papel": { "pt": "", "en": "", "fr": "" },
+      "papel": {
+        "pt": "",
+        "en": "",
+        "fr": ""
+      },
       "cargo": {
         "pt": "Diretor da Escola de Engenharia da UFMG\nCoordenador da NeuroDynamics\nProfessor Associado do Departamento de Engenharia Elétrica",
         "en": "Dean of the School of Engineering, UFMG\nPrincipal Investigator, NeuroDynamics\nAssociate Professor, Department of Electrical Engineering",
         "fr": "Directeur de l'École d'ingénieurs de l'UFMG\nResponsable scientifique de NeuroDynamics\nProfesseur associé, Département de génie électrique"
-      }
+      },
+      "foco": {
+        "pt": "Engenharia biomédica para a saúde: neuroengenharia e reabilitação, com estimulação elétrica funcional, tecnologias assistivas e interfaces cérebro-computador para a reabilitação neurológica e a terapia intensiva.",
+        "en": "Biomedical engineering for health: neuroengineering and rehabilitation, using functional electrical stimulation, assistive technologies and brain–computer interfaces for neurological rehabilitation and critical care.",
+        "fr": "Génie biomédical pour la santé : neuro-ingénierie et réadaptation, avec la stimulation électrique fonctionnelle, les technologies d'assistance et les interfaces cerveau-ordinateur pour la réadaptation neurologique et les soins intensifs."
+      },
+      "areas": [
+        {
+          "pt": "Engenharia biomédica",
+          "en": "Biomedical engineering",
+          "fr": "Génie biomédical"
+        },
+        {
+          "pt": "Engenharia de reabilitação",
+          "en": "Rehabilitation engineering",
+          "fr": "Ingénierie de la réadaptation"
+        },
+        {
+          "pt": "Tecnologia assistiva",
+          "en": "Assistive technology",
+          "fr": "Technologies d'assistance"
+        },
+        {
+          "pt": "Neurociência",
+          "en": "Neuroscience",
+          "fr": "Neurosciences"
+        },
+        {
+          "pt": "Instrumentação médico-hospitalar",
+          "en": "Medical instrumentation",
+          "fr": "Instrumentation médicale"
+        },
+        {
+          "pt": "Processamento de sinais biológicos",
+          "en": "Biomedical signal processing",
+          "fr": "Traitement des signaux biomédicaux"
+        }
+      ],
+      "bioPrimeiro": 3
     }
   ]
 }

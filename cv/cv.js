@@ -128,7 +128,7 @@
       + (c.links.emails || (c.links.email ? [c.links.email] : [])).map(m => `<span class="mail">${IC.email}${esc(m)}</span>`).join('');
 
     const bio = (lang === 'pt' ? c.bio.pt : c.bio.en || c.bio.pt) || '';
-    const areas = [...new Set(c.areas.map(a => lang === 'pt' ? a.pt : (a.en || a.pt)))];
+    const areas = [...new Set(c.areas.map(a => a[lang] || a.en || a.pt))];
 
     const vinc = c.vinculos.filter(v => v.cargo && !v.revisor);
     const gest = c.gestao.filter(g => !g.menor);
@@ -145,6 +145,7 @@
       ${c.foto ? `<img class="foto" src="${DADOS}${esc(c.foto)}" alt="${esc(c.nome)}">` : '<div class="foto"></div>'}
       <div>
         <h1>${esc(nomeTitulo(c))}</h1>
+        ${tr(c.foco) ? `<p class="foco">${esc(tr(c.foco))}</p>` : ''}
         ${tr(c.cargo) ? `<p class="cargo">${tr(c.cargo).split(/\n|\s+·\s+/).map(esc).join('<br>')}</p>` : ''}
         ${tr(c.papel) ? `<p class="papel">${esc(tr(c.papel))}</p>` : ''}
         <div class="links">${links}</div>
@@ -199,7 +200,7 @@
       <h1>${esc(t.indiceH)}</h1><p class="lead">${esc(t.indiceLead)}</p>
       ${lista.map(p => `<a class="cartao" href="${esc(p.slug)}/">
         ${p.foto ? `<img src="dados/${esc(p.foto)}" alt="" loading="lazy">` : '<img alt="">'}
-        <div><h2>${esc(p.nome + (p.phd ? ', Ph.D.' : ''))}</h2><p>${esc(tr(p.cargo).split(/\n|\s+·\s+/)[0] || p.areas.map(a => lang === 'pt' ? a.pt : a.en || a.pt).join(', '))}</p></div></a>`).join('')}
+        <div><h2>${esc(p.nome + (p.phd ? ', Ph.D.' : ''))}</h2><p>${esc(tr(p.cargo).split(/\n|\s+·\s+/)[0] || p.areas.map(a => a[lang] || a.en || a.pt).join(', '))}</p></div></a>`).join('')}
     </div>`;
   }
 

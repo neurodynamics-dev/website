@@ -50,6 +50,12 @@ const periodos = s => s.replace(/\b((?:19|20)\d\d)((?:19|20)\d\d)\b/g, '$1–$2'
 /* frases coladas no Lattes ("laboratórios.Minha carreira") ganham parágrafo */
 const paragrafos = s => periodos(limpa(s)).replace(/\s*\(Texto informado pelo autor\)|\s*\(Text provided by the author\)/i, '')
   .replace(/([A-Za-zà-ú0-9)]{2})\.([A-ZÀ-Ú][a-zà-ú])/g, '$1.\n\n$2');
+/* bioPrimeiro (pessoas.json): o parágrafo n da biografia vai para o começo */
+function primeiro(texto, n){
+  const ps = texto.split('\n\n');
+  if (!n || n < 2 || n > ps.length) return texto;
+  return [ps[n - 1], ...ps.filter((_, i) => i !== n - 1)].join('\n\n');
+}
 /* TÍTULO EM CAIXA ALTA → caixa de frase, preservando siglas curtas */
 function caixa(s){
   s = limpa(s);
@@ -349,12 +355,15 @@ async function gerar(cfg){
     foto,
     cargo: cfg.cargo || null,
     papel: cfg.papel && Object.values(cfg.papel).some(Boolean) ? cfg.papel : null,
+    foco: cfg.foco && Object.values(cfg.foco).some(Boolean) ? cfg.foco : null,
     bio: {
-      pt: paragrafos(resumo['TEXTO-RESUMO-CV-RH'] || '') || null,
-      en: paragrafos(resumo['TEXTO-RESUMO-CV-RH-EN'] || oc?.bio || '') || null,
+      pt: primeiro(paragrafos(resumo['TEXTO-RESUMO-CV-RH'] || ''), cfg.bioPrimeiro) || null,
+      en: primeiro(paragrafos(resumo['TEXTO-RESUMO-CV-RH-EN'] || oc?.bio || ''), cfg.bioPrimeiro) || null,
     },
     links,
-    areas, linhas: at.linhas, idiomas, premios,
+    /* as áreas escritas em pessoas.json (curadas, nos três idiomas) valem
+       sobre as do Lattes, que ficam em areasLattes */
+    areas: cfg.areas?.length ? cfg.areas : areas, areasLattes: areas, linhas: at.linhas, idiomas, premios,
     formacao: form, complementar,
     vinculos: at.vinculos, gestao: at.gestao, projetos: at.projetos,
     producao: prod, patentes: patentes(L.patentes), orientacoes: orientacoes(L.orientacoes),
@@ -386,13 +395,15 @@ function estatico(cv, esc){
   const links = Object.entries(cv.links).filter(([k]) => ROT[k])
     .map(([k, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${ROT[k]}</a>`).join('\n      ');
   const emails = (cv.links.emails || []).map(m => `<span class="mail"><!--email_off-->${esc(m)}<!--/email_off--></span>`).join('\n      ');
-  const cargo = (cv.cargo?.pt || '').split('\n').map(esc).join('<br>');
+  const cargo = (cv.cargo?.en || cv.cargo?.pt || '').split('\n').map(esc).join('<br>');
   return `
-  <header class="pessoa">
+  <header class="pessoa" lang="en">
     ${cv.foto ? `<img class="foto" src="../dados/${esc(cv.foto)}" alt="${esc(cv.nome)}">` : ''}
     <div>
       <h1>${esc(cv.nome + phd)}</h1>
+      ${cv.foco?.en ? `<p class="foco">${esc(cv.foco.en)}</p>` : ''}
       ${cargo ? `<p class="cargo">${cargo}</p>` : ''}
+      ${cv.areas.length ? `<p class="cargo">${cv.areas.map(a => esc(a.en || a.pt)).join(', ')}</p>` : ''}
       <div class="links">
       ${links}
       ${emails}
@@ -416,7 +427,7 @@ function pagina(cv){
   const pasta = new URL(`../${cv.slug}/`, RAIZ);
   mkdirSync(pasta, { recursive: true });
   const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
-  const desc = (cv.cargo?.pt || '') + (cv.areas.length ? ' · ' + cv.areas.slice(0, 3).map(a => a.pt).join(', ') : '');
+  const desc = cv.foco?.en || ((cv.cargo?.en || '').split('\n')[0] + (cv.areas.length ? '. ' + cv.areas.slice(0, 3).map(a => a.en || a.pt).join(', ') : ''));
   writeFileSync(new URL('index.html', pasta), `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -449,7 +460,7 @@ function indice(cfgs){
     if (!existsSync(arq)) continue;
     const cv = JSON.parse(readFileSync(arq, 'utf8'));
     lista.push({ slug: cv.slug, nome: cv.nome, phd: cv.formacao.some(f => f.nivel === 'DOUTORADO' && f.fim) || undefined, foto: cv.foto, cargo: cv.cargo, papel: cv.papel,
-                 areas: cv.areas.slice(0, 3).map(a => ({ pt: a.pt, en: a.en })), totais: cv.totais });
+                 foco: cv.foco, areas: cv.areas.slice(0, 3), totais: cv.totais });
   }
   writeFileSync(new URL('indice.json', RAIZ), JSON.stringify({ pessoas: lista }, null, 1) + '\n');
 }

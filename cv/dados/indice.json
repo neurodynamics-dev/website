@@ -11,18 +11,26 @@
     "fr": "Directeur de l'École d'ingénieurs de l'UFMG\nResponsable scientifique de NeuroDynamics\nProfesseur associé, Département de génie électrique"
    },
    "papel": null,
+   "foco": {
+    "pt": "Engenharia biomédica para a saúde: neuroengenharia e reabilitação, com estimulação elétrica funcional, tecnologias assistivas e interfaces cérebro-computador para a reabilitação neurológica e a terapia intensiva.",
+    "en": "Biomedical engineering for health: neuroengineering and rehabilitation, using functional electrical stimulation, assistive technologies and brain–computer interfaces for neurological rehabilitation and critical care.",
+    "fr": "Génie biomédical pour la santé : neuro-ingénierie et réadaptation, avec la stimulation électrique fonctionnelle, les technologies d'assistance et les interfaces cerveau-ordinateur pour la réadaptation neurologique et les soins intensifs."
+   },
    "areas": [
     {
      "pt": "Engenharia biomédica",
-     "en": null
+     "en": "Biomedical engineering",
+     "fr": "Génie biomédical"
     },
     {
-     "pt": "Instrumentação Odontológica e Médico-Hospitalar",
-     "en": "Dental and Medical-Hospital Instrumentation"
+     "pt": "Engenharia de reabilitação",
+     "en": "Rehabilitation engineering",
+     "fr": "Ingénierie de la réadaptation"
     },
     {
-     "pt": "Tecnologia Assistiva",
-     "en": null
+     "pt": "Tecnologia assistiva",
+     "en": "Assistive technology",
+     "fr": "Technologies d'assistance"
     }
    ],
    "totais": {

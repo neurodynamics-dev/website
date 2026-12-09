@@ -25,7 +25,7 @@ na NeuroDynamics.
 
 1. Em `dados/pessoas.json`, acrescente um objeto com `slug` (ex.: `maria-souza`),
    `lattes` (os 16 dígitos), `orcid` (opcional), `github` (usuário, opcional), `email` (o da NeuroDynamics, opcional; quando preenchido, substitui o e-mail do Lattes),
-   `cargo` e `papel` em `pt`/`en`/`fr` (opcionais).
+   `cargo`, `papel` e `foco` (uma frase sobre a pesquisa) em `pt`/`en`/`fr`, `areas` (lista curada, nos três idiomas, que substitui as áreas do Lattes) e `bioPrimeiro` (o número do parágrafo da biografia que deve abrir o texto), todos opcionais.
 2. Rode, na raiz do repositório:
 
    ```sh
