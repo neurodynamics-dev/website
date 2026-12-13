@@ -325,6 +325,7 @@ body{font:14px/1.45 'Instrument Sans',Arial,sans-serif}
 .lv-leaf{position:absolute;top:0;width:794px;height:1123px;transform-style:preserve-3d;z-index:3;will-change:transform}
 .lv-face{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
 .lv-face.lv-b{transform:rotateY(180deg)}
+.lv-blank{background:#E6EAE8}
 .lv-hit{position:absolute;top:0;bottom:0;width:22%;z-index:4;cursor:pointer}
 .lv-hit.lv-hp{left:0}.lv-hit.lv-hn{right:0}
 .lv-foot{position:fixed;inset:auto 0 0 0;height:40px;display:flex;align-items:center;padding:0 20px;color:var(--lv-mut);font-size:12px;gap:16px}
@@ -611,7 +612,15 @@ function fit(){
 function startPage(){const n=parseInt(location.hash.slice(1));return n>=1&&n<=N?n-1:0}
 function go(t,anim=true){
   if(busy||t===v||t<0||t>=views.length)return;
-  if(!dual||!anim||reduce.matches||Math.abs(t-v)!==1){v=t;show();return}
+  if(!anim||reduce.matches||Math.abs(t-v)!==1){v=t;show();return}
+  if(!dual){busy=true;const fwd=t>v,cur=views[v][0],nx=views[t][0];
+    const leaf=document.createElement('div');leaf.className='lv-leaf';leaf.style.left='0';leaf.style.transformOrigin='0 50%';
+    const f=document.createElement('div');f.className='lv-face';const k=document.createElement('div');k.className='lv-face lv-b lv-blank';leaf.append(f,k);
+    if(fwd){put(L,nx);f.replaceChildren(el(cur))}else{put(L,cur);f.replaceChildren(el(nx))}
+    book.append(leaf);
+    const kf=fwd?[{transform:'rotateY(0deg)'},{transform:'rotateY(-180deg)'}]:[{transform:'rotateY(-180deg)'},{transform:'rotateY(0deg)'}];
+    const an=leaf.animate(kf,{duration:620,easing:'cubic-bezier(.45,.05,.25,1)'});
+    an.onfinish=()=>{leaf.remove();v=t;show();busy=false};return}
   busy=true;const fwd=t>v,[a,b]=views[v],[c,d]=views[t];
   const leaf=document.createElement('div');leaf.className='lv-leaf';
   const f=document.createElement('div');f.className='lv-face';const k=document.createElement('div');k.className='lv-face lv-b';leaf.append(f,k);
