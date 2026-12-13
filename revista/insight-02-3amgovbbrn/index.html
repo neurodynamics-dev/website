@@ -328,7 +328,6 @@ body{font:14px/1.45 'Instrument Sans',Arial,sans-serif}
 .lv-hit{position:absolute;top:0;bottom:0;width:22%;z-index:4;cursor:pointer}
 .lv-hit.lv-hp{left:0}.lv-hit.lv-hn{right:0}
 .lv-foot{position:fixed;inset:auto 0 0 0;height:40px;display:flex;align-items:center;padding:0 20px;color:var(--lv-mut);font-size:12px;gap:16px}
-.lv-foot input{flex:1;accent-color:var(--lv-ac);max-width:520px}
 .lv-idx{position:fixed;inset:0;background:var(--lv-bg);z-index:10;overflow:auto;padding:24px 28px 60px;display:none}
 .lv-idx.on{display:block}
 .lv-ih{display:flex;align-items:center;gap:16px;margin:0 0 20px;position:sticky;top:-24px;background:var(--lv-bg);padding:16px 0 12px;z-index:1}
@@ -340,7 +339,7 @@ body{font:14px/1.45 'Instrument Sans',Arial,sans-serif}
 .lv-it:hover img{transform:translateY(-2px)}
 .lv-it span{font-size:12px;line-height:1.3;color:var(--lv-mut)}.lv-it b{color:var(--lv-ink);font-weight:500;margin-right:6px;font-variant-numeric:tabular-nums}
 .lv-it.cur img{outline:2px solid var(--lv-ac);outline-offset:2px}
-@media (max-width:640px){.lv-bar{padding:0 12px;gap:10px}.lv-foot span{font-size:11px}.lv-tt span{display:none}.lv-btn .lv-lb{display:none}.lv-foot input{display:none}}
+@media (max-width:640px){.lv-bar{padding:0 12px;gap:10px}.lv-foot span{font-size:11px}.lv-tt span{display:none}.lv-btn .lv-lb{display:none}}
 @media (prefers-reduced-motion:reduce){.lv-btn,.lv-it img{transition:none}}
 </style></head><body>
 <header class="lv-bar"><div class="lv-tt"><b>NeuroDynamics Insight</b><span>Edição 02, dezembro de 2026. Prévia, os textos entre colchetes ainda serão escritos.</span></div>
@@ -349,7 +348,7 @@ body{font:14px/1.45 'Instrument Sans',Arial,sans-serif}
 <span class="lv-n" aria-live="polite"></span>
 <button class="lv-btn" id="lv-next" type="button" aria-label="Próxima página"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="m5 2 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div></header>
 <main class="lv-stage"><div class="lv-wrap"><div class="lv-book"><div class="lv-slot lv-L"></div><div class="lv-slot lv-R"></div><div class="lv-hit lv-hp" aria-hidden="true"></div><div class="lv-hit lv-hn" aria-hidden="true"></div></div></div></main>
-<footer class="lv-foot"><input class="lv-rng" type="range" min="0" value="0" aria-label="Ir para a página"><span>Setas do teclado ou arraste para folhear. I abre o índice.</span></footer>
+<footer class="lv-foot"><span>Setas do teclado ou arraste para folhear. I abre o índice.</span></footer>
 <section class="lv-idx" aria-label="Índice"><div class="lv-ih"><h2>Nesta edição</h2><button class="lv-btn lv-x" type="button">Fechar</button></div><div class="lv-ib"></div></section>
 <template id="capaT"><article class="pg cover t-branco" id="capa"><div class="meta"><span>Dezembro de 2026</span><span style="text-align:right">Edição 02, Rev. A</span></div><h1 class="mast serif"><span>NeuroDynamics</span><span class="g">Insight</span></h1><div class="cham"><p><b>Entregas</b><span>Do protótipo à UTI: o ano de cada projeto, explicado</span></p><p><b>Histórias</b><span>Do Jornal Nacional ao Google, os lugares aonde fomos</span></p><p><b>Neuro Awards</b><span>A equipe premia a equipe</span></p></div>
 <img class="ft" src="img/nd-detalhe-base-dock.jpg" alt="Base de um dock de tablet de enfermagem, em branco fosco com relevos em pílula, rótulo gravado NeuroDynamics e cabo com alívio" style="object-position:50% 52%;position:absolute;left:0;bottom:0;width:100%;height:640px"></article></template><template id="pages"><article class="pg t-branco" id="sumario"><p class="ol">Edição 02, dezembro de 2026</p><h1 class="h1">Nesta edição<span class="pt">.</span></h1>
@@ -590,14 +589,14 @@ for(const p of pages)for(const s of p.querySelectorAll('[data-pg]')){const i=byI
 const N=pages.length, cache=new Map();
 const el=(i)=>{if(i==null||i<0||i>=N)return null;if(!cache.has(i))cache.set(i,pages[i].cloneNode(true));return cache.get(i)};
 const book=document.querySelector('.lv-book'),wrap=document.querySelector('.lv-wrap'),L=book.querySelector('.lv-L'),R=book.querySelector('.lv-R');
-const num=document.querySelector('.lv-n'),rng=document.querySelector('.lv-rng'),bp=document.getElementById('lv-prev'),bn=document.getElementById('lv-next');
+const num=document.querySelector('.lv-n'),bp=document.getElementById('lv-prev'),bn=document.getElementById('lv-next');
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 let dual=true,views=[],v=0,busy=false;
 function build(){views=[];if(dual){views.push([null,0]);for(let i=1;i<N;i+=2)views.push([i,i+1<N?i+1:null])}else for(let i=0;i<N;i++)views.push([i,null])}
 const viewOf=(i)=>Math.max(0,views.findIndex(([a,b])=>a===i||b===i));
 function put(slot,i){const e=el(i);slot.replaceChildren(...(e?[e]:[]))}
 function label(){const [a,b]=views[v];const ns=[a,b].filter(x=>x!=null).map(x=>x+1);num.textContent=ns.join('–')+' / '+N;
-  bp.disabled=v===0;bn.disabled=v===views.length-1;rng.max=views.length-1;rng.value=v;
+  bp.disabled=v===0;bn.disabled=v===views.length-1;
   const first=ns[0];if(location.hash!=='#'+first)history.replaceState(null,'','#'+first);
   for(const it of document.querySelectorAll('.lv-it'))it.classList.toggle('cur',ns.includes(+it.dataset.n))}
 function preload(){for(const w of [v-1,v+1,v+2])if(views[w])for(const i of views[w])if(i!=null){const e=el(i);for(const im of e.querySelectorAll('img'))if(im.loading)im.loading='eager'}}
@@ -625,7 +624,6 @@ function go(t,anim=true){
 const next=()=>go(v+1),prev=()=>go(v-1);
 bn.onclick=next;bp.onclick=prev;
 document.querySelector('.lv-hn').onclick=next;document.querySelector('.lv-hp').onclick=prev;
-rng.oninput=()=>go(+rng.value,false);
 addEventListener('keydown',e=>{if(e.target.closest('input'))return;if(idx.classList.contains('on')){if(e.key==='Escape')closeIdx();return}
   if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();next()}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();prev()}
   else if(e.key==='Home')go(0,false);else if(e.key==='End')go(views.length-1,false);else if(e.key==='i'||e.key==='I')openIdx()});
